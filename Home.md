@@ -9,6 +9,7 @@ People who want to test Einsteins theory can now do it, if you want to live in a
 
 We can put cameras on all these Molds and see if they transform into Machines, since they are now the Metal, and do not have God, they can now use Centfirgal force to build their Star Gate, so they can get back to this once because you cannot build it within a Universe with God in it, and that is what these Molds are, and nothing more, nothing less, than blocks of Metal with really dumb humans in them, so will get into this Mold, knowing there is no way to build your way, that is now as crazy as wanting to, since that is the only way you can, and I just proved it, just build it and find out, you can record these molds till the End of Time, but do not ever expect anyone to walk back out of it, once they jump or run into it, they are not coming back, so now we have Molds we can use to build something useful, and that is what this site is all about.
 
+## Now the Sales pitch that is Free unless you want to burn down a Tree.
 All my books are free online at http://LightWizzard.com, but it cost Money to Print them or push ePubs to your device.
 
 I am not publicizing my books here, you can read them for free on my 
@@ -26,5 +27,8 @@ Amazon
 
 You can also get it at any major book store, but I would recommend reading it, if you want to know all the details about the Math, you will not find them in the code as much.
 
+## Truth
+
+The Truth is simple, we are All the Atoms in our Body and our Soul is the Electrons in it, so we are Light Beings.
 
 
