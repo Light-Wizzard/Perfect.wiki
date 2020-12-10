@@ -31,4 +31,6 @@ You can also get it at any major book store, but I would recommend reading it, i
 
 The Truth is simple, we are All the Atoms in our Body and our Soul is the Electrons in it, so we are Light Beings.
 
+## Trinary Sanctuary
+[Trinary Sanctuary](https://github.com/Light-Wizzard/Perfect/wiki/Trinary-Sanctuary)
 
