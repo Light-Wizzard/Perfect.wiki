@@ -19,4 +19,7 @@ I am Medically Retired from the United States Air Force as a Staff Sergent and m
 I want to build Ground Stations first, these will be the Control Towers for Space Stations.
 
 ## Space Stations
-Space Stations are a whole new level of Sanctuary since no one can afford it, just like the Ground Stations, the cost is too large for anyone to take on.
+Space Stations are a whole new level of Sanctuary since no one can afford it, just like the Ground Stations, the cost is too large for any one to take on.
+
+## Kepler's Logic of building a Box inside a Sphere inside a Triangle or Pyramids
+Kepler's Logic of building a Box inside a Sphere inside a Triangle or Pyramids is simple to understand, build the box inside like a Station, and the Sphere will help to level it, should you have an earthquake, so simple Logic is what Wizards have shown you.
