@@ -18,5 +18,8 @@ The Material you use will save your lives, so you want to build this part very s
 Keplers wrote that if you take a Box, it is the safest place for humans to live, so you want to put it inside a Triangle, but Earthquakes can move them in any direction, so put them inside a Sphere.
 
 ## Wizards and Witches
-[Wizards](https://github.com/Light-Wizzard/Perfect/wiki/Wizards) and [Witches](https://github.com/Light-Wizzard/Perfect/wiki/Witches)
+[Wizards](https://github.com/Light-Wizzard/Perfect/wiki/Wizards) and [Witches](https://github.com/Light-Wizzard/Perfect/wiki/Witches) are people who would want to work for Free to build Trinary Sanctuary, they are all Light Wizards, who would rater work for Free, and have true Freedom, and not just Freed Dumb than work for Money and Die at the End of Time. 
+
+
+
 
