@@ -15,5 +15,8 @@ If I was to build a box knowing my grandchildren's lives depended on it, I want 
 The Material you use will save your lives, so you want to build this part very strong, and only use materials that will last Millions of years and not thousands, and Hundreds, do not even waste your time building it, because you will be dead and everyone building it will die in the future and that is what we are building is our Grandchildren children Box to live in.
 
 ## Keplers Box, Triangle, and Sphere
-Keplers wrote that if you take a Box, it is the safest place for humans to live, so you want to put it inside a Triangle, but Earthquakes can move them in any direction, so put them inside a Sphere. 
+Keplers wrote that if you take a Box, it is the safest place for humans to live, so you want to put it inside a Triangle, but Earthquakes can move them in any direction, so put them inside a Sphere.
+
+## Wizards and Witches
+[Wizards](https://github.com/Light-Wizzard/Perfect/wiki/Wizards) and [Witches](https://github.com/Light-Wizzard/Perfect/wiki/Witches)
 
