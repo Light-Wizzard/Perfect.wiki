@@ -9,5 +9,5 @@ Light has no Acceleration, therefore Static, and the complete Opposite of Dynami
 
 ## Can the Universe be Static?
 
-Light has no Acceleration, therefore Static, if the Universe was last Static, nothing would appear to move since it could not, so it is impossible.
+Light has no Acceleration, therefore Static, if the Universe was also Static, nothing would appear to move since it could not, so it is impossible.
 
