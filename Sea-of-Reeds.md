@@ -1,5 +1,5 @@
 # Sea of Reeds
-From the Meditraineen to Ballah Lake to Great Bitter Lake to Little Bitter Lake, to the Red Sea is just an imagery line.
+From the Mediterranean to Ballah Lake to Great Bitter Lake to Little Bitter Lake, to the Red Sea is just an imagery line.
 
 I want to show you how the Sea of Reeds forms in a series of images and places
 1. The Red Sea to Suez Gulf to the Mediterranean Ocean ![Sea of Reeds Forming](https://github.com/Light-Wizzard/Perfect/blob/main/images/sea-of-reeds-forming.png)
