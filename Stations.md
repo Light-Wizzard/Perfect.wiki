@@ -23,6 +23,14 @@ You have to build this box inside a sphere, so if the Pyramid tilts, you can lev
 
 This Sphere needs to be built like a Submarine, so build it like one, it needs to be crushproof, on the ground you will want to build it into a special type of Concrete, both in space and on the ground you need it to be both Air and Watertight to a very deep level.
 
+The Pyramid needs to have support all the way to solid rock, if you have to dig or drill to rock, it needs to be a huge support, in fact many, and they need to be living spaces, so they are maintained because if you fille them will concreate, they will fall apart over time.
+
+Think about Earth as Dirt, if that dirt goes underwater, or water flows under it, it will become open space, then all that is supporting it, is these tunnels you build straight down to the rock itself, and then make sure you really anchor into that rock, so it will not break over time, or shack to much during an Earthquake, you need to isolate the whole system from the Earth, over time you can connect all the dots and fill in all the holes the earth makes, removing all Earth in the process, those reducing the chance of failure due to erosion that is unseen.
+
+If you want to survive the End of Time, you need to decide how to build it first, the cost will be enough to convince everyone at no one can afford it, so it cannot be built using money, the Federal Reserve will love this plan since I work for them, I made sure to make a deal they cannot refuse, everyone that works for Trianry Sanctuary and builds these Stations, so so for Free, as in no money, and in exchange for labor, they provide the parts it needs to get started, but this is not about that subject, just the reality of the cost.
+
+The reason most people do not know about Freedom is due to Free Dumb, it comes in a Vaccine they give you at birth, after 60 years of studying how they only give you want is in them, you may never and never really ever want to be exposed to, the Corona Virus is a good example, I was born in Corona, and I talk about this word or spell a lot and for a good reason, if there is a Virus and you give it to someone strong, they might survive it, but anyone that comes into contact with anyone that got a vaccine will get it, they are spreading the Disease in fact, so never get a Vaccine, and you should rot in Hell if you ever allow your Children to be Vaccinated, just because you are too Lazy to Home School them.
+
 ## Wizards and Witches
 [Wizards](https://github.com/Light-Wizzard/Perfect/wiki/Wizards) and [Witches](https://github.com/Light-Wizzard/Perfect/wiki/Witches) are people who would want to work for Free to build Trinary Sanctuary, they are all Light Wizards, who would rater work for Free, and have true Freedom, and not just Free-Dumb known as working for Money and paying taxes till the day you Die at the End of Time. 
 
