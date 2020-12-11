@@ -6,10 +6,11 @@ Johann Friedrich Karl Asperger was an Austrian pediatrician, eugenicist, medical
 ## Known Aspies recorded in History
 There are Light and Dark Wizards which will include:
 
-1. Mosses
+1. Moses is also known as Moshe Rabbenu
 2. [Abert Einstein](https://github.com/Light-Wizzard/Perfect/wiki/Einstein)
 
 It will take time to fill this list of names which will include:
+
 1. Jesus Bar Abbas
 3. Johannes Kepler
 4. Sir Isaac Newton
