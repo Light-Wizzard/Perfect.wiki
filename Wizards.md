@@ -1,2 +1,2 @@
 # Wizards
-Wizards are Lifeforms who are the most Intelligent in their Field of Interest.
+Wizards are Lifeforms and not Gender-specific who are the most Intelligent in their Field of Interest.
