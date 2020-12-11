@@ -17,6 +17,12 @@ The Material you use will save your lives, so you want to build this part very s
 ## Keplers Box, Triangle, and Sphere
 Keplers wrote that if you take a Box, it is the safest place for humans to live, so you want to put it inside a Triangle, but Earthquakes can move them in any direction, so put them inside a Sphere.
 
+You build a box that 3 Generations of people can live in, meaning Family, their family, and their family, I did not repeat myself, me, my children, and my grandchildren, meaning they have a grandparent living with them, but if you can afford your own build it, otherwise build them all the same.
+
+You have to build this box inside a sphere, so if the Pyramid tilts, you can level your house, this needs to be done with a leveling system that is automated, and a good lock system, with shock absorbers built-in.
+
+This Sphere needs to be built like a Submarine, so build it like one, it needs to be crushproof, on the ground you will want to build it into a special type of Concrete, both in space and on the ground you need it to be both Air and Watertight to a very deep level.
+
 ## Wizards and Witches
 [Wizards](https://github.com/Light-Wizzard/Perfect/wiki/Wizards) and [Witches](https://github.com/Light-Wizzard/Perfect/wiki/Witches) are people who would want to work for Free to build Trinary Sanctuary, they are all Light Wizards, who would rater work for Free, and have true Freedom, and not just Free-Dumb known as working for Money and paying taxes till the day you Die at the End of Time. 
 
