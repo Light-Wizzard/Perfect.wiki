@@ -9,7 +9,7 @@ There are Light and Dark Wizards which will include:
 1. Moses is also known as Moshe Rabbenu
 2. [Abert Einstein](https://github.com/Light-Wizzard/Perfect/wiki/Einstein)
 
-It will take time to fill this list of names which will include:
+It will take time to fill this list of Light Wizards names which will include:
 
 1. Jesus Bar Abbas
 3. Johannes Kepler
