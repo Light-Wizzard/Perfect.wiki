@@ -4,7 +4,7 @@ Asperger Syndrome or AS is a condition on the Autism Spectrum, with generally hi
 Johann Friedrich Karl Asperger was an Austrian pediatrician, eugenicist, medical theorist, and medical professor for whom Asperger syndrome is named, he is best known for his early studies on mental disorders, specifically in children most commonly known as Asperger Syndrome or Aspies for short.
 
 ## Known Aspies recorded in History
-There are Light and Dark Wizards which will include:
+There both Light and Dark Wizards which will include:
 
 1. Moses is also known as Moshe Rabbenu
 2. [Abert Einstein](https://github.com/Light-Wizzard/Perfect/wiki/Einstein)
