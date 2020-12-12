@@ -1,4 +1,6 @@
 # Einstein
+Who wrote the formula E = MC<sup>2</sup>
+
 Albert Einstein only wrote about Alternate Universe’s in Alternate Realities, the Torah said God is All Light without Darkness, a Theory is something never proven, so it is not a fact, and not a way of explaining them, so this Theory is that God does not Exist, so we are talking about a Universe without Light without Darkness, or only the Darkness, even if it does exist, we cannot interact with Neutrinos, Theories are known as Science Fiction, and Trinary Science is only about God-based Science, where God is All Light without Darkness and that is the Force of Gravity, so I only base Trinary Science on Facts, and no Theories.
 
 The Military has my [ASVAB](https://www.nationalguard.com/the-asvab) Scores of 99%, in school I have a recorded IQ over 20 points higher than Einstein, my Father had the highest recorded IQ in the United States, most do not know this because he became a Junkie after my Mother Mary died at the age of 19, which makes Einstein legally retarded to me.
@@ -16,9 +18,9 @@ God is All Light without Darkness, got it, we both need to agree that God is Lig
 
 Still no help, Mass times Acceleration, sorry Light has no Accelerations, so Einstein took it out, that is how he Removed God, but the did not change the function at all, so what is Mass, well that is made of Atoms, and Atoms are made of a Shell of Neutrinos with Light without Darkness inside them, Electrons have Darkness and Light, so what did Newton say Energy is:
 
-E = MA2
+E = MA<sup>2</sup>
 What did Einstein change?
 
-He changed A to C, and took credit for it, that is called Plagiarism.
+He changed A to C, and took credit for it, that is called Plagiarism, you cannot rename a variable name and call it your Theory.
 
 
