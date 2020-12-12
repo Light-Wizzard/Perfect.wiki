@@ -23,4 +23,4 @@ What did Einstein change?
 
 He changed A to C, and took credit for it, that is called Plagiarism, you cannot rename a variable name and call it your Theory.
 
-
+Einstein tried to prove that C was different than A, by stating that the Speed of Light can be Accelerated, and we all know Light has no Acceleration, so take God out, meaning no Light without Darkness, and all you have left is Mass times its Acceleration, and that is not the same thing Einstein said, he said that C is a Constant for the Speed of Light, understand how retarded that logic is, that is the same Light he Removed called God, so if you are using Einstein’s Equations, you are using it wrong and it just happens to work due to Newton’s Laws.
