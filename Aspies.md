@@ -12,8 +12,8 @@ There both Light and Dark Wizards which will include:
 It will take time to fill this list of Light Wizards names which will include:
 
 1. Jesus Bar Abbas
-3. Johannes Kepler
-4. Sir Isaac Newton
-5. Edmond Halley
+2. Johannes Kepler
+3. Sir Isaac Newton
+4. Edmond Halley
 5. Nikola Tesla
 6. Jeffrey Scott Flesher
