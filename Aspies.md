@@ -3,6 +3,9 @@ Asperger Syndrome or AS is a condition on the Autism Spectrum, with generally hi
 
 Johann Friedrich Karl Asperger was an Austrian pediatrician, eugenicist, medical theorist, and medical professor for whom Asperger syndrome is named, he is best known for his early studies on mental disorders, specifically in children most commonly known as Asperger Syndrome or Aspies for short.
 
+## Aspies Wizard
+Aspies Wizard are people like the List below of Aspies with a High IQ, and there are many on the planet today, even with IQ's over 180, but we all tend to be Absolue, meaning we only see things our way, and often cannot change our views without a lot of work, so we may sound Argent, Condescending, and in Charge of the World, but we have no clue how to act that way, we just are Absolute, and that is why.
+
 ## Known Aspies recorded in History
 There both Light and Dark Wizards which will include:
 
