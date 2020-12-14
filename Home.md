@@ -13,7 +13,7 @@ People who want to test Einstein’s theory can now do it, if you want to live i
 
 We can put cameras on all these Molds and see if they transform into Machines, since they are now the Metal, and do not have God, they can now use Centrifugal force to build their Star Gate, so they can get back to this once because you cannot build it within a Universe with God in it, and that is what these Molds are, and nothing more, nothing less, than blocks of Metal with really dumb humans in them, whom will get into this Mold, knowing there is no way to build your way out, that is now as crazy as wanting to, since that is the only way you can, and I just proved it, just build it and find out, you can record these molds till the End of Time, but do not ever expect anyone to walk back out of it, once they jump or run into it, they are not coming back, so now we have Molds we can use to build something useful, and that is what this site is all about.
 
-If you do build these Molds, make them Round, now have everyone that wants to prove Einstein right, needs to jump in first, make sure they have a Table thrown in, and also throw in a Mirror and a Table Saw, it cannot use Electricity since that is all God is, so it must be metal, now tell them to look for the Table Saw first, if they cannot find it, they have to use the Mirror to get out, so first look into the Mirror and see what you saw, now that you can see the saw, take it and cut the Table in half, now take the two halves and put them together, two halves make a hole, now crawl out of it using Centrifugal Force as Gravity.
+If you do build these Molds, make them Round, now have everyone that wants to prove Einstein right, needs to jump in first, make sure they have a Table thrown in, and also throw in a Mirror and a Table Saw, it cannot use Electricity since that is all God is, so it must be metal, now tell them to look for the Table Saw first, if they cannot find it, they have to use the Mirror to get out, so first look into the mirror and see what you saw, now that you can see the saw, take it and cut the Table in half, now take the two halves and put them together, two halves make a hole, now crawl out of it using Centrifugal Force as Gravity.
 
 ## Now the Sales pitch that is Free unless you want to burn down a Tree.
 All my books are free online at http://LightWizzard.com, but it cost Money to Print them or push ePubs to your device.
@@ -31,7 +31,7 @@ Amazon
 * :book: Book https://www.amazon.com/Principles-Trinary-Universe-according-Johannes/dp/1795429186/
 * :computer: ePub https://www.amazon.com/Principles-Trinary-Universe-according-Johannes-ebook/dp/B086D24HX9
 
-You can also get it at any major bookstore, but I would recommend reading it, if you want to know all the details about the Math, you will not find them in the code as much.
+You can also get it at any major bookstore, but I would recommend reading it, if you want to know all the details about Math, you will not find them in the code as much.
 
 ## Truth
 
