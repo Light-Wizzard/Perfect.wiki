@@ -2,7 +2,7 @@ Ashkenazi Masonic Order
 
  
 
-1. God is All Light without Darkness 
+1.     God is All Light without Darkness 
 
 2.     Atoms are Neutrinos and Light without Darkness inside 
 
