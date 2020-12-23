@@ -20,4 +20,4 @@ It will take time to fill this list of Light Wizards names which will include:
 3. Sir Isaac Newton
 4. Edmond Halley
 5. Nikola Tesla
-6. Jeffrey Scott Flesher
+6. Jeffrey Scott Flesher who is also known as the Author or me in the Flesh
