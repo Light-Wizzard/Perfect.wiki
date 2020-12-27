@@ -5,4 +5,4 @@ that can not only Balance the batteries individually, but all run them in Series
 depending on our needs for the demand of Amperage or Voltage.
 ![Battery-Pack-1](https://github.com/Light-Wizzard/Perfect/blob/main/images/Battery-Pack-0001.png)
 
-![Battery-Pack-2](https://github.com/Light-Wizzard/Perfect/blob/main/images/Battery-Pack-0001.png)
+![Battery-Pack-2](https://github.com/Light-Wizzard/Perfect/blob/main/images/Battery-Pack-0020.png)
