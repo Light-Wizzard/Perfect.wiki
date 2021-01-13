@@ -39,3 +39,11 @@ As a Function of Time and Distance, also known as Frequency and Wavelength, we u
 We need to view Electricity as the Electron flows
 
 ![Trinary math helix](https://github.com/Light-Wizzard/The-Principles-Of-The-Trinary-Universe/blob/master/images/trinary-math-helix-0026.png)
+
+Green is Ground but it is clear is a floating Ground and has a DC reference offset, but looking at an AC signal, we see a sinewave, on the X-Axis or 0 Ground reference line, we see how and why the Electron will orbit around the Atom, it is Ground to it, and it always orbits around the ground, and why Gravity works, it is the attraction, and the Y-Axis and Z-Axis, all define an Electrical Waveform in 3 Dimension of Space.
+
+Once we view our out Suns Frequency and understand the body of the waveform, we know what to look for at the End of its Time, or when if changes Frequency
+
+![Fish](https://github.com/Light-Wizzard/The-Principles-Of-The-Trinary-Universe/blob/master/images/fish.wave.png)
+
+NASA said 2033 and Newton said 2061, both say our Magnetosphere is going to decay to 0 before it builds back up.
