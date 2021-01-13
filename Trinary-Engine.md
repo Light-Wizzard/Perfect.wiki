@@ -47,3 +47,5 @@ Once we view our out Suns Frequency and understand the body of the waveform, we 
 ![Fish](https://github.com/Light-Wizzard/The-Principles-Of-The-Trinary-Universe/blob/master/images/fish.wave.png)
 
 NASA said 2033 and Newton said 2061, both say our Magnetosphere is going to decay to 0 before it builds back up.
+
+The Fish's body is the frequency of its travel through space, it crosses the Galatic Disk, last time around 3 million years ago, so our Planet needs to change its Frequency, or Sun needs to every decade, but our Planet only does this every once in a while on a schedule you can set your watch to.
