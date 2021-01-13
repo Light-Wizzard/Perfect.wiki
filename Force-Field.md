@@ -30,13 +30,19 @@ Trinary Marker 1/137 = 0.0072992700729
 
 Track Number: 3 Rings of Magnetic Force Fields, List of all Ring Force Fields for known Trinary Engines
 
+Galaxies
+
 1. Ring Galaxy = 0.000000000000001
 2. Ring Galaxy = 0.00000000000001
 3. Ring Galaxy = 0.0000000000001
 
+Suns
+
 1. Ring Sun = 0.00001
 2. Ring Sun = 0.0001
 3. Ring Sun = 0.001
+
+Planets
 
 1. Ring Planet = 0.0001
 2. Ring Planet = 0.001
