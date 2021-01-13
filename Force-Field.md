@@ -73,3 +73,4 @@ I call the Galaxy our Spacecraft since it is the largest body in our World, mean
 
 I will use numbers that have some type of ratio, Spacecraft Radius in miles = .5, we will say it is 1 mile in diameter, a nice sized spacecraft, so our Engine Size in miles in diameter = 0.01, and the rest is living space.
 
+Kepler looked at it using the Galaxy as our Spacecraft represented by a Sphere, and a Box represents our Sun or Living space, and a Pyramid represents our Earth or Trinary Engine, as such, all Kepler's Laws apply, as well as Newton's.
