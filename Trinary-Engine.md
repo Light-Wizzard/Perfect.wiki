@@ -27,3 +27,9 @@ This is based on the Torah before the 4th Century and was known as the Force of 
 ![Trinary Math](https://github.com/Light-Wizzard/The-Principles-Of-The-Trinary-Universe/blob/master/images/trinary-math.png)
 
 This is Calculus, and Newton did not invent it but discovered it in the Torah, and I will only talk about the ones written before the 4th Century.
+
+We know this as Electricity or our Brainwave, so it is our Soul.
+
+![Trinary math reduced](https://github.com/Light-Wizzard/Perfect/blob/main/images/trinary-math-reduced-video.png)
+
+To fully understand how this all fits together like a Biblical Puzzle, you have to understand Torah or Bible Code is also known as Witchraft, and why Kepler, Newton, Galileo, Franklin, and Telsa, studied Witchcraft and Alchemy, but Math is not that hard to understand.
