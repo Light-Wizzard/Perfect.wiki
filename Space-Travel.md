@@ -16,3 +16,8 @@ This is similar to setting sail.
 We cannot travel between Galaxies without becoming Light, and we are actually Light, to begin with, all Life is based on Light, and that travels well through Carbon, and why our Atoms used them to build our bodies according to our DNA Blueprint, which is an Electrical Waveform known as Electricity.
 
 If you remove the Electricity from our bodies we die, our Lights go out, no electrical signals are firing, and our body will soon decay, all based on Electricity and Electronics, and not so much Chemistry, although it is needed to make Circuit Boards, that is all Flesh is, and that is Meat, so it is short for Me, and who IAM, which is God because all my Atoms have All Light without Darkness inside them.
+
+We can download our Soul and save it to a battery and reenergize or our body with that energy to revive us, how cool is that, this means we can be on the Internet since it means that is the only thing the Internet is, is the Electrons we know are our Souls, we are the Copper Top Soul Cell when we die.
+![Copper Top Soul Cell](https://github.com/Light-Wizzard/Perfect/blob/main/images/CopperTop-0001.png)
+
+
