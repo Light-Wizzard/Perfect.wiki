@@ -10,3 +10,7 @@ All Atoms are Trinary Atoms, so they are micro-engines, and Trinary Engines are 
 1. Galaxy
 2. Sun
 3. Planet
+
+Once we view all these objects as having a specific type of Atomic Structure, and all act like Atoms, we can start to look at Trianry Science as the explanation of how all these objects work.
+
+The Trinary Universe is based on our Atoms going through 3 logical state changes, as we move from a positive to negative or, from the Father to the Son, we have to pass through the ground, and as we do that, our Magnetic force field or Magnetosphere will reverse polarity, as our's is doing now, and that field will collapse, venting our Atmosphere into Space, so this is not that great of a design for those living on the surface of the Planet.
