@@ -10,3 +10,5 @@ Think of our Universe as Dynamic, it can move in all directions at once, we view
 ![Galaxy](https://github.com/Light-Wizzard/Perfect/blob/main/images/galaxy-video.png)
 
 We can use the [Galaxy Calculator](https://github.com/Light-Wizzard/galaxy-calculator) to find a Track we need to be on to get where we want to go, making the math easy, we are being dragged at a rate that determines our Frequency and Wavelength we travel on.
+
+This is similar to setting sail.
