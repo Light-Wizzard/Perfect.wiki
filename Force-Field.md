@@ -61,6 +61,8 @@ Our Earth's AP = 0.0962109, this is based on our Core, this can be calculated us
 
 AP = Engine-Density * (1/760), as such,  Engine-Ring-Frequency = Engine-Size * Engines-Second-Ring - AP
 
+This comes down to engineering a shell that must act like our Galaxy, it needs to be made of a material that can handle being punched through by Micrometerorites, and you have a Bullet Gell to stop it, but if the Engines is running, that that should never happen, the concept is to generate an Electromagnetic Force Field around the Spacecraft, based on this Engines Rings, these Rings are Magnetic Force Fields, so think Valance Rings, there are 3 of them, and they have the same rules, this is what I am talking about, the corridor these Electrons obit its Atom, but we are inside the Proton Atom, that is inside another Neutron Atom, and the core is the Electron Atom, and this is where you need a [Star Gate](https://github.com/Light-Wizzard/Perfect/wiki/Star-Gate).
+
 ## Spacecraft
 To build a Force Field around an Object such as a Spacecraft, we must have the Craft being the Galaxy, so it is a Proton, so it must always be Positive on the Outside, this is really important, and it must have a Sun, this means the spacecraft has to have a Sphere built inside another Sphere, and the Shape is important, so this is inside the spacecraft, but must be independent of it, and it is the Neutron, and this is the Living Space for all life, and now we have the Planet, it is the Core of the Spacecraft, and also an independent Sphere, and it is the Electron, so it is the Energy Source of power for the Spacecraft.
 
