@@ -18,5 +18,6 @@ The Trinary Universe is based on our Atoms going through 3 logical state changes
 Nikola Tesla wrote that there is a 3 Phase Energy that has this pattern
 ![Trinary Math 369](https://github.com/Light-Wizzard/The-Principles-Of-The-Trinary-Universe/blob/master/images/trinary.math.369.png)
 
+Each of these phases is a result of these 3 Logical State Changes.
 
-![]()
+![Trinary Engine poles](https://github.com/Light-Wizzard/The-Principles-Of-The-Trinary-Universe/blob/master/images/trinary-engine-poles-0001.png)
