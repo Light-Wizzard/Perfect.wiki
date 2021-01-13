@@ -32,4 +32,6 @@ We know this as Electricity or our Brainwave, so it is our Soul.
 
 ![Trinary math reduced](https://github.com/Light-Wizzard/Perfect/blob/main/images/trinary-math-reduced-video.png)
 
-To fully understand how this all fits together like a Biblical Puzzle, you have to understand Torah or Bible Code is also known as Witchraft, and why Kepler, Newton, Galileo, Franklin, and Telsa, studied Witchcraft and Alchemy, but Math is not that hard to understand.
+To fully understand how this all fits together like a Biblical Puzzle, you have to understand Torah or Bible Code is also known as Witchcraft, and why Kepler, Newton, Galileo, Franklin, and Telsa, studied Witchcraft and Alchemy, but Math is not that hard to understand.
+
+As a Function of Time and Distance, also known as Frequency and Wavelength, we understand this relationship.
