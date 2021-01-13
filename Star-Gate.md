@@ -1,4 +1,6 @@
 # Star Gate
+A Star Gate is a round ring made of various materials that can be used to focus massive amounts of Electrons, now do not think Electricity, but down to the Electrons in it, we make a wall of Electrons that are very thin as a layer of electrons, but a pool of electrons painted inside of it, this is due to a high-frequency electromagnetic force field that can be generated using it, if it is tuned, or created right, it will resonate at a specific frequency that humans can live in or around, is more to the point, since only Dead Souls live in the Ring, and is in fact what we are looking at, a Soul is an Electron, we are only one electron in our Body, and we perceive our reality as Light inside a body of Flesh.
+
 A Star Gate is made of 3 types of Material:
 
 1. Silver
