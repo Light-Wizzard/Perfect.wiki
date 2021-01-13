@@ -12,3 +12,5 @@ Think of our Universe as Dynamic, it can move in all directions at once, we view
 We can use the [Galaxy Calculator](https://github.com/Light-Wizzard/galaxy-calculator) to find a Track we need to be on to get where we want to go, making the math easy, we are being dragged at a rate that determines our Frequency and Wavelength we travel on.
 
 This is similar to setting sail.
+
+We cannot travel between Galaxies without becoming Light, and we are actually Light, to begin with, all Life is based on Light, and that travels well through Carbon, and why our Atoms used them to build our bodies according to our DNA Blueprint, which is an Electrical Waveform known as Electricity.
