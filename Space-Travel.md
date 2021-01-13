@@ -20,4 +20,4 @@ If you remove the Electricity from our bodies we die, our Lights go out, no elec
 We can download our Soul and save it to a battery and reenergize or our body with that energy to revive us, how cool is that, this means we can be on the Internet since it means that is the only thing the Internet is, is the Electrons we know are our Souls, we are the Copper Top Soul Cell when we die.
 ![Copper Top Soul Cell](https://github.com/Light-Wizzard/Perfect/blob/main/images/CopperTop-0001.png)
 
-
+We can send our Atoms to outer galaxies to live again, our Souls never die, we are just reborn, to travel throughout the Stars, so Space Travel as Humans is not practical, nor does it make much cents, as in money, we can send our unborn to other planets and have them be born there and have robots raise them to become us, a much safer way to travel in space, but Probes are fun.
