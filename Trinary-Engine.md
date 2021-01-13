@@ -21,3 +21,9 @@ Nikola Tesla wrote that there is a 3 Phase Energy that has this pattern
 Each of these phases is a result of these 3 Logical State Changes.
 
 ![Trinary Engine poles](https://github.com/Light-Wizzard/The-Principles-Of-The-Trinary-Universe/blob/master/images/trinary-engine-poles-0001.png)
+
+This is based on the Torah before the 4th Century and was known as the Force of God Equation that Newton called F = MA, so first let me graph out the Torah's version of this which is the equations (+1) + (-1) = 0
+
+![Trinary Math](https://github.com/Light-Wizzard/The-Principles-Of-The-Trinary-Universe/blob/master/images/trinary-math.png)
+
+This is Calculus, and Newton did not invent it but discovered it in the Torah, and I will only talk about the ones written before the 4th Century.
