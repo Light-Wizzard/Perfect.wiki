@@ -1,3 +1,6 @@
 # Space Travel
 I will not use any form of Rocket power, since it is not required, only the understanding of how our Galaxy and Sun move, and they move very fast, but also do not use Rocket power, nor require it, nor does Centrifugal Force have anything to do with it, it is all about Trinary Energy, meaning Atoms with 3 Logical State Changes, and that is what we will use move through Space, thus Space Travel.
 
+I talked about [Space](https://github.com/Light-Wizzard/Perfect/wiki/Space) and now I need to take this to a new level, I want you to imagine that we are in space, not hard to do since we are, it is only how you are that makes any sense, so we are made of Atoms with All Light without Darkness inside, just like the Torah or Bible state is God, and Newton said was the Force of Gravity in all his Equations, so the Mass of these Atoms times their acceleration is what F = MA is all about, and all the math we need to not need Rockets to move in space.
+
+Our Planet is a [Trinary Engine](https://github.com/Light-Wizzard/Perfect/wiki/Trinary-Engine), so we need to memic how it works, and I will use a [Star-Gate](https://github.com/Light-Wizzard/Perfect/wiki/Star-Gate) for this, and when energized in space, it will move in the direction you apply your vectors of flux to.
