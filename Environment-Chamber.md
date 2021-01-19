@@ -58,4 +58,8 @@ The reality of everything real is knowing Today is all we have, and the Future i
 
 Make a Box, call it an Environment Chamber, and build it for everyone in your Environment, that you want to be in should tomorrow ever come, and best it is hope, at worse it was a dream, but the nightmare of what if, what if this, what if that, in the end, we are making a coffin.
 
+## Plan
+My plan is simple, build an Environment Chamber that I can live in, from day to day, without having to worry about tomorrow or any future that we all do not know, but would like to believe we do, we build what we can afford when we can afford it and hope our plan works for us.
+
+I will update this project page with links to files like images, Blender Files, CAD Files, or as an Unreal-Engine Game.
 
