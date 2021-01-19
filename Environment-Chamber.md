@@ -37,5 +37,25 @@ The Seats are another module, we cannot really design around them, or design wit
 ## Air-Box
 When it comes to filtering Air, you have limited ways in which to do this, when it comes to proving air when none outside this chamber exists, is another issue, how do we do this on a budget, all this cost money, and how much depends on how much you can afford, and why I need to make sure I take all Do-It-Yourselfers (DIY) projects with this in mind.
 
+We need to create an environment that has a regulated humidity, the air must fully circulate and exit at more than one location, vented seats that pull a vacuum are required, so air comes in from many places, but exits out of a vacuum, this is due to positive force air system, it is more like sitting inside an Aircraft or Submarine, it is pressurized.
+
+Hot and Cold need to be regulated as well, and not in the normal AC or Heat pump system, that will not work under battery power, and everything in our system must run from a battery.
+
+## Event
+The Event is when our Magentospere reverses polarity or settles down, meaning it is not on the move and the Magnetic and Actual poles are in alignment again, I will call this the End of Time Event, NASA has this date in 2033, and if memory serves me right, in 2032 we have a near-Earth Object when our Magnetosphere is at its weakest point, regardless of what anyone believes will happen, this event where our Magnetosphere getting back on track most happen, and since we all know I have no proof that this will happen the way I stated, other than my belief in the Torah or Bible, but only base this on Science, and not Theory.
+
+## Aftermath
+The aftermath is what we need to only dream about, or have nightmares, having PTSD I experience these things differently than most, having no REM sleep in decades has made my dream states lucid, so how I see the future is not that different than most others, I want to believe this will just be something that is snap and over and no one noticed it happened, at the rate our Atmosphere is decaying tells a much different image in my mind, like Meteorite showers with no Magnetosphere, that might not be fun, knowing it is the only thing holding in our Atmosphere would be the first clue this is not going to be fun, and believing nothing will happen, that is called insane, it is happening right now, our Magnetic field is decaying at 5% a year, we can talk about this all day long and understand the science behind it at the same time, we fail to plan or plan to fail.
+
+## Today
+Today is just one movement in Time, tomorrow never comes, because once it does it is Today, and yesterday is not Today nor tomorrow but is gone just the same, so how do we plan for a future that we do not understand, and the answer is simple, we only plan for what we want to, and today it is not tomorrow, since that never comes, and why no one plans to fail, but fails to plan, and all because of Today, tomorrow no problem, but today, I have other things to do, and today is a Good Day to Die since we will all be dead tomorrow, maybe not the day after today, but come tomorrow, be we all die in one day, or one day, and hopefully not all on this same day, so today we plan for never, since never always comes, and never is easier to plan for, so today I am done.
+
+## Future
+The Future is only what it is when it gets there, and personally, that day never comes since in reality it never exists much like tomorrow because when it gets there it is here and that is today, and this is not the future, nor the past, it just this movement in time, and why no one makes plans for any Future since they know once it gets here, it is never what we wanted.
+
+## Reality
+The reality of everything real is knowing Today is all we have, and the Future is just some Dream of Tomorrow because we are too busy today to think about tomorrow, and what that Reality might be like in 10 years from now, a Reality without a Magnetosphere is not the Future most people would want to have to plan for, yet that is our Reality, and tomorrow that will not change, nor anytime in our Future, this is Reality, and now we need to a Plan.
+
+Make a Box, call it an Environment Chamber, and build it for everyone in your Environment, that you want to be in should tomorrow ever come, and best it is hope, at worse it was a dream, but the nightmare of what if, what if this, what if that, in the end, we are making a coffin.
 
 
