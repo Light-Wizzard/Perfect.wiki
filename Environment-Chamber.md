@@ -19,10 +19,23 @@ If you have to move everywhere inside a cockpit, you would want it to be self-co
 
 The front window will be a widescreen TV monitor, the unit itself can be built inside a room, and collapses to fit through a 28" wide door, it is basically two 28" frames that can fold to collapse inward for moving, as well as expanding out in-depth, you have two 10" touchscreens for interaction with, not too big, but not too small, more like a personal device, but could be put up on the big screen, the concept is simple, two people can sit in this unit to work during office hours, this is a portable office in this capacity, so it has a virtual environment for video conferencing, allowing two people to work on a different task while viewing a commonly shared environment at the same time, this would be great in Computer-Aided Manufacturing, where two or more people are working on CAD programs and can use Unreal-Engine as an Interface.
 
+I will talk about this project from the perspective of the images I make using either Blender or Unreal-Engine.
+
 ## Unreal-Engine
 I Forked it [https://github.com/Light-Wizzard/UnrealEngine](https://github.com/Light-Wizzard/UnrealEngine)
 
 ## Blender
 [https://www.blender.org/](https://www.blender.org/)
+
+If you do not know these applications do not worry, they are not required, only what I used to make the images, so I can show them to you, so we are looking at something we can understand, and not so much as an abstract concept.
+
+## Modules
+Each Module is designed to do a specific function, for example, the Air-Box, this is a key system component, it not only filters all air in and out of the Environment Chamber, but it must provide forced air, or a positive air pressure system at all times, and that is not easy, and we do not want this to be noisy, so fans and pumps and anything electronic, is separated from the chamber, and these have to be Oxygen safe, and this is a huge concern since I am on oxygen at times, and this means a whole new way of thinking when it comes to this Environment.
+
+The Seats are another module, we cannot really design around them, or design with anyone in mind, do we use Air or Foam, or suspended material like a cot, too many choices, so why not use all 3, the seat frames can be aluminum or carbon tubing, carbon being the more expensive but better solution, wood is not acceptable for many reasons, but fiberglass is, but we need to keep outgassing as the number one concern.
+
+## Air-Box
+When it comes to filtering Air, you have limited ways in which to do this, when it comes to proving air when none outside this chamber exists, is another issue, how do we do this on a budget, all this cost money, and how much depends on how much you can afford, and why I need to make sure I take all Do-It-Yourselfers (DIY) projects with this in mind.
+
 
 
