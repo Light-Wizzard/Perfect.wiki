@@ -12,6 +12,11 @@
 
 I will try to fully explain how to use Wine and Mono on any Linux Distribution so you can run Windows 10 applications.
 
+Note that any text you see with a line through it or strike out characters,
+this is due to Markdown converting the tilde key ~ into a strick out character, 
+it should only do this if you have two tilde keys in a row,
+in this case, it sees one at the beginning and one in another part of the same line and treats it incorrectly.
+
 To install a Wine or Windows 10 system in Linux you need to set two things, the Wine Architech called WINEARCH to win32 or win64,
 and you need a Wine Prefix pointing to the folder where Wine is installed for that WINEARCH,
 to keep it simple I will make 2 system folders called WINEPREFIX=~/win32 and WINEPREFIX=~/win64 and update the default ~/.wine.
@@ -530,6 +535,7 @@ env WINEPREFIX=~/win64 /usr/bin/wine C:\\windows\\command\\start.exe /Unix ~/win
 ```bash
 cd ~/Downloads
 ```
+
   
 ```bash
 WINEARCH="${WINEARCH:-win64}" WINEPREFIX=${WINEPREFIX:-~/.wine} wine ~/Downloads/CircuitMakerSetup.exe
