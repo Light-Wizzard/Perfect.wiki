@@ -587,14 +587,14 @@ njcwp_trial | NJStar Chinese Word Processor trial (NJStar, 2015)  | y | y
 njjwp_trial | NJStar Japanese Word Processor trial (NJStar, 2009)  | y | y
 nook | Nook for PC (e-book reader) (Barnes & Noble, 2011)  | y | y
 npp | Notepad++ (Don Ho, 2019)  | y | y
-office2003pro | Microsoft Office 2003 Professional (Microsoft, 2002) 
-office2007pro | Microsoft Office 2007 Professional (Microsoft, 2006) 
+office2003pro | Microsoft Office 2003 Professional (Microsoft, 2002)  | y | y
+office2007pro | Microsoft Office 2007 Professional (Microsoft, 2006)  | y | y
 office2013pro | Microsoft Office 2013 Professional (Microsoft, 2013)  | y | y
 ollydbg110 | OllyDbg (ollydbg.de, 2004)  | y | y
 ollydbg200 | OllyDbg (ollydbg.de, 2010)  | y | y
 ollydbg201 | OllyDbg (ollydbg.de, 2013)  | y | y
 openwatcom | Open Watcom C/C++ compiler (can compile win16 code!) (Watcom, 2010)  | y | y
-protectionid | Protection ID (CDKiLLER & TippeX, 2016) [cached]
+protectionid | Protection ID (CDKiLLER & TippeX, 2016)  | y | y
 psdk2003 | MS Platform SDK 2003 (Microsoft, 2003)  | y | y
 psdkwin71 | MS Windows 7.1 SDK (Microsoft, 2010)  | y | y
 qqintl | QQ International Instant Messenger 2.11 (Tencent, 2014)  | y | y
@@ -619,9 +619,9 @@ wme9 | MS Windows Media Encoder 9 (broken in Wine) (Microsoft, 2002)  | y | y
 
 * Library
 
-Library DLL | Description of Library DLL Date Dependancies | win32 | win64
------------ | -------------------------------------------- | ----- | -----
-allcodecs | All codecs (dirac, ffdshow, icodecs, cinepak, l3codecx, xvid) except wmp (various, 1995-2009)  | y | y
+Library DLL | Description of Library DLL Date | win32 | win64
+----------- | ------------------------------- | ----- | -----
+allcodecs | All codecs except wmp (various, 1995-2009)  | y | y
 amstream | MS amstream.dll (Microsoft, 2011)  | y | y
 art2k7min | MS Access 2007 runtime (Microsoft, 2007)  | y | y
 art2kmin | MS Access 2000 runtime (Microsoft, 2000)  | y | y
@@ -632,7 +632,7 @@ cabinet | Microsoft cabinet.dll (Microsoft, 2002)  | y | y
 cinepak | Cinepak Codec (Radius, 1995)  | y | y
 cmd | MS cmd.exe (Microsoft, 2004)  | y | y
 cnc_ddraw | Reimplentation of ddraw for CnC games (CnCNet, 2020)  | y | y
-comctl32ocx | MS comctl32.ocx and mscomctl.ocx, comctl32 wrappers for VB6 (Microsoft, 2012)  | y | y
+comctl32ocx | MS comctl32.ocx and mscomctl.ocx, comctl32 (Microsoft, 2012)  | y | y
 comctl32 | MS common controls 5.80 (Microsoft, 2001)  | y | y
 comdlg32ocx | Common Dialog ActiveX Control for VB6 (Microsoft, 2012)  | y | y
 crypt32 | MS crypt32 (Microsoft, 2004)  | y | y
@@ -667,17 +667,17 @@ d3dx9_42 | MS d3dx9_42.dll (Microsoft, 2010)  | y | y
 d3dx9_43 | MS d3dx9_43.dll (Microsoft, 2010)  | y | y
 d3dx9 | MS d3dx9_??.dll from DirectX 9 redistributable (Microsoft, 2010)  | y | y
 d3dxof | MS d3dxof.dll from DirectX user redistributable (Microsoft, 2010)  | y | y
-d9vk010 | Vulkan-based D3D9/D3D10/D3D11 implementation for Linux / Wine (0.10) (Joshua Ashton, 2019)  | y | y
-d9vk011 | Vulkan-based D3D9/D3D10/D3D11 implementation for Linux / Wine (0.11) (Joshua Ashton, 2019)  | y | y
-d9vk012 | Vulkan-based D3D9/D3D10/D3D11 implementation for Linux / Wine (0.12) (Joshua Ashton, 2019)  | y | y
-d9vk013f | Vulkan-based D3D9/D3D10/D3D11 implementation for Linux / Wine (0.13f) (Joshua Ashton, 2019)  | y | y
-d9vk013 | Vulkan-based D3D9/D3D10/D3D11 implementation for Linux / Wine (0.13) (Joshua Ashton, 2019)  | y | y
-d9vk020 | Vulkan-based D3D9/D3D10/D3D11 implementation for Linux / Wine (0.20) (Joshua Ashton, 2019)  | y | y
-d9vk021 | Vulkan-based D3D9/D3D10/D3D11 implementation for Linux / Wine (0.21) (Joshua Ashton, 2019)  | y | y
-d9vk022 | Vulkan-based D3D9/D3D10/D3D11 implementation for Linux / Wine (0.22) (Joshua Ashton, 2019)  | y | y
-d9vk030 | Vulkan-based D3D9/D3D10/D3D11 implementation for Linux / Wine (0.30) (Joshua Ashton, 2019)  | y | y
-d9vk040 | Vulkan-based D3D9/D3D10/D3D11 implementation for Linux / Wine (0.40.1) (Joshua Ashton, 2019)  | y | y
-d9vk | Vulkan-based D3D9/D3D10/D3D11 implementation for Linux / Wine (latest) (Joshua Ashton, 2019)  | y | y
+d9vk010 | Vulkan-based  (0.10) (Joshua Ashton, 2019)  | y | y
+d9vk011 | Vulkan-based  (0.11) (Joshua Ashton, 2019)  | y | y
+d9vk012 | Vulkan-based  (0.12) (Joshua Ashton, 2019)  | y | y
+d9vk013f | Vulkan-based  (0.13f) (Joshua Ashton, 2019)  | y | y
+d9vk013 | Vulkan-based  (0.13) (Joshua Ashton, 2019)  | y | y
+d9vk020 | Vulkan-based  (0.20) (Joshua Ashton, 2019)  | y | y
+d9vk021 | Vulkan-based  (0.21) (Joshua Ashton, 2019)  | y | y
+d9vk022 | Vulkan-based  (0.22) (Joshua Ashton, 2019)  | y | y
+d9vk030 | Vulkan-based  (0.30) (Joshua Ashton, 2019)  | y | y
+d9vk040 | Vulkan-based  (0.40.1) (Joshua Ashton, 2019)  | y | y
+d9vk | Vulkan-based  (latest) (Joshua Ashton, 2019)  | y | y
 dbghelp | MS dbghelp (Microsoft, 2008)  | y | y
 devenum | MS devenum.dll from DirectX user redistributable (Microsoft, 2010)  | y | y
 dinput8 | MS DirectInput 8 from DirectX user redistributable (Microsoft, 2010)  | y | y
@@ -685,8 +685,8 @@ dinput | MS dinput.dll; breaks mouse, use only on Rayman 2 etc. (Microsoft, 2010
 dirac | The Dirac directshow filter v1.0.2 (Dirac, 2009)  | y | y
 directmusic | MS DirectMusic from DirectX user redistributable (Microsoft, 2010)  | y | y
 directplay | MS DirectPlay from DirectX user redistributable (Microsoft, 2010)  | y | y
-directshow | DirectShow runtime DLLs (amstream, qasf, qcap, qdvd, qedit, quartz) (Microsoft, 2011)  | y | y
-directx9 | MS DirectX 9 (Deprecated, no-op) (Microsoft, 2010)  | y | y
+directshow | DirectShow runtime DLLs (Microsoft, 2011)  | y | y
+directx9 | MS DirectX 9 (Deprecated) (Microsoft, 2010)  | y | y
 dmband | MS dmband.dll from DirectX user redistributable (Microsoft, 2010)  | y | y
 dmcompos | MS dmcompos.dll from DirectX user redistributable (Microsoft, 2010)  | y | y
 dmime | MS dmime.dll from DirectX user redistributable (Microsoft, 2010)  | y | y
@@ -705,7 +705,7 @@ dotnet30sp1 | MS .NET 3.0 SP1 (Microsoft, 2007)  | y | y
 dotnet30 | MS .NET 3.0 (Microsoft, 2006)  | y | y
 dotnet35sp1 | MS .NET 3.5 SP1 (Microsoft, 2008)  | y | y
 dotnet35 | MS .NET 3.5 (Microsoft, 2007)  | y | y
-dotnet40_kb2468871       MS .NET 4.0 KB2468871 (Microsoft, 2011)  | y | y
+dotnet40_kb2468871 | MS .NET 4.0 KB2468871 (Microsoft, 2011)  | y | y
 dotnet40 | MS .NET 4.0 (Microsoft, 2011)  | y | y
 dotnet452 | MS .NET 4.5.2 (Microsoft, 2012)  | y | y
 dotnet45 | MS .NET 4.5 (Microsoft, 2012)  | y | y
@@ -717,7 +717,7 @@ dotnet472 | MS .NET 4.7.2 (Microsoft, 2018)  | y | y
 dotnet48 | MS .NET 4.8 (Microsoft, 2019)  | y | y
 dotnetcore2 | MS .NET Core Runtime 2.1 LTS (Microsoft, 2020)  | y | y
 dotnetcore3 | MS .NET Core Runtime 3.1 LTS (Microsoft, 2020)  | y | y
-dotnetcoredesktop3       MS .NET Core Desktop Runtime 3.1 LTS (Microsoft, 2020)  | y | y
+dotnetcoredesktop3 | MS .NET Core Desktop Runtime 3.1 LTS (Microsoft, 2020)  | y | y
 dotnet_verifier | MS .NET Verifier (Microsoft, 2016)  | y | y
 dpvoice | Microsoft dpvoice dpvvox dpvacm Audio dlls (Microsoft, 2002)  | y | y
 dsdmo | MS dsdmo.dll (Microsoft, 2010)  | y | y
@@ -728,69 +728,69 @@ dxdiagn_feb2010 | DirectX Diagnostic Library (February 2010) (Microsoft, 2010)  
 dxdiagn | DirectX Diagnostic Library (Microsoft, 2011)  | y | y
 dxdiag | DirectX Diagnostic Tool (Microsoft, 2010)  | y | y
 dxtrans | MS dxtrans.dll (Microsoft, 2002)  | y | y
-dxvk054 | Vulkan-based D3D11 implementation for Linux / Wine (0.54) (Philip Rebohle, 2017)  | y | y
-dxvk060 | Vulkan-based D3D11 implementation for Linux / Wine (0.60) (Philip Rebohle, 2017)  | y | y
-dxvk061 | Vulkan-based D3D11 implementation for Linux / Wine (0.61) (Philip Rebohle, 2017)  | y | y
-dxvk062 | Vulkan-based D3D11 implementation for Linux / Wine (0.62) (Philip Rebohle, 2017)  | y | y
-dxvk063 | Vulkan-based D3D11 implementation for Linux / Wine (0.63) (Philip Rebohle, 2017)  | y | y
-dxvk064 | Vulkan-based D3D11 implementation for Linux / Wine (0.64) (Philip Rebohle, 2017)  | y | y
-dxvk065 | Vulkan-based D3D11 implementation for Linux / Wine (0.65) (Philip Rebohle, 2017)  | y | y
-dxvk070 | Vulkan-based D3D10/D3D11 implementation for Linux / Wine (0.70) (Philip Rebohle, 2017)  | y | y
-dxvk071 | Vulkan-based D3D10/D3D11 implementation for Linux / Wine (0.71) (Philip Rebohle, 2017)  | y | y
-dxvk072 | Vulkan-based D3D10/D3D11 implementation for Linux / Wine (0.72) (Philip Rebohle, 2017)  | y | y
-dxvk080 | Vulkan-based D3D10/D3D11 implementation for Linux / Wine (0.80) (Philip Rebohle, 2017)  | y | y
-dxvk081 | Vulkan-based D3D10/D3D11 implementation for Linux / Wine (0.81) (Philip Rebohle, 2017)  | y | y
-dxvk090 | Vulkan-based D3D10/D3D11 implementation for Linux / Wine (0.90) (Philip Rebohle, 2017)  | y | y
-dxvk091 | Vulkan-based D3D10/D3D11 implementation for Linux / Wine (0.91) (Philip Rebohle, 2017)  | y | y
-dxvk092 | Vulkan-based D3D10/D3D11 implementation for Linux / Wine (0.92) (Philip Rebohle, 2017)  | y | y
-dxvk093 | Vulkan-based D3D10/D3D11 implementation for Linux / Wine (0.93) (Philip Rebohle, 2017)  | y | y
-dxvk094 | Vulkan-based D3D10/D3D11 implementation for Linux / Wine (0.94) (Philip Rebohle, 2017)  | y | y
-dxvk095 | Vulkan-based D3D10/D3D11 implementation for Linux / Wine (0.95) (Philip Rebohle, 2017)  | y | y
-dxvk096 | Vulkan-based D3D10/D3D11 implementation for Linux / Wine (0.96) (Philip Rebohle, 2017)  | y | y
-dxvk100 | Vulkan-based D3D10/D3D11 implementation for Linux / Wine (1.0) (Philip Rebohle, 2017)  | y | y
-dxvk101 | Vulkan-based D3D10/D3D11 implementation for Linux / Wine (1.0.1) (Philip Rebohle, 2017)  | y | y
-dxvk102 | Vulkan-based D3D10/D3D11 implementation for Linux / Wine (1.0.2) (Philip Rebohle, 2017)  | y | y
-dxvk103 | Vulkan-based D3D10/D3D11 implementation for Linux / Wine (1.0.3) (Philip Rebohle, 2017)  | y | y
-dxvk111 | Vulkan-based D3D10/D3D11 implementation for Linux / Wine (1.1.1) (Philip Rebohle, 2017)  | y | y
-dxvk120 | Vulkan-based D3D10/D3D11 implementation for Linux / Wine (1.2) (Philip Rebohle, 2017)  | y | y
-dxvk121 | Vulkan-based D3D10/D3D11 implementation for Linux / Wine (1.2.1) (Philip Rebohle, 2017)  | y | y
-dxvk122 | Vulkan-based D3D10/D3D11 implementation for Linux / Wine (1.2.2) (Philip Rebohle, 2017)  | y | y
-dxvk123 | Vulkan-based D3D10/D3D11 implementation for Linux / Wine (1.2.3) (Philip Rebohle, 2017)  | y | y
-dxvk130 | Vulkan-based D3D10/D3D11 implementation for Linux / Wine (1.3) (Philip Rebohle, 2017)  | y | y
-dxvk131 | Vulkan-based D3D10/D3D11 implementation for Linux / Wine (1.3.1) (Philip Rebohle, 2017)  | y | y
-dxvk132 | Vulkan-based D3D10/D3D11 implementation for Linux / Wine (1.3.2) (Philip Rebohle, 2017)  | y | y
-dxvk133 | Vulkan-based D3D10/D3D11 implementation for Linux / Wine (1.3.3) (Philip Rebohle, 2017)  | y | y
-dxvk134 | Vulkan-based D3D10/D3D11 implementation for Linux / Wine (1.3.4) (Philip Rebohle, 2017)  | y | y
-dxvk140 | Vulkan-based D3D10/D3D11 implementation for Linux / Wine (1.4) (Philip Rebohle, 2017)  | y | y
-dxvk141 | Vulkan-based D3D10/D3D11 implementation for Linux / Wine (1.4.1) (Philip Rebohle, 2017)  | y | y
-dxvk142 | Vulkan-based D3D10/D3D11 implementation for Linux / Wine (1.4.2) (Philip Rebohle, 2017)  | y | y
-dxvk143 | Vulkan-based D3D10/D3D11 implementation for Linux / Wine (1.4.3) (Philip Rebohle, 2017)  | y | y
-dxvk144 | Vulkan-based D3D10/D3D11 implementation for Linux / Wine (1.4.4) (Philip Rebohle, 2017)  | y | y
-dxvk145 | Vulkan-based D3D10/D3D11 implementation for Linux / Wine (1.4.5) (Philip Rebohle, 2017)  | y | y
-dxvk146 | Vulkan-based D3D10/D3D11 implementation for Linux / Wine (1.4.6) (Philip Rebohle, 2017)  | y | y
-dxvk150 | Vulkan-based D3D9/D3D10/D3D11 implementation for Linux / Wine (1.5) (Philip Rebohle, 2017)  | y | y
-dxvk151 | Vulkan-based D3D9/D3D10/D3D11 implementation for Linux / Wine (1.5.1) (Philip Rebohle, 2017)  | y | y
-dxvk152 | Vulkan-based D3D9/D3D10/D3D11 implementation for Linux / Wine (1.5.2) (Philip Rebohle, 2017)  | y | y
-dxvk153 | Vulkan-based D3D9/D3D10/D3D11 implementation for Linux / Wine (1.5.3) (Philip Rebohle, 2017)  | y | y
-dxvk154 | Vulkan-based D3D9/D3D10/D3D11 implementation for Linux / Wine (1.5.4) (Philip Rebohle, 2017)  | y | y
-dxvk155 | Vulkan-based D3D9/D3D10/D3D11 implementation for Linux / Wine (1.5.5) (Philip Rebohle, 2017)  | y | y
-dxvk160 | Vulkan-based D3D9/D3D10/D3D11 implementation for Linux / Wine (1.6) (Philip Rebohle, 2017)  | y | y
-dxvk161 | Vulkan-based D3D9/D3D10/D3D11 implementation for Linux / Wine (1.6.1) (Philip Rebohle, 2017)  | y | y
-dxvk170 | Vulkan-based D3D9/D3D10/D3D11 implementation for Linux / Wine (1.7) (Philip Rebohle, 2017)  | y | y
-dxvk171 | Vulkan-based D3D9/D3D10/D3D11 implementation for Linux / Wine (1.7.1) (Philip Rebohle, 2017)  | y | y
-dxvk172 | Vulkan-based D3D9/D3D10/D3D11 implementation for Linux / Wine (1.7.2) (Philip Rebohle, 2017)  | y | y
-dxvk173 | Vulkan-based D3D9/D3D10/D3D11 implementation for Linux / Wine (1.7.3) (Philip Rebohle, 2017)  | y | y
-dxvk180 | Vulkan-based D3D9/D3D10/D3D11 implementation for Linux / Wine (1.8) (Philip Rebohle, 2017)  | y | y
-dxvk | Vulkan-based D3D9/D3D10/D3D11 implementation for Linux / Wine (latest) (Philip Rebohle, 2017)  | y | y
+dxvk054 | Vulkan-based D3D11  (0.54) (Philip Rebohle, 2017)  | y | y
+dxvk060 | Vulkan-based D3D11  (0.60) (Philip Rebohle, 2017)  | y | y
+dxvk061 | Vulkan-based D3D11  (0.61) (Philip Rebohle, 2017)  | y | y
+dxvk062 | Vulkan-based D3D11  (0.62) (Philip Rebohle, 2017)  | y | y
+dxvk063 | Vulkan-based D3D11  (0.63) (Philip Rebohle, 2017)  | y | y
+dxvk064 | Vulkan-based D3D11  (0.64) (Philip Rebohle, 2017)  | y | y
+dxvk065 | Vulkan-based D3D11  (0.65) (Philip Rebohle, 2017)  | y | y
+dxvk070 | Vulkan-based D3D10/D3D11  (0.70) (Philip Rebohle, 2017)  | y | y
+dxvk071 | Vulkan-based D3D10/D3D11  (0.71) (Philip Rebohle, 2017)  | y | y
+dxvk072 | Vulkan-based D3D10/D3D11  (0.72) (Philip Rebohle, 2017)  | y | y
+dxvk080 | Vulkan-based D3D10/D3D11  (0.80) (Philip Rebohle, 2017)  | y | y
+dxvk081 | Vulkan-based D3D10/D3D11  (0.81) (Philip Rebohle, 2017)  | y | y
+dxvk090 | Vulkan-based D3D10/D3D11  (0.90) (Philip Rebohle, 2017)  | y | y
+dxvk091 | Vulkan-based D3D10/D3D11  (0.91) (Philip Rebohle, 2017)  | y | y
+dxvk092 | Vulkan-based D3D10/D3D11  (0.92) (Philip Rebohle, 2017)  | y | y
+dxvk093 | Vulkan-based D3D10/D3D11  (0.93) (Philip Rebohle, 2017)  | y | y
+dxvk094 | Vulkan-based D3D10/D3D11  (0.94) (Philip Rebohle, 2017)  | y | y
+dxvk095 | Vulkan-based D3D10/D3D11  (0.95) (Philip Rebohle, 2017)  | y | y
+dxvk096 | Vulkan-based D3D10/D3D11  (0.96) (Philip Rebohle, 2017)  | y | y
+dxvk100 | Vulkan-based D3D10/D3D11  (1.0) (Philip Rebohle, 2017)  | y | y
+dxvk101 | Vulkan-based D3D10/D3D11  (1.0.1) (Philip Rebohle, 2017)  | y | y
+dxvk102 | Vulkan-based D3D10/D3D11  (1.0.2) (Philip Rebohle, 2017)  | y | y
+dxvk103 | Vulkan-based D3D10/D3D11  (1.0.3) (Philip Rebohle, 2017)  | y | y
+dxvk111 | Vulkan-based D3D10/D3D11  (1.1.1) (Philip Rebohle, 2017)  | y | y
+dxvk120 | Vulkan-based D3D10/D3D11  (1.2) (Philip Rebohle, 2017)  | y | y
+dxvk121 | Vulkan-based D3D10/D3D11  (1.2.1) (Philip Rebohle, 2017)  | y | y
+dxvk122 | Vulkan-based D3D10/D3D11  (1.2.2) (Philip Rebohle, 2017)  | y | y
+dxvk123 | Vulkan-based D3D10/D3D11  (1.2.3) (Philip Rebohle, 2017)  | y | y
+dxvk130 | Vulkan-based D3D10/D3D11  (1.3) (Philip Rebohle, 2017)  | y | y
+dxvk131 | Vulkan-based D3D10/D3D11  (1.3.1) (Philip Rebohle, 2017)  | y | y
+dxvk132 | Vulkan-based D3D10/D3D11  (1.3.2) (Philip Rebohle, 2017)  | y | y
+dxvk133 | Vulkan-based D3D10/D3D11  (1.3.3) (Philip Rebohle, 2017)  | y | y
+dxvk134 | Vulkan-based D3D10/D3D11  (1.3.4) (Philip Rebohle, 2017)  | y | y
+dxvk140 | Vulkan-based D3D10/D3D11  (1.4) (Philip Rebohle, 2017)  | y | y
+dxvk141 | Vulkan-based D3D10/D3D11  (1.4.1) (Philip Rebohle, 2017)  | y | y
+dxvk142 | Vulkan-based D3D10/D3D11  (1.4.2) (Philip Rebohle, 2017)  | y | y
+dxvk143 | Vulkan-based D3D10/D3D11  (1.4.3) (Philip Rebohle, 2017)  | y | y
+dxvk144 | Vulkan-based D3D10/D3D11  (1.4.4) (Philip Rebohle, 2017)  | y | y
+dxvk145 | Vulkan-based D3D10/D3D11  (1.4.5) (Philip Rebohle, 2017)  | y | y
+dxvk146 | Vulkan-based D3D10/D3D11  (1.4.6) (Philip Rebohle, 2017)  | y | y
+dxvk150 | Vulkan-based  (1.5) (Philip Rebohle, 2017)  | y | y
+dxvk151 | Vulkan-based  (1.5.1) (Philip Rebohle, 2017)  | y | y
+dxvk152 | Vulkan-based  (1.5.2) (Philip Rebohle, 2017)  | y | y
+dxvk153 | Vulkan-based  (1.5.3) (Philip Rebohle, 2017)  | y | y
+dxvk154 | Vulkan-based  (1.5.4) (Philip Rebohle, 2017)  | y | y
+dxvk155 | Vulkan-based  (1.5.5) (Philip Rebohle, 2017)  | y | y
+dxvk160 | Vulkan-based  (1.6) (Philip Rebohle, 2017)  | y | y
+dxvk161 | Vulkan-based  (1.6.1) (Philip Rebohle, 2017)  | y | y
+dxvk170 | Vulkan-based  (1.7) (Philip Rebohle, 2017)  | y | y
+dxvk171 | Vulkan-based  (1.7.1) (Philip Rebohle, 2017)  | y | y
+dxvk172 | Vulkan-based  (1.7.2) (Philip Rebohle, 2017)  | y | y
+dxvk173 | Vulkan-based  (1.7.3) (Philip Rebohle, 2017)  | y | y
+dxvk180 | Vulkan-based  (1.8) (Philip Rebohle, 2017)  | y | y
+dxvk | Vulkan-based  (latest) (Philip Rebohle, 2017)  | y | y
 esent | MS Extensible Storage Engine (Microsoft, 2011)  | y | y
-faudio1901 | FAudio (xaudio reimplementation, with xna support) builds for win32 (19.01) (Kron4ek, 2019)  | n | y
-faudio1902 | FAudio (xaudio reimplementation, with xna support) builds for win32 (19.02) (Kron4ek, 2019)  | n | y
-faudio1903 | FAudio (xaudio reimplementation, with xna support) builds for win32 (19.03) (Kron4ek, 2019)  | n | y
-faudio1904 | FAudio (xaudio reimplementation, with xna support) builds for win32 (19.04) (Kron4ek, 2019)  | n | y
-faudio1905 | FAudio (xaudio reimplementation, with xna support) builds for win32 (19.05) (Kron4ek, 2019)  | n | y
-faudio190607 | FAudio (xaudio reimplementation, with xna support) builds for win32 (19.06.07) (Kron4ek, 2019)  | n | y
-faudio1906 | FAudio (xaudio reimplementation, with xna support) builds for win32 (19.06) (Kron4ek, 2019)  | n | y
-faudio | FAudio (xaudio reimplementation, with xna support) builds for win32 (latest) (Kron4ek, 2019)  | n | y
+faudio1901 | FAudio (19.01) (Kron4ek, 2019)  | n | y
+faudio1902 | FAudio (19.02) (Kron4ek, 2019)  | n | y
+faudio1903 | FAudio (19.03) (Kron4ek, 2019)  | n | y
+faudio1904 | FAudio (19.04) (Kron4ek, 2019)  | n | y
+faudio1905 | FAudio (19.05) (Kron4ek, 2019)  | n | y
+faudio190607 | FAudio (19.06.07) (Kron4ek, 2019)  | n | y
+faudio1906 | FAudio (19.06) (Kron4ek, 2019)  | n | y
+faudio | FAudio (latest) (Kron4ek, 2019)  | n | y
 ffdshow | ffdshow video codecs (doom9 folks, 2010)  | y | y
 filever | Microsoft's filever, for dumping file version info (Microsoft, 20??)  | y | y
 galliumnine02 | Gallium Nine Standalone (v0.2) (Gallium Nine Team, 2019)  | y | y
@@ -801,7 +801,7 @@ galliumnine06 | Gallium Nine Standalone (v0.6) (Gallium Nine Team, 2020)  | y | 
 galliumnine07 | Gallium Nine Standalone (v0.7) (Gallium Nine Team, 2020)  | y | y
 galliumnine | Gallium Nine Standalone (latest) (Gallium Nine Team, 2019)  | y | y
 gdiplus | MS GDI+ (Microsoft, 2011)  | y | y
-gdiplus_winxp | MS GDI+ (Microsoft, 2009) [cached]
+gdiplus_winxp | MS GDI+ (Microsoft, 2009)  | y | y
 gfw | MS Games For Windows Live (xlive.dll) (Microsoft, 2008)  | y | y
 glidewrapper | GlideWrapper (Rolf Neuberger, 2005)  | y | y
 glut | The glut utility library for OpenGL (Mark J. Kilgard, 2001)  | y | y
@@ -887,17 +887,17 @@ vb3run | MS Visual Basic 3 runtime (Microsoft, 1998)  | y | y
 vb4run | MS Visual Basic 4 runtime (Microsoft, 1998)  | y | y
 vb5run | MS Visual Basic 5 runtime (Microsoft, 2001)  | y | y
 vb6run | MS Visual Basic 6 runtime sp6 (Microsoft, 2004)  | y | y
-vcrun2003 | Visual C++ 2003 libraries (mfc71,msvcp71,msvcr71) (Microsoft, 2003)  | y | y
-vcrun2005 | Visual C++ 2005 libraries (mfc80,msvcp80,msvcr80) (Microsoft, 2011)  | y | y
-vcrun2008 | Visual C++ 2008 libraries (mfc90,msvcp90,msvcr90) (Microsoft, 2011)  | y | y
-vcrun2010 | Visual C++ 2010 libraries (mfc100,msvcp100,msvcr100) (Microsoft, 2010)  | y | y
-vcrun2012 | Visual C++ 2012 libraries (atl110,mfc110,mfc110u,msvcp110,msvcr110,vcomp110) (Microsoft, 2012)  | y | y
-vcrun2013 | Visual C++ 2013 libraries (mfc120,mfc120u,msvcp120,msvcr120,vcomp120) (Microsoft, 2013)  | y | y
-vcrun2015 | Visual C++ 2015 libraries (concrt140.dll,mfc140.dll,mfc140u.dll,mfcm140.dll,mfcm140u.dll,msvcp140.dll,vcamp140.dll,vccorlib140.dll,vcomp140.dll,vcruntime140.dll) (Microsoft, 2015)  | y | y
-vcrun2017 | Visual C++ 2017 libraries (concrt140.dll,mfc140.dll,mfc140u.dll,mfcm140.dll,mfcm140u.dll,msvcp140.dll,msvcp140_1.dll,msvcp140_2.dll,vcamp140.dll,vccorlib140.dll,vcomp140.dll,vcruntime140.dll) (Microsoft, 2017)  | y | y
-vcrun2019 | Visual C++ 2015-2019 libraries (concrt140.dll,mfc140.dll,mfc140u.dll,mfcm140.dll,mfcm140u.dll,msvcp140.dll,msvcp140_1,msvcp140_2,vcamp140.dll,vccorlib140.dll,vcomp140.dll,vcruntime140.dll) (and vcruntime140_1.dll on win64) (Microsoft, 2019)  | y | y
-vcrun6sp6 | Visual C++ 6 SP6 libraries (with fixes in ATL and MFC) (Microsoft, 2004)  | y | y
-vcrun6 | Visual C++ 6 SP4 libraries (mfc42, msvcp60, msvcirt) (Microsoft, 2000)  | y | y
+vcrun2003 | Visual C++ 2003 libraries (Microsoft, 2003)  | y | y
+vcrun2005 | Visual C++ 2005 libraries (Microsoft, 2011)  | y | y
+vcrun2008 | Visual C++ 2008 libraries (Microsoft, 2011)  | y | y
+vcrun2010 | Visual C++ 2010 libraries (Microsoft, 2010)  | y | y
+vcrun2012 | Visual C++ 2012 libraries (Microsoft, 2012)  | y | y
+vcrun2013 | Visual C++ 2013 libraries (Microsoft, 2013)  | y | y
+vcrun2015 | Visual C++ 2015 libraries (Microsoft, 2015)  | y | y
+vcrun2017 | Visual C++ 2017 libraries (Microsoft, 2017)  | y | y
+vcrun2019 | Visual C++ 2015-2019 libraries (Microsoft, 2019)  | y | y
+vcrun6sp6 | Visual C++ 6 SP6 libraries (Microsoft, 2004)  | y | y
+vcrun6 | Visual C++ 6 SP4 libraries (Microsoft, 2000)  | y | y
 vjrun20 | MS Visual J# 2.0 SE libraries (requires dotnet20) (Microsoft, 2007)  | y | y
 vulkanrt121412 | Vulkan Runtime 1.2.141.2 (LunarG, 2020)  | y | y
 vulkanrt | Vulkan Runtime (latest) (LunarG, 2020)  | y | y
