@@ -572,7 +572,7 @@ emu8086 | emu8086 (emu8086.com, 2015) | Y | Y
 ev3 | Lego Mindstorms EV3 Home Edition (Lego, 2014) | Y | Y
 firefox | Firefox 51.0 (Mozilla, 2017) | Y | Y
 fontxplorer | Font Xplorer 1.2.2 (Moon Software, 2001) | Y | Y
-foobar2000 | foobar2000 v1.4 (Peter Pawlowski, 2018) 
+foobar2000 | foobar2000 v1.4 (Peter Pawlowski, 2018) | Y | Y
 hhw | HTML Help Workshop (Microsoft, 2000) | Y | Y
 iceweasel | GNU Icecat 31.7.0 (GNU Foundation, 2015) | Y | Y
 irfanview | Irfanview (Irfan Skiljan, 2016) | Y | Y
@@ -604,7 +604,7 @@ sketchup | SketchUp 8 (Google, 2012) | Y | Y
 steam | Steam (Valve, 2010) | Y | Y
 uplay | Uplay (Ubisoft, 2013) | Y | Y
 utorrent3 | µTorrent 3.4 (BitTorrent, 2011) | Y | Y
-utorrent | µTorrent 2.2.1 (BitTorrent, 2011) 
+utorrent | µTorrent 2.2.1 (BitTorrent, 2011) | Y | Y
 vc2005expresssp1 | MS Visual C++ 2005 Express SP1 (Microsoft, 2007) | Y | Y
 vc2005express | MS Visual C++ 2005 Express (Microsoft, 2005) | Y | Y
 vc2005trial | MS Visual C++ 2005 Trial (Microsoft, 2005) | Y | Y
