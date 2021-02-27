@@ -1,3 +1,5 @@
+#!/bin/bash
+
 # WINE - Windows Intergration Not Emulation
 * [Wine HQ https://www.winehq.org/](https://www.winehq.org/)
 * [Wine Users Guild https://wiki.winehq.org/Wine_User%27s_Guide](https://wiki.winehq.org/Wine_User%27s_Guide)
@@ -9,6 +11,61 @@
 * WINEDEBUG=warn+heap wine program_name or WINEDEBUG=heap wine program_name or WINEDEBUG=+all,-relay wine program_name
 * WINEARCH win32 or win64
 * WINEPREFIX default ~/.wine
+
+I will try to fully explain how to use Wine and Mono on any Linux Distribution so you can run Windows 10 applications.
+
+To install a Wine or Windows 10 system in Linux you need to set two things, the Wine Architech called WINEARCH to win32 or win64,
+and you need a Wine Prefix pointing to the folder where Wine is installed for that WINEARCH,
+to keep it simple I will make 2 system folders called WINEPREFIX=~/win32 and WINEPREFIX=~/win64 and update the default ~/.wine.
+
+There are Environment variables you can set, and others that must be set before running the session, so do not confuse them, the following is an Environment variable used by Wine:
+
+export WINEARCH=win32; # could be win64
+
+export WINEPREFIX=~/.wine; # could be win32 or win64 instead of .wine which is the default
+
+You need to pass them in on one line so they are in the same session (a session is a terminal command space in which the command was launched) like the following examples:
+
+WINEARCH=win32 WINEPREFIX=~/.wine winecfg
+
+WINEARCH=win32 WINEPREFIX=~/.wine wine wineboot
+
+WINEARCH=win32 WINEPREFIX=~/.wine winetricks -q;
+
+or one line like this
+
+WINEARCH=win32 WINEPREFIX=~/.wine winecfg && WINEARCH=win32 WINEPREFIX=~/.wine wine wineboot && WINEARCH=win32 WINEPREFIX=~/.wine winetricks -q;
+
+There are a few commands you need to know like "wine", it can be used to call a function, it looks to see what type of verb is passed to it, 
+for example, wineboot is a function that runs when called, and winetricks is a separate wine app that helps you deal with wine easier, 
+winetricks has a -q for quiet mode, you will see a blue screen that may or may not have icons on it, 
+if you watch the screen you will see prompts that will be automatically answered by the winetricks app when -q is present, 
+without it, you will have the options to pick what you want,
+but do not try to override the -q by clicking on the interface unless it is just hung for some reason and is waiting for input, 
+this happens when winetricks does not know the sequence of events for this installer for this specific app it is installing, 
+so give it time and do not rush it, it takes a long time to load Windows and Linux does not change the installation process much.
+
+Normally you just click on an exe file in the File Explorer and Lanch it automatically with Wine, and it will create Desktop Icons and Menu items under Wine submenu.
+You can delete Icons from the Desktop or edit them, same with Menu items, and you want to use "wine uninstaller" or "wine control" to manage Windows.
+
+You have the option of using many different Windows Versions, but must have the right apps installed, for example, in this document I use Windows 10 since it is the latest,
+so I only want to install "win10", whereas I would want to use "winxp" if I am working with XP, I will try to list the options in the Matrix at the end.
+
+You will see some code that looks like this:
+
+WINEARCH="${WINEARCH:-win32}" WINEPREFIX=${WINEPREFIX:-~/.wine} wine --version
+
+WINEARCH="${WINEARCH:-win64}" WINEPREFIX=${WINEPREFIX:-~/.wine} wine --version
+
+WINEARCH can be set to win32 or win64, if it is not set it will be set to win64,
+and the same with WINEPREFIX, it can be ~/.wine, ~/win32, or ~/win64, but if not set will default to ~/.wine which is the default for Linux.
+This convention is only for the sh script, at run-time the variables WINEARCH and WINEPREFIX are set by the commands and passed into the wine app.
+
+One thing to remember about wine is that it makes a folder where ever your WINEPREFIX points to, so if it points to ~/.wine,
+the tilde or ~ character is replaced but /home/user-name/.wine,
+and if it does not know the WINEARCH it will first look for what is passed in, 
+then what the Environment Variables are set to,
+it will use the OS default mode which will be win64 on an x64 machine, if running this script on a 32-bit machine you will need to change the default to win32.
 
 # Step 1 - OS Specific Installation of Wine and Mono
 ## Arch Linux Manjaro
@@ -53,7 +110,7 @@ yay --noconfirm --needed -S q4wine dxvk-bin mono-basic wineasio wine-installer w
 ```
 
 1. You need to add your user to 'realtime' group to use wineasio.
-2. You also need to register wineasio in you Wine prefix:
+2. You also need to register wineasio in your Wine prefix:
 * For 32bit, run: 
 ```bash
 regsvr32 wineasio.dll 
@@ -190,26 +247,24 @@ sudo dnf install -y wine
 
 wine --version
 
-## Configuration Start from scratch, backs up and deletes wine folders
+## Configuration Start from scratch backs up and deletes wine folders
 * Ensures bak folders exist before deleting them and Back up all folders
 
 ```bash
 mkdir -p ~/.wine; mkdir -p ~/win32; mkdir -p ~/win64; mkdir -p ~/.wine-bak; mkdir -p ~/win32-bak; mkdir -p ~/win64-bak; rm -Rf ~/.wine-bak; rm -Rf ~/win32-bak; rm -Rf ~/win64-bak; mv ~/.wine ~/.wine-bak; mv ~/win32 ~/win32-bak; mv ~/win64 ~/win64-bak;
 ```
 
-Select your Windows verion these instructions only use Windows 10 so make sure you set it after running the below commands
+Select your Windows version these instructions only use Windows 10 so make sure you set it after running the below commands
 1. First run winetricks and pick default which should be "Select the default wineprefix"
 2. The first time or before installing apps you will see a blue blank screen, this is normal, it will fill with desktop icons after they are installed.
-3. Pick "Run winecfg" and make sure you pick the same Windows version, in this example Windows 10 in both dialog boxs, then cancel out twice to get back to the command line.
+3. Pick "Run winecfg" and make sure you pick the same Windows version, in this example Windows 10 in both dialog boxes, then cancel out twice to get back to the command line.
 
 * Default can be set win32 or
 ```bash
 export WINEARCH=win32; export WINEPREFIX=~/.wine;
 WINEARCH=win32 WINEPREFIX=~/.wine winecfg && WINEARCH=win32 WINEPREFIX=~/.wine wine wineboot && WINEARCH=win32 WINEPREFIX=~/.wine winetricks -q;
 ```
-  
 * or Default can be set win64
-  
 ```bash
 export WINEARCH=win64; export WINEPREFIX=~/.wine;
 WINEARCH=win64 WINEPREFIX=~/.wine winecfg && WINEARCH=win64 WINEPREFIX=~/.wine wine wineboot && WINEARCH=win64 WINEPREFIX=~/.wine winetricks -q;
@@ -226,7 +281,7 @@ export WINEARCH=win64; export WINEPREFIX=~/win64;
 WINEARCH=win64 WINEPREFIX=~/win64 winecfg && WINEARCH=win64 WINEPREFIX=~/win64 wine wineboot && WINEARCH=win64 WINEPREFIX=~/win64 winetricks -q;
 ```
 
-# Step 3 Installation of Windows 10 components, dlls and applications 
+# Step 3 Installation of Windows 10 components, dlls, and applications 
 * do not install win64 this will install win10
 
 ```bash
@@ -273,7 +328,7 @@ cd ${WINEPREFIX:-~/.wine}/drive_c/windows/Fonts && for i in /usr/share/fonts/**/
 ## Wine Control Panel
 * Environment
 ```bash
-WINEARCH="${WINEARCH}" WINEPREFIX="${WINEPREFIX:-~/.wine}" wine control
+WINEARCH="${WINEARCH:-win64}" WINEPREFIX=${WINEPREFIX:-~/.wine} wine control
 ```
 
 * Default
@@ -291,7 +346,7 @@ WINEARCH=win64 WINEPREFIX=~/win64 wine control
 ## Wine Config
 * Environment
 ```bash
-WINEARCH="${WINEARCH}" WINEPREFIX="${WINEPREFIX:-~/.wine}" winecfg
+WINEARCH="${WINEARCH:-win64}" WINEPREFIX=${WINEPREFIX:-~/.wine} winecfg
 ```
 * Default
 ```bash
@@ -311,7 +366,7 @@ WINEARCH=win64 WINEPREFIX=~/win64 winecfg
 * Environment
 
 ```bash
-WINEARCH="${WINEARCH}" WINEPREFIX="${WINEPREFIX:-~/.wine}" regedit
+WINEARCH="${WINEARCH:-win64}" WINEPREFIX=${WINEPREFIX:-~/.wine} regedit
 ```
 * Default
 ```bash
@@ -330,7 +385,7 @@ WINEARCH=win64 WINEPREFIX=~/win64 regedit
 * Environment
 
 ```bash
-WINEARCH="${WINEARCH}" WINEPREFIX="${WINEPREFIX:-~/.wine}" wine uninstaller
+WINEARCH="${WINEARCH:-win64}" WINEPREFIX=${WINEPREFIX:-~/.wine} wine uninstaller
 ```
 * Default
 ```bash
@@ -353,18 +408,18 @@ WINEARCH=win64 WINEPREFIX=~/win64 wine uninstaller
 * Environment
 * Default
 ```bash
-WINEARCH="${WINEARCH}" WINEPREFIX="${WINEPREFIX:-~/.wine}" winetricks -q
+WINEARCH="${WINEARCH:-win64}" WINEPREFIX=${WINEPREFIX:-~/.wine} winetricks -q
 ```
 * or not quiet
 ```bash
-WINEARCH="${WINEARCH}" WINEPREFIX="${WINEPREFIX:-~/.wine}" winetricks
+WINEARCH="${WINEARCH:-win64}" WINEPREFIX=${WINEPREFIX:-~/.wine} winetricks
 ```
 
 * Default
 ```bash
 WINEARCH=win64 WINEPREFIX=~/.wine wine winetricks -q
 ```
-* Default quiet automatic install do not try to interact with the screens they run in Auto Fill Mode in time running a script
+* Default quiet automatic install do not try to interact with the screens they run in Autofill Mode in time running a script
 ```bash
 WINEARCH=win64 WINEPREFIX=~/.wine winetricks -q
 ```
@@ -391,8 +446,8 @@ WINEARCH=win64 WINEPREFIX=~/win64 winetricks
 ```
 
 # Installation of all things needed in Windows 10
-Quiet with -q automatically installs and will flicker blue screens that may or may not have icons on it, 
-so, do not try to interact with the screens they run in Auto Fill Mode in time running a script and this takes time.
+Quiet with -q automatically installs and will flicker blue screens that may or may not have icons on them, 
+so, do not try to interact with the screens they run in Autofill Mode in time running a script and this takes time.
 
 * Environment
 ```bash
@@ -401,12 +456,12 @@ echo "WINEARCH=${WINEARCH} and WINEPREFIX=${WINEPREFIX}"
 
 * quiet
 ```bash
-WINEARCH="${WINEARCH}" WINEPREFIX="${WINEPREFIX:-~/.wine}" winetricks vd=1920x1080 -q
+WINEARCH="${WINEARCH:-win64}" WINEPREFIX=${WINEPREFIX:-~/.wine} winetricks vd=1920x1080 -q
 ```
 
 * or not quiet
 ```bash
-WINEARCH="${WINEARCH}" WINEPREFIX="${WINEPREFIX:-~/.wine}" winetricks vd=1920x1080 
+WINEARCH="${WINEARCH:-win64}" WINEPREFIX=${WINEPREFIX:-~/.wine} winetricks vd=1920x1080 
 ```
 
 * Default
@@ -477,13 +532,15 @@ env WINEPREFIX=~/win64 /usr/bin/wine C:\\windows\\command\\start.exe /Unix ~/win
 ```bash
 cd ~/Downloads
 ```
- 
+cd /mnt/qnap-light-wizzard/Windows 
+
+  
 ```bash
-WINEARCH="${WINEARCH}" WINEPREFIX="${WINEPREFIX:-~/.wine}" wine ~/Downloads/CircuitMakerSetup.exe
+WINEARCH="${WINEARCH:-win64}" WINEPREFIX=${WINEPREFIX:-~/.wine} wine ~/Downloads/CircuitMakerSetup.exe
 
-WINEARCH="${WINEARCH}" WINEPREFIX="${WINEPREFIX:-~/.wine}" wine /mnt/qnap-light-wizzard/Windows/CircuitMakerSetup.exe
+WINEARCH="${WINEARCH:-win64}" WINEPREFIX=${WINEPREFIX:-~/.wine} wine /mnt/qnap-light-wizzard/Windows/CircuitMakerSetup.exe
 
-WINEARCH="${WINEARCH}" WINEPREFIX="${WINEPREFIX:-~/.wine}" wine msiexec /i ~/.wine/drive_c/Program Files/Altium/CM/System/Installation/TeighaX_Setup_3.9.0.msi
+WINEARCH="${WINEARCH:-win64}" WINEPREFIX=${WINEPREFIX:-~/.wine} wine msiexec /i ~/.wine/drive_c/Program Files/Altium/CM/System/Installation/TeighaX_Setup_3.9.0.msi
 ```
 
 # Wine Matrix
@@ -491,10 +548,11 @@ WINEARCH="${WINEARCH}" WINEPREFIX="${WINEPREFIX:-~/.wine}" wine msiexec /i ~/.wi
 
 App/Component/Library | win32 | win64
 --------------------- | ----- | -------
+win10 | y | y
+winxp | y | y
 faudio | n | y
 mdac28 | y | n
 wmi | y | n
-win10 | y | y
 gdiplus | y | y
 corefonts | y | y
 allfonts | y | y
