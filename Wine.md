@@ -1,8 +1,6 @@
 #!/bin/bash
-#
-# Date: 26 February 2021
-# *****************************************************************************
-# WINE - Windows Intergration Not Emulation
+
+WINE - Windows Intergration Not Emulation
 * [Wine HQ https://www.winehq.org/](https://www.winehq.org/)
 * [Wine Users Guild https://wiki.winehq.org/Wine_User%27s_Guide](https://wiki.winehq.org/Wine_User%27s_Guide)
 * [Mono https://wiki.winehq.org/Mono](https://wiki.winehq.org/Mono)
@@ -15,19 +13,11 @@
 * WINEDEBUG=warn+heap wine program_name or WINEDEBUG=heap wine program_name or WINEDEBUG=+all,-relay wine program_name
 * WINEARCH win32 or win64
 * WINEPREFIX default $HOME/.wine
-*  
-*  
-*  
-*  
-*  
-*  
-*  
-*  
-*  
 
 # Step 1 - OS Specific Installation of Wine and Mono
 ## Arch Linux Manjaro
 ### Removal only for a clean start
+
     sudo pacman -R wine-staging playonlinux winetricks wine-gecko wine-mono wine-nine dxvk-bin q4wine wine-installer wine-libusb-git wine-mono-gecko-version-fix wineasio
     
 
@@ -36,6 +26,7 @@
 
 * if using gtk3 vs gtk2 # sudo pacman --noconfirm --needed -S gtk3 lib32-gtk3 or  sudo pacman --noconfirm --needed -S gtk2 lib32-gtk2
 
+```bash
     sudo pacman --needed -S jack2
     sudo pacman --noconfirm --needed -S base-devel mono mono-tools xterm wine-staging playonlinux winetricks wine-gecko wine-mono zenity unixodbc wine-nine
     sudo pacman --noconfirm --needed -S pywinery bottles cabextract p7zip unrar unzip wget xosd cups samba dosbox ncurses giflib gnutls mpg123 openal v4l-utils opencl-icd-loader
@@ -43,94 +34,139 @@
     sudo pacman --noconfirm --needed -S lib32-mpg123 lib32-giflib lib32-libldap lib32-v4l-utils lib32-libjpeg-turbo lib32-libxcomposite lib32-gst-plugins-base lib32-gst-plugins-good 
     sudo pacman --noconfirm --needed -S lib32-gnutls lib32-libcups lib32-libxrandr lib32-libxinerama lib32-alsa-lib lib32-alsa-plugins lib32-libpulse lib32-alsa-oss lib32-openal lib32-ncurses 
     sudo pacman --noconfirm --needed -S lib32-opencl-icd-loader lib32-libxslt lib32-libva lib32-gst-plugins-base-libs lib32-vulkan-icd-loader
+```
+
+```bash
     sudo pacman --noconfirm --needed -S libpng-apng lib32-libpng
 * or
-    # sudo pacman --noconfirm --needed -S libpng lib32-libpng
-      
+    sudo pacman --noconfirm --needed -S libpng lib32-libpng
+```    
+  
+```bash
     sudo winetricks --self-update
 
     yay --noconfirm --needed -S q4wine dxvk-bin mono-basic wineasio wine-installer wine-browser-installer wine-libusb-git wine-mono-gecko-version-fix lib32-gst-plugins-ugly
-
+```
 
 1. You need to add your user to 'realtime' group to use wineasio.
 2. You also need to register wineasio in you Wine prefix:
 * For 32bit, run: 
+```bash
     regsvr32 wineasio.dll 
+```    
 * For 64bit, run: 
+```bash
     wine64 regsvr32 wineasio.dll 
+```    
 
 * In order to solve the ar-lib not found error, edit the prepare() section for lib32-libsrtp, "Edit Build" and only edit the one and save
 
     yay --noconfirm --needed -S lib32-gst-plugins-bad
 
 * Edit Build for libsrtp and change "autoreconf -fvi" to the two lines below
+  
+```bash
     autoreconf -fvi || true
     sed -i -e 's|install-sh ar-lib|install-sh|' configure
+```    
 
 * then run these to wild card installs to make sure everything is installed
+  
+```bash
     sudo pacman -S --noconfirm --needed "$(pacman -Qq | grep lib32-*)"
 
     sudo pacman -S --noconfirm --needed "$(pactree -l wine-staging)"
+```    
 ### ########### Linux Mint Ubuntu
+```bash
     sudo dpkg  --add-architecture i386
     wget -qO- https://dl.winehq.org/wine-builds/Release.key | sudo apt-key add -
     sudo apt-key adv --keyserver hkp://keyserver.ubuntu.com:80 --recv F987672F
     sudo apt-add-repository 'deb https://dl.winehq.org/wine-builds/ubuntu/ focal main'
-
+```    
 
 * For Linux Mint 17.x:
+
     sudo apt-add-repository 'deb https://dl.winehq.org/wine-builds/ubuntu/ trusty main'
+
 * For Linux Mint 18.x:
+
     sudo apt-add-repository 'deb https://dl.winehq.org/wine-builds/ubuntu/ xenial main'
+
 * For Linux Mint 19.x:
+
     sudo apt-add-repository 'deb https://dl.winehq.org/wine-builds/ubuntu/ bionic main'
+
 * For Linux Mint 20 LTS:
+
     sudo apt-add-repository 'deb https://dl.winehq.org/wine-builds/ubuntu/ focal main'
+
 * For Linux Mint 20.1:
+
     sudo apt-add-repository 'deb https://dl.winehq.org/wine-builds/ubuntu/ groovy main'
-
-
+ 
+```bash
     sudo dpkg --configure -a && sudo apt-get --fix-broken install && sudo apt-get update -y && sudo apt-get upgrade -y && sudo apt-get full-upgrade -y && sudo apt-get autoremove -y
     sudo apt-get dist-upgrade -y && sudo apt-get dist-upgrade -y
 
     sudo aptitude install software-properties-common
     sudo aptitude install -y build-essential fonts-wine mono-complete automake autoconf checkinstall clang cmake gcc-multilib g++-multilib cabextract unzip p7zip wget curl zenity
+```    
+  
+```bash
 
     sudo apt install --install-recommends winehq-stable
 
 or
 
     sudo apt install --install-recommends winehq-devel
+```    
+  
+```bash
 
     sudo aptitude install -y winetricks playonlinux
+```    
+  
 
 ### Solus
+
     sudo eopkg install wine wine-devel wine-32bit-devel winetricks
 
 ### Debian
+```bash
     sudo dpkg --add-architecture i386
     wget -qO- https://dl.winehq.org/wine-builds/Release.key | sudo apt-key add -
+```    
 
 * For Debian Wheezy
+
     sudo apt-add-repository 'deb https://dl.winehq.org/wine-builds/debian/ wheezy main'
     
 * For Debian Jessie
+
     sudo apt-add-repository 'deb https://dl.winehq.org/wine-builds/debian/ jessie main'
     
 * For Debian Stretch
+
     sudo apt-add-repository 'deb https://dl.winehq.org/wine-builds/debian/ stretch main'
     
 * For Debian Buster
+
     sudo apt-add-repository 'deb https://dl.winehq.org/wine-builds/debian/ buster main'
     
 * For Debian Sid
+
     sudo apt-add-repository 'deb https://dl.winehq.org/wine-builds/debian/ sid main'
     
+```bash
     sudo apt-get update
     sudo apt-get install winehq-staging
     sudo apt-get install -y winetricks
+```    
     
 ### Fedora
+```bash
+
     sudo dnf install -y alsa-plugins-pulseaudio.i686 glibc-devel.i686 glibc-devel libgcc.i686 libX11-devel.i686 freetype-devel.i686 libXcursor-devel.i686 libXi-devel.i686 libXext-devel.i686 
     sudo dnf install -y libXxf86vm-devel.i686 libXrandr-devel.i686 libXinerama-devel.i686 mesa-libGLU-devel.i686 mesa-libOSMesa-devel.i686 libXrender-devel.i686 libpcap-devel.i686 
     sudo dnf install -y libzip-devel.i686 lcms2-devel.i686 zlib-devel.i686 libv4l-devel.i686 libgphoto2-devel.i686 cups-devel.i686 libxml2-devel.i686 openldap-devel.i686 libxslt-devel.i686 
@@ -145,12 +181,15 @@ or
     sudo dnf groupinstall -y "C Development Tools and Libraries"
     sudo dnf groupinstall -y "Development Tools"
     sudo dnf install -y wine
+```    
 
 # Step 2 Configuring Wine
+
     wine --version
 
 ## Configuration Start from scratch, backs up and deletes wine folders
 * Ensures bak folders exist before deleting them and Back up all folders
+
     mkdir -p ~/.wine; mkdir -p ~/win32; mkdir -p ~/win64; mkdir -p ~/.wine-bak; mkdir -p ~/win32-bak; mkdir -p ~/win64-bak; rm -Rf ~/.wine-bak; rm -Rf ~/win32-bak; rm -Rf ~/win64-bak; mv ~/.wine ~/.wine-bak; mv ~/win32 ~/win32-bak; mv ~/win64 ~/win64-bak;
 
 Select your Windows verion these instructions only use Windows 10 so make sure you set it after running the below commands
@@ -159,80 +198,130 @@ Select your Windows verion these instructions only use Windows 10 so make sure y
 3. Pick "Run winecfg" and make sure you pick the same Windows version, in this example Windows 10 in both dialog boxs, then cancel out twice to get back to the command line.
 
 * Default can be set win32 or
+```bash
     export WINEARCH=win32; export WINEPREFIX=~/.wine;
     WINEARCH=win32 WINEPREFIX=~/.wine winecfg && WINEARCH=win32 WINEPREFIX=~/.wine wine wineboot && WINEARCH=win32 WINEPREFIX=~/.wine winetricks -q;
+```    
+  
 * or Default can be set win64
+  
+```bash
     export WINEARCH=win64; export WINEPREFIX=~/.wine;
     WINEARCH=win64 WINEPREFIX=~/.wine winecfg && WINEARCH=win64 WINEPREFIX=~/.wine wine wineboot && WINEARCH=win64 WINEPREFIX=~/.wine winetricks -q;
+```    
+  
 * win32
+```bash
     export WINEARCH=win32; export WINEPREFIX=~/win32;
     WINEARCH=win32 WINEPREFIX=~/win32 winecfg && WINEARCH=win32 WINEPREFIX=~/win32 wine wineboot && WINEARCH=win32 WINEPREFIX=~/win32 winetricks -q;
+```    
 * win64
+```bash
     export WINEARCH=win64; export WINEPREFIX=~/win64;
     WINEARCH=win64 WINEPREFIX=~/win64 winecfg && WINEARCH=win64 WINEPREFIX=~/win64 wine wineboot && WINEARCH=win64 WINEPREFIX=~/win64 winetricks -q;
+```    
 
 # Step 3 Installation of Windows 10 components, dlls and applications 
 * do not install win64 this will install win10
+
     echo "WINEARCH=${WINEARCH} and WINEPREFIX=${WINEPREFIX}"
 
     FREETYPE_PROPERTIES="truetype:interpreter-version=35"
 
 Default
 * win32
+
     WINEARCH=win32 WINEPREFIX=~/.wine winetricks vd=1920x1080 -q 
+
 * win64
+
     WINEARCH=win64 WINEPREFIX=~/.wine winetricks vd=1920x1080 -q 
 
 win32
 
 * faudio does not work on a 32-bit
+
     WINEARCH=win32 WINEPREFIX=~/win32 winetricks vd=1920x1080 -q win10 gdiplus corefonts allfonts riched20 msxml6 python26 python27 native_oleaut32 vcrun2010 vcrun6 galliumnine dbghelp shockwave ffdshow icodecs quartz dirac amstream qasf qcap qdvd qedit directshow dotnet40 mdac28 wmi
 
 win64
 
 * mdac28 does not work on a 64-bit installation
 * wmi    does not work on a 64-bit installation
+
     WINEARCH=win64 WINEPREFIX=~/win64 winetricks vd=1920x1080 -q win10 gdiplus corefonts allfonts riched20 msxml6 python26 python27 native_oleaut32 vcrun2010 vcrun6 galliumnine dbghelp shockwave ffdshow icodecs quartz dirac amstream qasf qcap qdvd qedit directshow dotnet40 faudio
 
 ## Fonts creates soft links to existing fonts in usr/share/fonts
+
     echo "WINEARCH=${WINEARCH} and WINEPREFIX=${WINEPREFIX} ignore warnings that files exist"
+
     cd ${WINEPREFIX:-~/.wine}/drive_c/windows/Fonts && for i in /usr/share/fonts/**/*.{ttf,otf}; do ln -s "$i" ; done
 
 ## Wine Control Panel
 * Environment
+
     WINEARCH="${WINEARCH}" WINEPREFIX="${WINEPREFIX:-~/.wine}" wine control
+
 * Default
+
     WINEARCH=win64 WINEPREFIX=~/.wine wine control
+
 * win32
+
     WINEARCH=win32 WINEPREFIX=~/win32 wine control
+
 * win64
+
     WINEARCH=win64 WINEPREFIX=~/win64 wine control
+
 ## Wine Config
 * Environment
+
     WINEARCH="${WINEARCH}" WINEPREFIX="${WINEPREFIX:-~/.wine}" winecfg
+
 * Default
+
     WINEARCH=win64 WINEPREFIX=~/.wine winecfg
+
 * win32
+
     WINEARCH=win32 WINEPREFIX=~/win32 winecfg
+
 * win64
+
     WINEARCH=win64 WINEPREFIX=~/win64 winecfg
+
 ## Regedit
 * Environment
+
     WINEARCH="${WINEARCH}" WINEPREFIX="${WINEPREFIX:-~/.wine}" regedit
+
 * Default
+
     WINEARCH=win64 WINEPREFIX=~/.wine regedit
+
 * win32
+
     WINEARCH=win32 WINEPREFIX=~/win32 regedit
+
 * win64
+
     WINEARCH=win64 WINEPREFIX=~/win64 regedit
+
 ## uninstaller / installer
 * Environment
+
     WINEARCH="${WINEARCH}" WINEPREFIX="${WINEPREFIX:-~/.wine}" wine uninstaller
+
 * Default
+
     WINEARCH=win64 WINEPREFIX=~/.wine wine uninstaller
+
 * win32
+
     WINEARCH=win32 WINEPREFIX=~/win32 wine uninstaller
+
 * win64
+
     WINEARCH=win64 WINEPREFIX=~/win64 wine uninstaller
 
 * First run winetricks and pick default which should be "Select the default wineprefix"
@@ -242,23 +331,39 @@ win64
 
 * Environment
 * Default
+
     WINEARCH="${WINEARCH}" WINEPREFIX="${WINEPREFIX:-~/.wine}" winetricks -q
+
 * or not quiet
+
     WINEARCH="${WINEARCH}" WINEPREFIX="${WINEPREFIX:-~/.wine}" winetricks
 
 * Default
+
     WINEARCH=win64 WINEPREFIX=~/.wine wine winetricks -q
+
 * Default quiet automatic install do not try to interact with the screens they run in Auto Fill Mode in time running a script
+
     WINEARCH=win64 WINEPREFIX=~/.wine winetricks -q
+
 * or Default not quiet
+
     WINEARCH=win64 WINEPREFIX=~/.wine winetricks 
+
 * win32
+
     WINEARCH=win32 WINEPREFIX=~/win32 winetricks -q
+
 * or not quiet
+
     WINEARCH=win32 WINEPREFIX=~/win32 winetricks
+
 * win64
+
     WINEARCH=win64 WINEPREFIX=~/win64 winetricks -q
+
 * or not quiet
+
     WINEARCH=win64 WINEPREFIX=~/win64 winetricks
 
 # Installation of all things needed in Windows 10
@@ -266,40 +371,55 @@ Quiet with -q automatically installs and will flicker blue screens that may or m
 so, do not try to interact with the screens they run in Auto Fill Mode in time running a script and this takes time.
 
 * Environment
+
     echo "WINEARCH=${WINEARCH} and WINEPREFIX=${WINEPREFIX}"
+
 * quiet
+
     WINEARCH="${WINEARCH}" WINEPREFIX="${WINEPREFIX:-~/.wine}" winetricks vd=1920x1080 -q
+
 * or not quiet
+
     WINEARCH="${WINEARCH}" WINEPREFIX="${WINEPREFIX:-~/.wine}" winetricks vd=1920x1080 
 
 * Default
+
     WINEARCH=win64 WINEPREFIX=~/.wine winetricks vd=1920x1080 -q
+
 * or Default not quiet
+
     WINEARCH=win64 WINEPREFIX=~/.wine winetricks vd=1920x1080 
 
 * win32
+```bash
     WINEARCH=win32 WINEPREFIX=~/win32 winetricks vd=1920x1080 -q cabinet cmd mf mfc40 mfc42 msasn1 msctf msvcrt40 msdelta msdxmocx msflxgrd msftedit mshflxgd msls31 msmask mspatcha msscript msvcirt msxml6 riched20 riched30 richtx32 vb2run vb3run vb4run vb5run amstream atmlib avifil32 binkw32 iertutil
     WINEARCH=win32 WINEPREFIX=~/win32 winetricks vd=1920x1080 -q vcrun2008 cnc_ddraw comctl32ocx comctl32 comdlg32ocx crypt32 d3dcompiler_47 d3drm d3dxof d3dcompiler_43 d3dx9 d9vk devenum dinput8 dinput dmband dmcompos dmime dmloader dmscript dmstyle dmsynth dmusic dmusic32 dsound dswave directmusic 3m_library 7zip urlmon usp10
     WINEARCH=win32 WINEPREFIX=~/win32 winetricks vd=1920x1080 -q cinepak cmake colorprofile wsh57 controlpad controlspy emu8086 mozillabuild firefox fontxplorer itircl itss hhw iceweasel irfanview kindle mpc mspaint nook npp ollydbg201 openwatcom protectionid dxvk esent ffdshow filever directplay sapi sdl secur32 setupapi tabctl32 updspapi
     WINEARCH=win32 WINEPREFIX=~/win32 winetricks vd=1920x1080 -q win10
+```    
 
 * win64
+```bash
     WINEARCH=win64 WINEPREFIX=~/win64 winetricks vd=1920x1080 -q ole32 oleaut32 comctl32ocx comctl32 comdlg32ocx crypt32 cabinet cmd mf mfc40 mfc42 mfc70 mfc71 mfc80 mfc90 mfc100 mfc110 mfc120 mfc140 msls31 msvcrt40 msasn1 msflxgrd msftedit mshflxgd msmask mspatcha msscript msacm32 msvcirt msctf msdelta msdxmocx vb2run vb3run vb4run vb5run vb6run vcrun2003 riched20 riched30 richtx32 sapi sdl secur32 setupapi cnc_ddraw
     WINEARCH=win64 WINEPREFIX=~/win64 winetricks vd=1920x1080 -q vcrun2008 pngfilt prntvpt tabctl32 updspapi urlmon usp10 webio mdx ogg ogg pdh fontfix dxtrans dmband dmcompos dmime dmloader dmscript dmstyle dmsynth dmusic dmusic32 directmusic directplay dxvk esent filever colorprofile directx9 glidewrapper glut vulkanrt gmdls hid iertutil fontxplorer itircl itss hhw controlpad controlspy fontfix
     WINEARCH=win64 WINEPREFIX=~/win64 winetricks vd=1920x1080 -q cinepak amstream atmlib avifil32 binkw32 d3dcompiler_47 d3drm d3dx11_43 d3dx9 d3dxof d3dcompiler_43 d9vk dotnet_verifier dpvoice dsdmo dsound dswave dx8vb devenum dinput8 dinput 3m_library 7zip adobe_diged4 autohotkey cmake wsh57 emu8086 mozillabuild firefox iceweasel irfanview kindle mpc nook npp ollydbg201 openwatcom protectionid mspaint
     WINEARCH=win64 WINEPREFIX=~/win64 winetricks vd=1920x1080 -q win10
+```    
 
 * Make sure the permissions are set correcly
+
     sudo setcap cap_net_raw+epi /usr/bin/wine-preloader
 
 # Forces
 * Use the above "wine control" to see what is installed
+```bash
 
     WINEARCH=win32 WINEPREFIX=~/win32 winetricks --force dxdiagn
     WINEARCH=win32 WINEPREFIX=~/win32 winetricks --force dxdiagn_feb2010
 
     WINEARCH=win64 WINEPREFIX=~/win64 winetricks --force dxdiagn
     WINEARCH=win64 WINEPREFIX=~/win64 winetricks --force dxdiagn_feb2010
+```    
 
 # Kindle
 Kindle installs to 
@@ -309,24 +429,34 @@ Kindle installs to
 
 # Circuit Maker
 * Environment
+
     echo "WINEARCH=${WINEARCH} and WINEPREFIX=${WINEPREFIX}"
 
 * Default
+
     env WINEPREFIX=~/.wine /usr/bin/wine C:\\windows\\command\\start.exe /Unix ~/.wine/dosdevices/c:/ProgramData/Microsoft/Windows/Start\ Menu/CircuitMaker.lnk
+
 * win32
+
     env WINEPREFIX=~/win32 /usr/bin/wine C:\\windows\\command\\start.exe /Unix ~/win32/dosdevices/c:/ProgramData/Microsoft/Windows/Start\ Menu/CircuitMaker.lnk
+
 * win64
+
     env WINEPREFIX=~/win64 /usr/bin/wine C:\\windows\\command\\start.exe /Unix ~/win64/dosdevices/c:/ProgramData/Microsoft/Windows/Start\ Menu/CircuitMaker.lnk
 
 
 * To download the latest version of Circuit Maker to Downloads folder [https://circuitmaker.com/installer-download](https://circuitmaker.com/installer-download)
-
+  
     cd ~/Downloads
-
+  
+```bash
     WINEARCH="${WINEARCH}" WINEPREFIX="${WINEPREFIX:-~/.wine}" wine ~/Downloads/CircuitMakerSetup.exe
+
     WINEARCH="${WINEARCH}" WINEPREFIX="${WINEPREFIX:-~/.wine}" wine /mnt/qnap-light-wizzard/Windows/CircuitMakerSetup.exe
 
     WINEARCH="${WINEARCH}" WINEPREFIX="${WINEPREFIX:-~/.wine}" wine msiexec /i ~/.wine/drive_c/Program Files/Altium/CM/System/Installation/TeighaX_Setup_3.9.0.msi
+```    
+
 # Wine Matrix
 
 
