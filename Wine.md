@@ -105,7 +105,7 @@ sudo pacman --noconfirm --needed -S libpng-apng lib32-libpng
 * or
 sudo pacman --noconfirm --needed -S libpng lib32-libpng
 ```
-  
+ 
 ```bash
 sudo winetricks --self-update
 
@@ -130,21 +130,21 @@ yay --noconfirm --needed -S lib32-gst-plugins-bad
 ```
 
 * Edit Build for libsrtp and change "autoreconf -fvi" to the two lines below
-  
+ 
 ```bash
 autoreconf -fvi || true
 sed -i -e 's|install-sh ar-lib|install-sh|' configure
 ```
 
 * then run these to wild card installs to make sure everything is installed
-  
+ 
 ```bash
 sudo pacman -S --noconfirm --needed "$(pacman -Qq | grep lib32-*)"
 sudo pacman -S --noconfirm --needed "$(pactree -l wine-staging)"
 ```
 ### Linux Mint Ubuntu
 ```bash
-sudo dpkg  --add-architecture i386
+sudo dpkg --add-architecture i386
 wget -qO- https://dl.winehq.org/wine-builds/Release.key | sudo apt-key add -
 sudo apt-key adv --keyserver hkp://keyserver.ubuntu.com:80 --recv F987672F
 sudo apt-add-repository 'deb https://dl.winehq.org/wine-builds/ubuntu/ focal main'
@@ -178,7 +178,7 @@ sudo apt-get dist-upgrade -y && sudo apt-get dist-upgrade -y
 sudo aptitude install software-properties-common
 sudo aptitude install -y build-essential fonts-wine mono-complete automake autoconf checkinstall clang cmake gcc-multilib g++-multilib cabextract unzip p7zip wget curl zenity
 ```
-  
+ 
 ```bash
 sudo apt install --install-recommends winehq-stable
 ```
@@ -186,7 +186,7 @@ or
 ```bash
 sudo apt install --install-recommends winehq-devel
 ```
-  
+ 
 ```bash
 sudo aptitude install -y winetricks playonlinux
 ```
@@ -272,7 +272,7 @@ WINEARCH=win32 WINEPREFIX=~/.wine winecfg && WINEARCH=win32 WINEPREFIX=~/.wine w
 export WINEARCH=win64; export WINEPREFIX=~/.wine;
 WINEARCH=win64 WINEPREFIX=~/.wine winecfg && WINEARCH=win64 WINEPREFIX=~/.wine wineboot --init && WINEARCH=win64 WINEPREFIX=~/.wine winetricks -q;
 ```
-  
+ 
 * win32
 ```bash
 export WINEARCH=win32; export WINEPREFIX=~/win32;
@@ -314,7 +314,7 @@ WINEARCH=win32 WINEPREFIX=~/win32 winetricks vd=1920x1080 -q win10 gdiplus coref
 win64
 
 * mdac28 does not work on a 64-bit installation
-* wmi    does not work on a 64-bit installation
+* wmi  does not work on a 64-bit installation
 
 ```bash
 WINEARCH=win64 WINEPREFIX=~/win64 winetricks vd=1920x1080 -q win10 dotnet40 vcrun2010 gdiplus corefonts riched20 msxml6 python26 python27 native_oleaut32 vcrun6 galliumnine dbghelp shockwave ffdshow icodecs quartz dirac amstream qasf qcap qdvd qedit directshow faudio
@@ -543,7 +543,7 @@ cd ~/Downloads
 ```
 cd /mnt/qnap-light-wizzard/Windows 
 
-  
+ 
 ```bash
 WINEARCH="${WINEARCH:-win64}" WINEPREFIX=${WINEPREFIX:-~/.wine} wine ~/Downloads/CircuitMakerSetup.exe
 
@@ -555,370 +555,370 @@ WINEARCH="${WINEARCH:-win64}" WINEPREFIX=${WINEPREFIX:-~/.wine} wine msiexec /i 
 # Wine Matrix
 Application Name | Application Description | win32 | win64
 ---------------- | ----------------------- | ----- | -------
-3m_library | 3M Cloud Library (3M Company, 2015)  | y | y
-7zip | 7-Zip 19.00 (Igor Pavlov, 2019)  | y | y
-adobe_diged4 | Adobe Digital Editions 4.5 (Adobe, 2015)  | y | y
-adobe_diged | Adobe Digital Editions 1.7 (Adobe, 2011)  | y | y
-autohotkey | AutoHotKey (autohotkey.org, 2010)  | y | y
-busybox | BusyBox FRP-2121 (Ron Yorston / Busybox authors, 2015)  | y | y
-cmake | CMake 2.8 (Kitware, 2013)  | y | y
-colorprofile | Standard RGB color profile (Microsoft, 2005)  | y | y
-controlpad | MS ActiveX Control Pad (Microsoft, 1997)  | y | y
-controlspy | Control Spy 6  (Microsoft, 2005)  | y | y
-dotnet20sdk | MS .NET 2.0 SDK (Microsoft, 2006)  | y | y
-dxsdk_jun2010 | MS DirectX SDK, June 2010 (developers only) (Microsoft, 2010)  | y | y
-dxsdk_nov2006 | MS DirectX SDK, November 2006 (developers only) (Microsoft, 2006)  | y | y
-emu8086 | emu8086 (emu8086.com, 2015)  | y | y
-ev3 | Lego Mindstorms EV3 Home Edition (Lego, 2014)  | y | y
-firefox | Firefox 51.0 (Mozilla, 2017)  | y | y
-fontxplorer | Font Xplorer 1.2.2 (Moon Software, 2001)  | y | y
+3m_library | 3M Cloud Library (3M Company, 2015) | Y | Y
+7zip | 7-Zip 19.00 (Igor Pavlov, 2019) | Y | Y
+adobe_diged4 | Adobe Digital Editions 4.5 (Adobe, 2015) | Y | Y
+adobe_diged | Adobe Digital Editions 1.7 (Adobe, 2011) | Y | Y
+autohotkey | AutoHotKey (autohotkey.org, 2010) | Y | Y
+busybox | BusyBox FRP-2121 (Ron Yorston / Busybox authors, 2015) | Y | Y
+cmake | CMake 2.8 (Kitware, 2013) | Y | Y
+colorprofile | Standard RGB color profile (Microsoft, 2005) | Y | Y
+controlpad | MS ActiveX Control Pad (Microsoft, 1997) | Y | Y
+controlspy | Control Spy 6 (Microsoft, 2005) | Y | Y
+dotnet20sdk | MS .NET 2.0 SDK (Microsoft, 2006) | Y | Y
+dxsdk_jun2010 | MS DirectX SDK, June 2010 (developers only) (Microsoft, 2010) | Y | Y
+dxsdk_nov2006 | MS DirectX SDK, November 2006 (developers only) (Microsoft, 2006) | Y | Y
+emu8086 | emu8086 (emu8086.com, 2015) | Y | Y
+ev3 | Lego Mindstorms EV3 Home Edition (Lego, 2014) | Y | Y
+firefox | Firefox 51.0 (Mozilla, 2017) | Y | Y
+fontxplorer | Font Xplorer 1.2.2 (Moon Software, 2001) | Y | Y
 foobar2000 | foobar2000 v1.4 (Peter Pawlowski, 2018) 
-hhw | HTML Help Workshop (Microsoft, 2000)  | y | y
-iceweasel | GNU Icecat 31.7.0 (GNU Foundation, 2015)  | y | y
-irfanview | Irfanview (Irfan Skiljan, 2016)  | y | y
-kindle | Amazon Kindle (Amazon, 2017)  | y | y
-kobo | Kobo e-book reader (Kobo, 2011)  | y | y
-mingw | Minimalist GNU for Windows, including GCC for Windows (GNU, 2013)  | y | y
-mozillabuild | Mozilla build environment (Mozilla Foundation, 2015)  | y | y
-mpc | Media Player Classic - Home Cinema (doom9 folks, 2014)  | y | y
-mspaint | MS Paint (Microsoft, 2010)  | y | y
-mt4 | Meta Trader 4 (, 2005)  | y | y
-njcwp_trial | NJStar Chinese Word Processor trial (NJStar, 2015)  | y | y
-njjwp_trial | NJStar Japanese Word Processor trial (NJStar, 2009)  | y | y
-nook | Nook for PC (e-book reader) (Barnes & Noble, 2011)  | y | y
-npp | Notepad++ (Don Ho, 2019)  | y | y
-office2003pro | Microsoft Office 2003 Professional (Microsoft, 2002)  | y | y
-office2007pro | Microsoft Office 2007 Professional (Microsoft, 2006)  | y | y
-office2013pro | Microsoft Office 2013 Professional (Microsoft, 2013)  | y | y
-ollydbg110 | OllyDbg (ollydbg.de, 2004)  | y | y
-ollydbg200 | OllyDbg (ollydbg.de, 2010)  | y | y
-ollydbg201 | OllyDbg (ollydbg.de, 2013)  | y | y
-openwatcom | Open Watcom C/C++ compiler (can compile win16 code!) (Watcom, 2010)  | y | y
-protectionid | Protection ID (CDKiLLER & TippeX, 2016)  | y | y
-psdk2003 | MS Platform SDK 2003 (Microsoft, 2003)  | y | y
-psdkwin71 | MS Windows 7.1 SDK (Microsoft, 2010)  | y | y
-qqintl | QQ International Instant Messenger 2.11 (Tencent, 2014)  | y | y
-qq |  QQ 8.9.6(Chinese chat app) (Tencent, 2017)  | y | y
-safari | Safari (Apple, 2010)  | y | y
-sketchup | SketchUp 8 (Google, 2012)  | y | y
-steam | Steam (Valve, 2010)  | y | y
-uplay | Uplay (Ubisoft, 2013)  | y | y
-utorrent3 | µTorrent 3.4 (BitTorrent, 2011)  | y | y
+hhw | HTML Help Workshop (Microsoft, 2000) | Y | Y
+iceweasel | GNU Icecat 31.7.0 (GNU Foundation, 2015) | Y | Y
+irfanview | Irfanview (Irfan Skiljan, 2016) | Y | Y
+kindle | Amazon Kindle (Amazon, 2017) | Y | Y
+kobo | Kobo e-book reader (Kobo, 2011) | Y | Y
+mingw | Minimalist GNU for Windows, including GCC for Windows (GNU, 2013) | Y | Y
+mozillabuild | Mozilla build environment (Mozilla Foundation, 2015) | Y | Y
+mpc | Media Player Classic - Home Cinema (doom9 folks, 2014) | Y | Y
+mspaint | MS Paint (Microsoft, 2010) | Y | Y
+mt4 | Meta Trader 4 (, 2005) | Y | Y
+njcwp_trial | NJStar Chinese Word Processor trial (NJStar, 2015) | Y | Y
+njjwp_trial | NJStar Japanese Word Processor trial (NJStar, 2009) | Y | Y
+nook | Nook for PC (e-book reader) (Barnes & Noble, 2011) | Y | Y
+npp | Notepad++ (Don Ho, 2019) | Y | Y
+office2003pro | Microsoft Office 2003 Professional (Microsoft, 2002) | Y | Y
+office2007pro | Microsoft Office 2007 Professional (Microsoft, 2006) | Y | Y
+office2013pro | Microsoft Office 2013 Professional (Microsoft, 2013) | Y | Y
+ollydbg110 | OllyDbg (ollydbg.de, 2004) | Y | Y
+ollydbg200 | OllyDbg (ollydbg.de, 2010) | Y | Y
+ollydbg201 | OllyDbg (ollydbg.de, 2013) | Y | Y
+openwatcom | Open Watcom C/C++ compiler (can compile win16 code!) (Watcom, 2010) | Y | Y
+protectionid | Protection ID (CDKiLLER & TippeX, 2016) | Y | Y
+psdk2003 | MS Platform SDK 2003 (Microsoft, 2003) | Y | Y
+psdkwin71 | MS Windows 7.1 SDK (Microsoft, 2010) | Y | Y
+qqintl | QQ International Instant Messenger 2.11 (Tencent, 2014) | Y | Y
+qq | QQ 8.9.6(Chinese chat app) (Tencent, 2017) | Y | Y
+safari | Safari (Apple, 2010) | Y | Y
+sketchup | SketchUp 8 (Google, 2012) | Y | Y
+steam | Steam (Valve, 2010) | Y | Y
+uplay | Uplay (Ubisoft, 2013) | Y | Y
+utorrent3 | µTorrent 3.4 (BitTorrent, 2011) | Y | Y
 utorrent | µTorrent 2.2.1 (BitTorrent, 2011) 
-vc2005expresssp1 | MS Visual C++ 2005 Express SP1 (Microsoft, 2007)  | y | y
-vc2005express | MS Visual C++ 2005 Express (Microsoft, 2005)  | y | y
-vc2005trial | MS Visual C++ 2005 Trial (Microsoft, 2005)  | y | y
-vc2008express | MS Visual C++ 2008 Express (Microsoft, 2008)  | y | y
-vc2010express | MS Visual C++ 2010 Express (Microsoft, 2010)  | y | y
-vlc | VLC media player 2.2.1 (VideoLAN, 2015)  | y | y
-vstools2019 | MS Visual Studio Build Tools 2019 (Microsoft, 2019)  | y | y
-vulkansdk121412 |  Vulkan SDK 1.2.141.2 (developers only) (LunarG, 2020)  | y | y
-vulkansdk | Vulkan SDK (latest) (developers only) (LunarG, 2018)  | y | y
-winamp | Winamp (Radionomy (AOL (Nullsoft)), 2013)  | y | y
-wme9 | MS Windows Media Encoder 9 (broken in Wine) (Microsoft, 2002)  | y | y
+vc2005expresssp1 | MS Visual C++ 2005 Express SP1 (Microsoft, 2007) | Y | Y
+vc2005express | MS Visual C++ 2005 Express (Microsoft, 2005) | Y | Y
+vc2005trial | MS Visual C++ 2005 Trial (Microsoft, 2005) | Y | Y
+vc2008express | MS Visual C++ 2008 Express (Microsoft, 2008) | Y | Y
+vc2010express | MS Visual C++ 2010 Express (Microsoft, 2010) | Y | Y
+vlc | VLC media player 2.2.1 (VideoLAN, 2015) | Y | Y
+vstools2019 | MS Visual Studio Build Tools 2019 (Microsoft, 2019) | Y | Y
+vulkansdk121412 | Vulkan SDK 1.2.141.2 (developers only) (LunarG, 2020) | Y | Y
+vulkansdk | Vulkan SDK (latest) (developers only) (LunarG, 2018) | Y | Y
+winamp | Winamp (Radionomy (AOL (Nullsoft)), 2013) | Y | Y
+wme9 | MS Windows Media Encoder 9 (broken in Wine) (Microsoft, 2002) | Y | Y
 
 * Library
 
 Library DLL | Description of Library DLL Date | win32 | win64
 ----------- | ------------------------------- | ----- | -----
-allcodecs | All codecs except wmp (various, 1995-2009)  | y | y
-amstream | MS amstream.dll (Microsoft, 2011)  | y | y
-art2k7min | MS Access 2007 runtime (Microsoft, 2007)  | y | y
-art2kmin | MS Access 2000 runtime (Microsoft, 2000)  | y | y
-atmlib | Adobe Type Manager (Adobe, 2009)  | y | y
-avifil32 | MS avifil32 (Microsoft, 2004)  | y | y
-binkw32 | RAD Game Tools binkw32.dll (RAD Game Tools, Inc., 2000)  | y | y
-cabinet | Microsoft cabinet.dll (Microsoft, 2002)  | y | y
-cinepak | Cinepak Codec (Radius, 1995)  | y | y
-cmd | MS cmd.exe (Microsoft, 2004)  | y | y
-cnc_ddraw | Reimplentation of ddraw for CnC games (CnCNet, 2020)  | y | y
-comctl32ocx | MS comctl32.ocx and mscomctl.ocx, comctl32 (Microsoft, 2012)  | y | y
-comctl32 | MS common controls 5.80 (Microsoft, 2001)  | y | y
-comdlg32ocx | Common Dialog ActiveX Control for VB6 (Microsoft, 2012)  | y | y
-crypt32 | MS crypt32 (Microsoft, 2004)  | y | y
-d3dcompiler_42 | MS d3dcompiler_42.dll (Microsoft, 2010)  | y | y
-d3dcompiler_43 | MS d3dcompiler_43.dll (Microsoft, 2010)  | y | y
-d3dcompiler_46 | MS d3dcompiler_46.dll (Microsoft, 2010)  | y | y
-d3dcompiler_47 | MS d3dcompiler_47.dll (Microsoft, FIXME)  | y | y
-d3drm | MS d3drm.dll (Microsoft, 2010)  | y | y
-d3dx10_43 | MS d3dx10_43.dll (Microsoft, 2010)  | y | y
-d3dx10 | MS d3dx10_??.dll from DirectX user redistributable (Microsoft, 2010)  | y | y
-d3dx11_42 | MS d3dx11_42.dll (Microsoft, 2010)  | y | y
-d3dx11_43 | MS d3dx11_43.dll (Microsoft, 2010)  | y | y
-d3dx9_24 | MS d3dx9_24.dll (Microsoft, 2010)  | y | y
-d3dx9_25 | MS d3dx9_25.dll (Microsoft, 2010)  | y | y
-d3dx9_26 | MS d3dx9_26.dll (Microsoft, 2010)  | y | y
-d3dx9_27 | MS d3dx9_27.dll (Microsoft, 2010)  | y | y
-d3dx9_28 | MS d3dx9_28.dll (Microsoft, 2010)  | y | y
-d3dx9_29 | MS d3dx9_29.dll (Microsoft, 2010)  | y | y
-d3dx9_30 | MS d3dx9_30.dll (Microsoft, 2010)  | y | y
-d3dx9_31 | MS d3dx9_31.dll (Microsoft, 2010)  | y | y
-d3dx9_32 | MS d3dx9_32.dll (Microsoft, 2010)  | y | y
-d3dx9_33 | MS d3dx9_33.dll (Microsoft, 2010)  | y | y
-d3dx9_34 | MS d3dx9_34.dll (Microsoft, 2010)  | y | y
-d3dx9_35 | MS d3dx9_35.dll (Microsoft, 2010)  | y | y
-d3dx9_36 | MS d3dx9_36.dll (Microsoft, 2010)  | y | y
-d3dx9_37 | MS d3dx9_37.dll (Microsoft, 2010)  | y | y
-d3dx9_38 | MS d3dx9_38.dll (Microsoft, 2010)  | y | y
-d3dx9_39 | MS d3dx9_39.dll (Microsoft, 2010)  | y | y
-d3dx9_40 | MS d3dx9_40.dll (Microsoft, 2010)  | y | y
-d3dx9_41 | MS d3dx9_41.dll (Microsoft, 2010)  | y | y
-d3dx9_42 | MS d3dx9_42.dll (Microsoft, 2010)  | y | y
-d3dx9_43 | MS d3dx9_43.dll (Microsoft, 2010)  | y | y
-d3dx9 | MS d3dx9_??.dll from DirectX 9 redistributable (Microsoft, 2010)  | y | y
-d3dxof | MS d3dxof.dll from DirectX user redistributable (Microsoft, 2010)  | y | y
-d9vk010 | Vulkan-based  (0.10) (Joshua Ashton, 2019)  | y | y
-d9vk011 | Vulkan-based  (0.11) (Joshua Ashton, 2019)  | y | y
-d9vk012 | Vulkan-based  (0.12) (Joshua Ashton, 2019)  | y | y
-d9vk013f | Vulkan-based  (0.13f) (Joshua Ashton, 2019)  | y | y
-d9vk013 | Vulkan-based  (0.13) (Joshua Ashton, 2019)  | y | y
-d9vk020 | Vulkan-based  (0.20) (Joshua Ashton, 2019)  | y | y
-d9vk021 | Vulkan-based  (0.21) (Joshua Ashton, 2019)  | y | y
-d9vk022 | Vulkan-based  (0.22) (Joshua Ashton, 2019)  | y | y
-d9vk030 | Vulkan-based  (0.30) (Joshua Ashton, 2019)  | y | y
-d9vk040 | Vulkan-based  (0.40.1) (Joshua Ashton, 2019)  | y | y
-d9vk | Vulkan-based  (latest) (Joshua Ashton, 2019)  | y | y
-dbghelp | MS dbghelp (Microsoft, 2008)  | y | y
-devenum | MS devenum.dll from DirectX user redistributable (Microsoft, 2010)  | y | y
-dinput8 | MS DirectInput 8 from DirectX user redistributable (Microsoft, 2010)  | y | y
-dinput | MS dinput.dll; breaks mouse, use only on Rayman 2 etc. (Microsoft, 2010)  | y | y
-dirac | The Dirac directshow filter v1.0.2 (Dirac, 2009)  | y | y
-directmusic | MS DirectMusic from DirectX user redistributable (Microsoft, 2010)  | y | y
-directplay | MS DirectPlay from DirectX user redistributable (Microsoft, 2010)  | y | y
-directshow | DirectShow runtime DLLs (Microsoft, 2011)  | y | y
-directx9 | MS DirectX 9 (Deprecated) (Microsoft, 2010)  | y | y
-dmband | MS dmband.dll from DirectX user redistributable (Microsoft, 2010)  | y | y
-dmcompos | MS dmcompos.dll from DirectX user redistributable (Microsoft, 2010)  | y | y
-dmime | MS dmime.dll from DirectX user redistributable (Microsoft, 2010)  | y | y
-dmloader | MS dmloader.dll from DirectX user redistributable (Microsoft, 2010)  | y | y
-dmscript | MS dmscript.dll from DirectX user redistributable (Microsoft, 2010)  | y | y
-dmstyle | MS dmstyle.dll from DirectX user redistributable (Microsoft, 2010)  | y | y
-dmsynth | MS dmsynth.dll from DirectX user redistributable (Microsoft, 2010)  | y | y
-dmusic32 | MS dmusic32.dll from DirectX user redistributable (Microsoft, 2006)  | y | y
-dmusic | MS dmusic.dll from DirectX user redistributable (Microsoft, 2010)  | y | y
-dotnet11sp1 | MS .NET 1.1 SP1 (Microsoft, 2004)  | y | y
-dotnet11 | MS .NET 1.1 (Microsoft, 2003)  | y | y
-dotnet20sp1 | MS .NET 2.0 SP1 (Microsoft, 2008)  | y | y
-dotnet20sp2 | MS .NET 2.0 SP2 (Microsoft, 2009)  | y | y
-dotnet20 | MS .NET 2.0 (Microsoft, 2006)  | y | y
-dotnet30sp1 | MS .NET 3.0 SP1 (Microsoft, 2007)  | y | y
-dotnet30 | MS .NET 3.0 (Microsoft, 2006)  | y | y
-dotnet35sp1 | MS .NET 3.5 SP1 (Microsoft, 2008)  | y | y
-dotnet35 | MS .NET 3.5 (Microsoft, 2007)  | y | y
-dotnet40_kb2468871 | MS .NET 4.0 KB2468871 (Microsoft, 2011)  | y | y
-dotnet40 | MS .NET 4.0 (Microsoft, 2011)  | y | y
-dotnet452 | MS .NET 4.5.2 (Microsoft, 2012)  | y | y
-dotnet45 | MS .NET 4.5 (Microsoft, 2012)  | y | y
-dotnet461 | MS .NET 4.6.1 (Microsoft, 2015)  | y | y
-dotnet462 | MS .NET 4.6.2 (Microsoft, 2016)  | y | y
-dotnet46 | MS .NET 4.6 (Microsoft, 2015)  | y | y
-dotnet471 | MS .NET 4.7.1 (Microsoft, 2017)  | y | y
-dotnet472 | MS .NET 4.7.2 (Microsoft, 2018)  | y | y
-dotnet48 | MS .NET 4.8 (Microsoft, 2019)  | y | y
-dotnetcore2 | MS .NET Core Runtime 2.1 LTS (Microsoft, 2020)  | y | y
-dotnetcore3 | MS .NET Core Runtime 3.1 LTS (Microsoft, 2020)  | y | y
-dotnetcoredesktop3 | MS .NET Core Desktop Runtime 3.1 LTS (Microsoft, 2020)  | y | y
-dotnet_verifier | MS .NET Verifier (Microsoft, 2016)  | y | y
-dpvoice | Microsoft dpvoice dpvvox dpvacm Audio dlls (Microsoft, 2002)  | y | y
-dsdmo | MS dsdmo.dll (Microsoft, 2010)  | y | y
-dsound | MS DirectSound from DirectX user redistributable (Microsoft, 2010)  | y | y
-dswave | MS dswave.dll from DirectX user redistributable (Microsoft, 2010)  | y | y
-dx8vb | MS dx8vb.dll from DirectX 8.1 runtime (Microsoft, 2001)  | y | y
-dxdiagn_feb2010 | DirectX Diagnostic Library (February 2010) (Microsoft, 2010)  | y | y
-dxdiagn | DirectX Diagnostic Library (Microsoft, 2011)  | y | y
-dxdiag | DirectX Diagnostic Tool (Microsoft, 2010)  | y | y
-dxtrans | MS dxtrans.dll (Microsoft, 2002)  | y | y
-dxvk054 | Vulkan-based D3D11  (0.54) (Philip Rebohle, 2017)  | y | y
-dxvk060 | Vulkan-based D3D11  (0.60) (Philip Rebohle, 2017)  | y | y
-dxvk061 | Vulkan-based D3D11  (0.61) (Philip Rebohle, 2017)  | y | y
-dxvk062 | Vulkan-based D3D11  (0.62) (Philip Rebohle, 2017)  | y | y
-dxvk063 | Vulkan-based D3D11  (0.63) (Philip Rebohle, 2017)  | y | y
-dxvk064 | Vulkan-based D3D11  (0.64) (Philip Rebohle, 2017)  | y | y
-dxvk065 | Vulkan-based D3D11  (0.65) (Philip Rebohle, 2017)  | y | y
-dxvk070 | Vulkan-based D3D10/D3D11  (0.70) (Philip Rebohle, 2017)  | y | y
-dxvk071 | Vulkan-based D3D10/D3D11  (0.71) (Philip Rebohle, 2017)  | y | y
-dxvk072 | Vulkan-based D3D10/D3D11  (0.72) (Philip Rebohle, 2017)  | y | y
-dxvk080 | Vulkan-based D3D10/D3D11  (0.80) (Philip Rebohle, 2017)  | y | y
-dxvk081 | Vulkan-based D3D10/D3D11  (0.81) (Philip Rebohle, 2017)  | y | y
-dxvk090 | Vulkan-based D3D10/D3D11  (0.90) (Philip Rebohle, 2017)  | y | y
-dxvk091 | Vulkan-based D3D10/D3D11  (0.91) (Philip Rebohle, 2017)  | y | y
-dxvk092 | Vulkan-based D3D10/D3D11  (0.92) (Philip Rebohle, 2017)  | y | y
-dxvk093 | Vulkan-based D3D10/D3D11  (0.93) (Philip Rebohle, 2017)  | y | y
-dxvk094 | Vulkan-based D3D10/D3D11  (0.94) (Philip Rebohle, 2017)  | y | y
-dxvk095 | Vulkan-based D3D10/D3D11  (0.95) (Philip Rebohle, 2017)  | y | y
-dxvk096 | Vulkan-based D3D10/D3D11  (0.96) (Philip Rebohle, 2017)  | y | y
-dxvk100 | Vulkan-based D3D10/D3D11  (1.0) (Philip Rebohle, 2017)  | y | y
-dxvk101 | Vulkan-based D3D10/D3D11  (1.0.1) (Philip Rebohle, 2017)  | y | y
-dxvk102 | Vulkan-based D3D10/D3D11  (1.0.2) (Philip Rebohle, 2017)  | y | y
-dxvk103 | Vulkan-based D3D10/D3D11  (1.0.3) (Philip Rebohle, 2017)  | y | y
-dxvk111 | Vulkan-based D3D10/D3D11  (1.1.1) (Philip Rebohle, 2017)  | y | y
-dxvk120 | Vulkan-based D3D10/D3D11  (1.2) (Philip Rebohle, 2017)  | y | y
-dxvk121 | Vulkan-based D3D10/D3D11  (1.2.1) (Philip Rebohle, 2017)  | y | y
-dxvk122 | Vulkan-based D3D10/D3D11  (1.2.2) (Philip Rebohle, 2017)  | y | y
-dxvk123 | Vulkan-based D3D10/D3D11  (1.2.3) (Philip Rebohle, 2017)  | y | y
-dxvk130 | Vulkan-based D3D10/D3D11  (1.3) (Philip Rebohle, 2017)  | y | y
-dxvk131 | Vulkan-based D3D10/D3D11  (1.3.1) (Philip Rebohle, 2017)  | y | y
-dxvk132 | Vulkan-based D3D10/D3D11  (1.3.2) (Philip Rebohle, 2017)  | y | y
-dxvk133 | Vulkan-based D3D10/D3D11  (1.3.3) (Philip Rebohle, 2017)  | y | y
-dxvk134 | Vulkan-based D3D10/D3D11  (1.3.4) (Philip Rebohle, 2017)  | y | y
-dxvk140 | Vulkan-based D3D10/D3D11  (1.4) (Philip Rebohle, 2017)  | y | y
-dxvk141 | Vulkan-based D3D10/D3D11  (1.4.1) (Philip Rebohle, 2017)  | y | y
-dxvk142 | Vulkan-based D3D10/D3D11  (1.4.2) (Philip Rebohle, 2017)  | y | y
-dxvk143 | Vulkan-based D3D10/D3D11  (1.4.3) (Philip Rebohle, 2017)  | y | y
-dxvk144 | Vulkan-based D3D10/D3D11  (1.4.4) (Philip Rebohle, 2017)  | y | y
-dxvk145 | Vulkan-based D3D10/D3D11  (1.4.5) (Philip Rebohle, 2017)  | y | y
-dxvk146 | Vulkan-based D3D10/D3D11  (1.4.6) (Philip Rebohle, 2017)  | y | y
-dxvk150 | Vulkan-based  (1.5) (Philip Rebohle, 2017)  | y | y
-dxvk151 | Vulkan-based  (1.5.1) (Philip Rebohle, 2017)  | y | y
-dxvk152 | Vulkan-based  (1.5.2) (Philip Rebohle, 2017)  | y | y
-dxvk153 | Vulkan-based  (1.5.3) (Philip Rebohle, 2017)  | y | y
-dxvk154 | Vulkan-based  (1.5.4) (Philip Rebohle, 2017)  | y | y
-dxvk155 | Vulkan-based  (1.5.5) (Philip Rebohle, 2017)  | y | y
-dxvk160 | Vulkan-based  (1.6) (Philip Rebohle, 2017)  | y | y
-dxvk161 | Vulkan-based  (1.6.1) (Philip Rebohle, 2017)  | y | y
-dxvk170 | Vulkan-based  (1.7) (Philip Rebohle, 2017)  | y | y
-dxvk171 | Vulkan-based  (1.7.1) (Philip Rebohle, 2017)  | y | y
-dxvk172 | Vulkan-based  (1.7.2) (Philip Rebohle, 2017)  | y | y
-dxvk173 | Vulkan-based  (1.7.3) (Philip Rebohle, 2017)  | y | y
-dxvk180 | Vulkan-based  (1.8) (Philip Rebohle, 2017)  | y | y
-dxvk | Vulkan-based  (latest) (Philip Rebohle, 2017)  | y | y
-esent | MS Extensible Storage Engine (Microsoft, 2011)  | y | y
-faudio1901 | FAudio (19.01) (Kron4ek, 2019)  | n | y
-faudio1902 | FAudio (19.02) (Kron4ek, 2019)  | n | y
-faudio1903 | FAudio (19.03) (Kron4ek, 2019)  | n | y
-faudio1904 | FAudio (19.04) (Kron4ek, 2019)  | n | y
-faudio1905 | FAudio (19.05) (Kron4ek, 2019)  | n | y
-faudio190607 | FAudio (19.06.07) (Kron4ek, 2019)  | n | y
-faudio1906 | FAudio (19.06) (Kron4ek, 2019)  | n | y
-faudio | FAudio (latest) (Kron4ek, 2019)  | n | y
-ffdshow | ffdshow video codecs (doom9 folks, 2010)  | y | y
-filever | Microsoft's filever, for dumping file version info (Microsoft, 20??)  | y | y
-galliumnine02 | Gallium Nine Standalone (v0.2) (Gallium Nine Team, 2019)  | y | y
-galliumnine03 | Gallium Nine Standalone (v0.3) (Gallium Nine Team, 2019)  | y | y
-galliumnine04 | Gallium Nine Standalone (v0.4) (Gallium Nine Team, 2019)  | y | y
-galliumnine05 | Gallium Nine Standalone (v0.5) (Gallium Nine Team, 2019)  | y | y
-galliumnine06 | Gallium Nine Standalone (v0.6) (Gallium Nine Team, 2020)  | y | y
-galliumnine07 | Gallium Nine Standalone (v0.7) (Gallium Nine Team, 2020)  | y | y
-galliumnine | Gallium Nine Standalone (latest) (Gallium Nine Team, 2019)  | y | y
-gdiplus | MS GDI+ (Microsoft, 2011)  | y | y
-gdiplus_winxp | MS GDI+ (Microsoft, 2009)  | y | y
-gfw | MS Games For Windows Live (xlive.dll) (Microsoft, 2008)  | y | y
-glidewrapper | GlideWrapper (Rolf Neuberger, 2005)  | y | y
-glut | The glut utility library for OpenGL (Mark J. Kilgard, 2001)  | y | y
-gmdls | General MIDI DLS Collection (Microsoft / Roland, 1999)  | y | y
-hid | MS hid (Microsoft, 2003)  | y | y
-icodecs | Indeo codecs (Intel, 1998)  | y | y
-ie6 | Internet Explorer 6 (Microsoft, 2002)  | y | y
-ie7 | Internet Explorer 7 (Microsoft, 2008)  | y | y
-ie8_kb2936068 | Cumulative Security Update for Internet Explorer 8 (Microsoft, 2014)  | y | y
-ie8 | Internet Explorer 8 (Microsoft, 2009)  | y | y
-iertutil | MS Runtime Utility (Microsoft, 2011)  | y | y
-itircl | MS itircl.dll (Microsoft, 1999)  | y | y
-itss | MS itss.dll (Microsoft, 1999)  | y | y
-jet40 | MS Jet 4.0 Service Pack 8 (Microsoft, 2003)  | y | y
-l3codecx | MPEG Layer-3 Audio Codec for Microsoft DirectShow (Microsoft, 2010)  | y | y
-lavfilters702 | LAV Filters 0.70.2 (Hendrik Leppkes, 2017)  | y | y
-lavfilters | LAV Filters (Hendrik Leppkes, 2019)  | y | y
-mdac27 | Microsoft Data Access Components 2.7 sp1 (Microsoft, 2006)  | y | y
-mdac28 | Microsoft Data Access Components 2.8 sp1 (Microsoft, 2005)  | y | n
-mdx | Managed DirectX (Microsoft, 2006)  | y | y
-mfc100 | Visual C++ 2010 mfc100 library; part of vcrun2010 (Microsoft, 2010)  | y | y
-mfc110 | Visual C++ 2012 mfc110 library; part of vcrun2012 (Microsoft, 2012)  | y | y
-mfc120 | Visual C++ 2013 mfc120 library; part of vcrun2013 (Microsoft, 2013)  | y | y
-mfc140 | Visual C++ 2015 mfc140 library; part of vcrun2015 (Microsoft, 2015)  | y | y
-mfc40 | MS mfc40 (Microsoft Foundation Classes from win7sp1) (Microsoft, 1999)  | y | y
-mfc42 | Visual C++ 6 SP4 mfc42 library; part of vcrun6 (Microsoft, 2000)  | y | y
-mfc70 | Visual Studio (.NET) 2002 mfc70 library (Microsoft, 2006)  | y | y
-mfc71 | Visual C++ 2003 mfc71 library; part of vcrun2003 (Microsoft, 2003)  | y | y
-mfc80 | Visual C++ 2005 mfc80 library; part of vcrun2005 (Microsoft, 2011)  | y | y
-mfc90 | Visual C++ 2008 mfc90 library; part of vcrun2008 (Microsoft, 2011)  | y | y
-mf | MS Media Foundation (Microsoft, 2011)  | y | y
-msacm32 | MS ACM32 (Microsoft, 2003)  | y | y
-msasn1 | MS ASN1 (Microsoft, 2003)  | y | y
-msctf | MS Text Service Module (Microsoft, 2003)  | y | y
-msdelta | MSDelta differential compression library (Microsoft, 2011)  | y | y
-msdxmocx | MS Windows Media Player 2 ActiveX control for VB6 (Microsoft, 1999)  | y | y
-msflxgrd | MS FlexGrid Control (msflxgrd.ocx) (Microsoft, 2012)  | y | y
-msftedit | Microsoft RichEdit Control (Microsoft, 2011)  | y | y
-mshflxgd | MS Hierarchical FlexGrid Control (mshflxgd.ocx) (Microsoft, 2012)  | y | y
-msls31 | MS Line Services (Microsoft, 2001)  | y | y
-msmask | MS Masked Edit Control (Microsoft, 2009)  | y | y
-mspatcha | MS mspatcha (Microsoft, 2004)  | y | y
-msscript | MS Windows Script Control (Microsoft, 2004)  | y | y
-msvcirt | Visual C++ 6 SP4 msvcirt library; part of vcrun6 (Microsoft, 2000)  | y | y
-msvcrt40 | fixme (Microsoft, 2011)  | y | y
-msxml3 | MS XML Core Services 3.0 (Microsoft, 2005)  | y | y
-msxml4 | MS XML Core Services 4.0 (Microsoft, 2009)  | y | y
-msxml6 | MS XML Core Services 6.0 sp2 (Microsoft, 2009)  | y | y
-nuget | NuGet Package manager (Outercurve Foundation, 2013)  | y | y
-ogg | OpenCodecs 0.85: FLAC, Speex, Theora, Vorbis, WebM (Xiph.Org Foundation, 2011)  | y | y
-ole32 | MS ole32 Module (ole32.dll) (Microsoft, 2004)  | y | y
-oleaut32 | MS oleaut32.dll (Microsoft, 2011)  | y | y
-pdh | MS pdh.dll (Performance Data Helper) (Microsoft, 2011)  | y | y
-peverify | MS peverify (from .NET 2.0 SDK) (Microsoft, 2006)  | y | y
-physx | PhysX (Nvidia, 2014)  | y | y
-pngfilt | pngfilt.dll (from winxp) (Microsoft, 2004)  | y | y
-prntvpt | prntvpt.dll (Microsoft, 2011)  | y | y
-python26 | Python interpreter 2.6.2 (Python Software Foundaton, 2009)  | y | y
-python27 | Python interpreter 2.7.16 (Python Software Foundaton, 2019)  | y | y
-qasf | qasf.dll (Microsoft, 2011)  | y | y
-qcap | qcap.dll (Microsoft, 2011)  | y | y
-qdvd | qdvd.dll (Microsoft, 2011)  | y | y
-qedit | qedit.dll (Microsoft, 2011)  | y | y
-quartz_feb2010 | quartz.dll (February 2010) (Microsoft, 2010)  | y | y
-quartz | quartz.dll (Microsoft, 2011)  | y | y
-quicktime72 | Apple QuickTime 7.2 (Apple, 2010)  | y | y
-quicktime76 | Apple QuickTime 7.6 (Apple, 2010)  | y | y
-riched20 | MS RichEdit Control 2.0 (riched20.dll) (Microsoft, 2004)  | y | y
-riched30 | MS RichEdit Control 3.0 (riched20.dll, msls31.dll) (Microsoft, 2001)  | y | y
-richtx32 | MS Rich TextBox Control 6.0 (Microsoft, 2012)  | y | y
-sapi | MS Speech API (Microsoft, 2011)  | y | y
-sdl | Simple DirectMedia Layer (Sam Lantinga, 2012)  | y | y
-secur32 | MS Security Support Provider Interface (Microsoft, 2011)  | y | y
-setupapi | MS Setup API (Microsoft, 2004)  | y | y
-shockwave | Shockwave (Adobe, 2018)  | y | y
-speechsdk | MS Speech SDK 5.1 (Microsoft, 2009)  | y | y
-tabctl32 | Microsoft Tabbed Dialog Control 6.0 (tabctl32.ocx) (Microsoft, 2012)  | y | y
-updspapi | Windows Update Service API (Microsoft, 2004)  | y | y
-urlmon | MS urlmon (Microsoft, 2011)  | y | y
-usp10 | Uniscribe (Microsoft, 2011)  | y | y
-vb2run | MS Visual Basic 2 runtime (Microsoft, 1993)  | y | y
-vb3run | MS Visual Basic 3 runtime (Microsoft, 1998)  | y | y
-vb4run | MS Visual Basic 4 runtime (Microsoft, 1998)  | y | y
-vb5run | MS Visual Basic 5 runtime (Microsoft, 2001)  | y | y
-vb6run | MS Visual Basic 6 runtime sp6 (Microsoft, 2004)  | y | y
-vcrun2003 | Visual C++ 2003 libraries (Microsoft, 2003)  | y | y
-vcrun2005 | Visual C++ 2005 libraries (Microsoft, 2011)  | y | y
-vcrun2008 | Visual C++ 2008 libraries (Microsoft, 2011)  | y | y
-vcrun2010 | Visual C++ 2010 libraries (Microsoft, 2010)  | y | y
-vcrun2012 | Visual C++ 2012 libraries (Microsoft, 2012)  | y | y
-vcrun2013 | Visual C++ 2013 libraries (Microsoft, 2013)  | y | y
-vcrun2015 | Visual C++ 2015 libraries (Microsoft, 2015)  | y | y
-vcrun2017 | Visual C++ 2017 libraries (Microsoft, 2017)  | y | y
-vcrun2019 | Visual C++ 2015-2019 libraries (Microsoft, 2019)  | y | y
-vcrun6sp6 | Visual C++ 6 SP6 libraries (Microsoft, 2004)  | y | y
-vcrun6 | Visual C++ 6 SP4 libraries (Microsoft, 2000)  | y | y
-vjrun20 | MS Visual J# 2.0 SE libraries (requires dotnet20) (Microsoft, 2007)  | y | y
-vulkanrt121412 | Vulkan Runtime 1.2.141.2 (LunarG, 2020)  | y | y
-vulkanrt | Vulkan Runtime (latest) (LunarG, 2020)  | y | y
-webio | MS Windows Web I/O (Microsoft, 2011)  | y | y
-windowscodecs | MS Windows Imaging Component (Microsoft, 2006)  | y | y
-winhttp | MS Windows HTTP Services (Microsoft, 2005)  | y | y
-wininet | MS Windows Internet API (Microsoft, 2011)  | y | y
-wininet_win2k | MS Windows Internet API (Microsoft, 2008)  | y | y
-wmi | Windows Management Instrumentation (aka WBEM) Core 1.5 (Microsoft, 2000)  | y | n
-wmp10 | Windows Media Player 10 (Microsoft, 2006)  | y | y
-wmp11 | Windows Media Player 11 (Microsoft, 2007)  | y | y
-wmp9 | Windows Media Player 9 (Microsoft, 2003)  | y | y
-wmv9vcm | MS Windows Media Video 9 Video Compression Manager (Microsoft, 2013)  | y | y
-wsh57 | MS Windows Script Host 5.7 (Microsoft, 2007)  | y | y
-xact | MS XACT Engine (32-bit only) (Microsoft, 2010)  | y | y
-xact_x64 | MS XACT Engine (64-bit only) (Microsoft, 2010)  | y | y
-xinput | Microsoft XInput (Xbox controller support) (Microsoft, 2010)  | y | y
-xmllite | MS xmllite dll (Microsoft, 2011)  | y | y
-xna31 | MS XNA Framework Redistributable 3.1 (Microsoft, 2009)  | y | y
-xna40 | MS XNA Framework Redistributable 4.0 (Microsoft, 2010)  | y | y
-xvid | Xvid Video Codec (xvid.org, 2009)  | y | y
+allcodecs | All codecs except wmp (various, 1995-2009) | Y | Y
+amstream | MS amstream.dll (Microsoft, 2011) | Y | Y
+art2k7min | MS Access 2007 runtime (Microsoft, 2007) | Y | Y
+art2kmin | MS Access 2000 runtime (Microsoft, 2000) | Y | Y
+atmlib | Adobe Type Manager (Adobe, 2009) | Y | Y
+avifil32 | MS avifil32 (Microsoft, 2004) | Y | Y
+binkw32 | RAD Game Tools binkw32.dll (RAD Game Tools, Inc., 2000) | Y | Y
+cabinet | Microsoft cabinet.dll (Microsoft, 2002) | Y | Y
+cinepak | Cinepak Codec (Radius, 1995) | Y | Y
+cmd | MS cmd.exe (Microsoft, 2004) | Y | Y
+cnc_ddraw | Reimplentation of ddraw for CnC games (CnCNet, 2020) | Y | Y
+comctl32ocx | MS comctl32.ocx and mscomctl.ocx, comctl32 (Microsoft, 2012) | Y | Y
+comctl32 | MS common controls 5.80 (Microsoft, 2001) | Y | Y
+comdlg32ocx | Common Dialog ActiveX Control for VB6 (Microsoft, 2012) | Y | Y
+crypt32 | MS crypt32 (Microsoft, 2004) | Y | Y
+d3dcompiler_42 | MS d3dcompiler_42.dll (Microsoft, 2010) | Y | Y
+d3dcompiler_43 | MS d3dcompiler_43.dll (Microsoft, 2010) | Y | Y
+d3dcompiler_46 | MS d3dcompiler_46.dll (Microsoft, 2010) | Y | Y
+d3dcompiler_47 | MS d3dcompiler_47.dll (Microsoft, FIXME) | Y | Y
+d3drm | MS d3drm.dll (Microsoft, 2010) | Y | Y
+d3dx10_43 | MS d3dx10_43.dll (Microsoft, 2010) | Y | Y
+d3dx10 | MS d3dx10_??.dll from DirectX user redistributable (Microsoft, 2010) | Y | Y
+d3dx11_42 | MS d3dx11_42.dll (Microsoft, 2010) | Y | Y
+d3dx11_43 | MS d3dx11_43.dll (Microsoft, 2010) | Y | Y
+d3dx9_24 | MS d3dx9_24.dll (Microsoft, 2010) | Y | Y
+d3dx9_25 | MS d3dx9_25.dll (Microsoft, 2010) | Y | Y
+d3dx9_26 | MS d3dx9_26.dll (Microsoft, 2010) | Y | Y
+d3dx9_27 | MS d3dx9_27.dll (Microsoft, 2010) | Y | Y
+d3dx9_28 | MS d3dx9_28.dll (Microsoft, 2010) | Y | Y
+d3dx9_29 | MS d3dx9_29.dll (Microsoft, 2010) | Y | Y
+d3dx9_30 | MS d3dx9_30.dll (Microsoft, 2010) | Y | Y
+d3dx9_31 | MS d3dx9_31.dll (Microsoft, 2010) | Y | Y
+d3dx9_32 | MS d3dx9_32.dll (Microsoft, 2010) | Y | Y
+d3dx9_33 | MS d3dx9_33.dll (Microsoft, 2010) | Y | Y
+d3dx9_34 | MS d3dx9_34.dll (Microsoft, 2010) | Y | Y
+d3dx9_35 | MS d3dx9_35.dll (Microsoft, 2010) | Y | Y
+d3dx9_36 | MS d3dx9_36.dll (Microsoft, 2010) | Y | Y
+d3dx9_37 | MS d3dx9_37.dll (Microsoft, 2010) | Y | Y
+d3dx9_38 | MS d3dx9_38.dll (Microsoft, 2010) | Y | Y
+d3dx9_39 | MS d3dx9_39.dll (Microsoft, 2010) | Y | Y
+d3dx9_40 | MS d3dx9_40.dll (Microsoft, 2010) | Y | Y
+d3dx9_41 | MS d3dx9_41.dll (Microsoft, 2010) | Y | Y
+d3dx9_42 | MS d3dx9_42.dll (Microsoft, 2010) | Y | Y
+d3dx9_43 | MS d3dx9_43.dll (Microsoft, 2010) | Y | Y
+d3dx9 | MS d3dx9_??.dll from DirectX 9 redistributable (Microsoft, 2010) | Y | Y
+d3dxof | MS d3dxof.dll from DirectX user redistributable (Microsoft, 2010) | Y | Y
+d9vk010 | Vulkan-based (0.10) (Joshua Ashton, 2019) | Y | Y
+d9vk011 | Vulkan-based (0.11) (Joshua Ashton, 2019) | Y | Y
+d9vk012 | Vulkan-based (0.12) (Joshua Ashton, 2019) | Y | Y
+d9vk013f | Vulkan-based (0.13f) (Joshua Ashton, 2019) | Y | Y
+d9vk013 | Vulkan-based (0.13) (Joshua Ashton, 2019) | Y | Y
+d9vk020 | Vulkan-based (0.20) (Joshua Ashton, 2019) | Y | Y
+d9vk021 | Vulkan-based (0.21) (Joshua Ashton, 2019) | Y | Y
+d9vk022 | Vulkan-based (0.22) (Joshua Ashton, 2019) | Y | Y
+d9vk030 | Vulkan-based (0.30) (Joshua Ashton, 2019) | Y | Y
+d9vk040 | Vulkan-based (0.40.1) (Joshua Ashton, 2019) | Y | Y
+d9vk | Vulkan-based (latest) (Joshua Ashton, 2019) | Y | Y
+dbghelp | MS dbghelp (Microsoft, 2008) | Y | Y
+devenum | MS devenum.dll from DirectX user redistributable (Microsoft, 2010) | Y | Y
+dinput8 | MS DirectInput 8 from DirectX user redistributable (Microsoft, 2010) | Y | Y
+dinput | MS dinput.dll; breaks mouse, use only on Rayman 2 etc. (Microsoft, 2010) | Y | Y
+dirac | The Dirac directshow filter v1.0.2 (Dirac, 2009) | Y | Y
+directmusic | MS DirectMusic from DirectX user redistributable (Microsoft, 2010) | Y | Y
+directplay | MS DirectPlay from DirectX user redistributable (Microsoft, 2010) | Y | Y
+directshow | DirectShow runtime DLLs (Microsoft, 2011) | Y | Y
+directx9 | MS DirectX 9 (Deprecated) (Microsoft, 2010) | Y | Y
+dmband | MS dmband.dll from DirectX user redistributable (Microsoft, 2010) | Y | Y
+dmcompos | MS dmcompos.dll from DirectX user redistributable (Microsoft, 2010) | Y | Y
+dmime | MS dmime.dll from DirectX user redistributable (Microsoft, 2010) | Y | Y
+dmloader | MS dmloader.dll from DirectX user redistributable (Microsoft, 2010) | Y | Y
+dmscript | MS dmscript.dll from DirectX user redistributable (Microsoft, 2010) | Y | Y
+dmstyle | MS dmstyle.dll from DirectX user redistributable (Microsoft, 2010) | Y | Y
+dmsynth | MS dmsynth.dll from DirectX user redistributable (Microsoft, 2010) | Y | Y
+dmusic32 | MS dmusic32.dll from DirectX user redistributable (Microsoft, 2006) | Y | Y
+dmusic | MS dmusic.dll from DirectX user redistributable (Microsoft, 2010) | Y | Y
+dotnet11sp1 | MS .NET 1.1 SP1 (Microsoft, 2004) | Y | Y
+dotnet11 | MS .NET 1.1 (Microsoft, 2003) | Y | Y
+dotnet20sp1 | MS .NET 2.0 SP1 (Microsoft, 2008) | Y | Y
+dotnet20sp2 | MS .NET 2.0 SP2 (Microsoft, 2009) | Y | Y
+dotnet20 | MS .NET 2.0 (Microsoft, 2006) | Y | Y
+dotnet30sp1 | MS .NET 3.0 SP1 (Microsoft, 2007) | Y | Y
+dotnet30 | MS .NET 3.0 (Microsoft, 2006) | Y | Y
+dotnet35sp1 | MS .NET 3.5 SP1 (Microsoft, 2008) | Y | Y
+dotnet35 | MS .NET 3.5 (Microsoft, 2007) | Y | Y
+dotnet40_kb2468871 | MS .NET 4.0 KB2468871 (Microsoft, 2011) | Y | Y
+dotnet40 | MS .NET 4.0 (Microsoft, 2011) | Y | Y
+dotnet452 | MS .NET 4.5.2 (Microsoft, 2012) | Y | Y
+dotnet45 | MS .NET 4.5 (Microsoft, 2012) | Y | Y
+dotnet461 | MS .NET 4.6.1 (Microsoft, 2015) | Y | Y
+dotnet462 | MS .NET 4.6.2 (Microsoft, 2016) | Y | Y
+dotnet46 | MS .NET 4.6 (Microsoft, 2015) | Y | Y
+dotnet471 | MS .NET 4.7.1 (Microsoft, 2017) | Y | Y
+dotnet472 | MS .NET 4.7.2 (Microsoft, 2018) | Y | Y
+dotnet48 | MS .NET 4.8 (Microsoft, 2019) | Y | Y
+dotnetcore2 | MS .NET Core Runtime 2.1 LTS (Microsoft, 2020) | Y | Y
+dotnetcore3 | MS .NET Core Runtime 3.1 LTS (Microsoft, 2020) | Y | Y
+dotnetcoredesktop3 | MS .NET Core Desktop Runtime 3.1 LTS (Microsoft, 2020) | Y | Y
+dotnet_verifier | MS .NET Verifier (Microsoft, 2016) | Y | Y
+dpvoice | Microsoft dpvoice dpvvox dpvacm Audio dlls (Microsoft, 2002) | Y | Y
+dsdmo | MS dsdmo.dll (Microsoft, 2010) | Y | Y
+dsound | MS DirectSound from DirectX user redistributable (Microsoft, 2010) | Y | Y
+dswave | MS dswave.dll from DirectX user redistributable (Microsoft, 2010) | Y | Y
+dx8vb | MS dx8vb.dll from DirectX 8.1 runtime (Microsoft, 2001) | Y | Y
+dxdiagn_feb2010 | DirectX Diagnostic Library (February 2010) (Microsoft, 2010) | Y | Y
+dxdiagn | DirectX Diagnostic Library (Microsoft, 2011) | Y | Y
+dxdiag | DirectX Diagnostic Tool (Microsoft, 2010) | Y | Y
+dxtrans | MS dxtrans.dll (Microsoft, 2002) | Y | Y
+dxvk054 | Vulkan-based D3D11 (0.54) (Philip Rebohle, 2017) | Y | Y
+dxvk060 | Vulkan-based D3D11 (0.60) (Philip Rebohle, 2017) | Y | Y
+dxvk061 | Vulkan-based D3D11 (0.61) (Philip Rebohle, 2017) | Y | Y
+dxvk062 | Vulkan-based D3D11 (0.62) (Philip Rebohle, 2017) | Y | Y
+dxvk063 | Vulkan-based D3D11 (0.63) (Philip Rebohle, 2017) | Y | Y
+dxvk064 | Vulkan-based D3D11 (0.64) (Philip Rebohle, 2017) | Y | Y
+dxvk065 | Vulkan-based D3D11 (0.65) (Philip Rebohle, 2017) | Y | Y
+dxvk070 | Vulkan-based D3D10/D3D11 (0.70) (Philip Rebohle, 2017) | Y | Y
+dxvk071 | Vulkan-based D3D10/D3D11 (0.71) (Philip Rebohle, 2017) | Y | Y
+dxvk072 | Vulkan-based D3D10/D3D11 (0.72) (Philip Rebohle, 2017) | Y | Y
+dxvk080 | Vulkan-based D3D10/D3D11 (0.80) (Philip Rebohle, 2017) | Y | Y
+dxvk081 | Vulkan-based D3D10/D3D11 (0.81) (Philip Rebohle, 2017) | Y | Y
+dxvk090 | Vulkan-based D3D10/D3D11 (0.90) (Philip Rebohle, 2017) | Y | Y
+dxvk091 | Vulkan-based D3D10/D3D11 (0.91) (Philip Rebohle, 2017) | Y | Y
+dxvk092 | Vulkan-based D3D10/D3D11 (0.92) (Philip Rebohle, 2017) | Y | Y
+dxvk093 | Vulkan-based D3D10/D3D11 (0.93) (Philip Rebohle, 2017) | Y | Y
+dxvk094 | Vulkan-based D3D10/D3D11 (0.94) (Philip Rebohle, 2017) | Y | Y
+dxvk095 | Vulkan-based D3D10/D3D11 (0.95) (Philip Rebohle, 2017) | Y | Y
+dxvk096 | Vulkan-based D3D10/D3D11 (0.96) (Philip Rebohle, 2017) | Y | Y
+dxvk100 | Vulkan-based D3D10/D3D11 (1.0) (Philip Rebohle, 2017) | Y | Y
+dxvk101 | Vulkan-based D3D10/D3D11 (1.0.1) (Philip Rebohle, 2017) | Y | Y
+dxvk102 | Vulkan-based D3D10/D3D11 (1.0.2) (Philip Rebohle, 2017) | Y | Y
+dxvk103 | Vulkan-based D3D10/D3D11 (1.0.3) (Philip Rebohle, 2017) | Y | Y
+dxvk111 | Vulkan-based D3D10/D3D11 (1.1.1) (Philip Rebohle, 2017) | Y | Y
+dxvk120 | Vulkan-based D3D10/D3D11 (1.2) (Philip Rebohle, 2017) | Y | Y
+dxvk121 | Vulkan-based D3D10/D3D11 (1.2.1) (Philip Rebohle, 2017) | Y | Y
+dxvk122 | Vulkan-based D3D10/D3D11 (1.2.2) (Philip Rebohle, 2017) | Y | Y
+dxvk123 | Vulkan-based D3D10/D3D11 (1.2.3) (Philip Rebohle, 2017) | Y | Y
+dxvk130 | Vulkan-based D3D10/D3D11 (1.3) (Philip Rebohle, 2017) | Y | Y
+dxvk131 | Vulkan-based D3D10/D3D11 (1.3.1) (Philip Rebohle, 2017) | Y | Y
+dxvk132 | Vulkan-based D3D10/D3D11 (1.3.2) (Philip Rebohle, 2017) | Y | Y
+dxvk133 | Vulkan-based D3D10/D3D11 (1.3.3) (Philip Rebohle, 2017) | Y | Y
+dxvk134 | Vulkan-based D3D10/D3D11 (1.3.4) (Philip Rebohle, 2017) | Y | Y
+dxvk140 | Vulkan-based D3D10/D3D11 (1.4) (Philip Rebohle, 2017) | Y | Y
+dxvk141 | Vulkan-based D3D10/D3D11 (1.4.1) (Philip Rebohle, 2017) | Y | Y
+dxvk142 | Vulkan-based D3D10/D3D11 (1.4.2) (Philip Rebohle, 2017) | Y | Y
+dxvk143 | Vulkan-based D3D10/D3D11 (1.4.3) (Philip Rebohle, 2017) | Y | Y
+dxvk144 | Vulkan-based D3D10/D3D11 (1.4.4) (Philip Rebohle, 2017) | Y | Y
+dxvk145 | Vulkan-based D3D10/D3D11 (1.4.5) (Philip Rebohle, 2017) | Y | Y
+dxvk146 | Vulkan-based D3D10/D3D11 (1.4.6) (Philip Rebohle, 2017) | Y | Y
+dxvk150 | Vulkan-based (1.5) (Philip Rebohle, 2017) | Y | Y
+dxvk151 | Vulkan-based (1.5.1) (Philip Rebohle, 2017) | Y | Y
+dxvk152 | Vulkan-based (1.5.2) (Philip Rebohle, 2017) | Y | Y
+dxvk153 | Vulkan-based (1.5.3) (Philip Rebohle, 2017) | Y | Y
+dxvk154 | Vulkan-based (1.5.4) (Philip Rebohle, 2017) | Y | Y
+dxvk155 | Vulkan-based (1.5.5) (Philip Rebohle, 2017) | Y | Y
+dxvk160 | Vulkan-based (1.6) (Philip Rebohle, 2017) | Y | Y
+dxvk161 | Vulkan-based (1.6.1) (Philip Rebohle, 2017) | Y | Y
+dxvk170 | Vulkan-based (1.7) (Philip Rebohle, 2017) | Y | Y
+dxvk171 | Vulkan-based (1.7.1) (Philip Rebohle, 2017) | Y | Y
+dxvk172 | Vulkan-based (1.7.2) (Philip Rebohle, 2017) | Y | Y
+dxvk173 | Vulkan-based (1.7.3) (Philip Rebohle, 2017) | Y | Y
+dxvk180 | Vulkan-based (1.8) (Philip Rebohle, 2017) | Y | Y
+dxvk | Vulkan-based (latest) (Philip Rebohle, 2017) | Y | Y
+esent | MS Extensible Storage Engine (Microsoft, 2011) | Y | Y
+faudio1901 | FAudio (19.01) (Kron4ek, 2019) | N | Y
+faudio1902 | FAudio (19.02) (Kron4ek, 2019) | N | Y
+faudio1903 | FAudio (19.03) (Kron4ek, 2019) | N | Y
+faudio1904 | FAudio (19.04) (Kron4ek, 2019) | N | Y
+faudio1905 | FAudio (19.05) (Kron4ek, 2019) | N | Y
+faudio190607 | FAudio (19.06.07) (Kron4ek, 2019) | N | Y
+faudio1906 | FAudio (19.06) (Kron4ek, 2019) | N | Y
+faudio | FAudio (latest) (Kron4ek, 2019) | N | Y
+ffdshow | ffdshow video codecs (doom9 folks, 2010) | Y | Y
+filever | Microsoft's filever, for dumping file version info (Microsoft, 20??) | Y | Y
+galliumnine02 | Gallium Nine Standalone (v0.2) (Gallium Nine Team, 2019) | Y | Y
+galliumnine03 | Gallium Nine Standalone (v0.3) (Gallium Nine Team, 2019) | Y | Y
+galliumnine04 | Gallium Nine Standalone (v0.4) (Gallium Nine Team, 2019) | Y | Y
+galliumnine05 | Gallium Nine Standalone (v0.5) (Gallium Nine Team, 2019) | Y | Y
+galliumnine06 | Gallium Nine Standalone (v0.6) (Gallium Nine Team, 2020) | Y | Y
+galliumnine07 | Gallium Nine Standalone (v0.7) (Gallium Nine Team, 2020) | Y | Y
+galliumnine | Gallium Nine Standalone (latest) (Gallium Nine Team, 2019) | Y | Y
+gdiplus | MS GDI+ (Microsoft, 2011) | Y | Y
+gdiplus_winxp | MS GDI+ (Microsoft, 2009) | Y | Y
+gfw | MS Games For Windows Live (xlive.dll) (Microsoft, 2008) | Y | Y
+glidewrapper | GlideWrapper (Rolf Neuberger, 2005) | Y | Y
+glut | The glut utility library for OpenGL (Mark J. Kilgard, 2001) | Y | Y
+gmdls | General MIDI DLS Collection (Microsoft / Roland, 1999) | Y | Y
+hid | MS hid (Microsoft, 2003) | Y | Y
+icodecs | Indeo codecs (Intel, 1998) | Y | Y
+ie6 | Internet Explorer 6 (Microsoft, 2002) | Y | Y
+ie7 | Internet Explorer 7 (Microsoft, 2008) | Y | Y
+ie8_kb2936068 | Cumulative Security Update for Internet Explorer 8 (Microsoft, 2014) | Y | Y
+ie8 | Internet Explorer 8 (Microsoft, 2009) | Y | Y
+iertutil | MS Runtime Utility (Microsoft, 2011) | Y | Y
+itircl | MS itircl.dll (Microsoft, 1999) | Y | Y
+itss | MS itss.dll (Microsoft, 1999) | Y | Y
+jet40 | MS Jet 4.0 Service Pack 8 (Microsoft, 2003) | Y | Y
+l3codecx | MPEG Layer-3 Audio Codec for Microsoft DirectShow (Microsoft, 2010) | Y | Y
+lavfilters702 | LAV Filters 0.70.2 (Hendrik Leppkes, 2017) | Y | Y
+lavfilters | LAV Filters (Hendrik Leppkes, 2019) | Y | Y
+mdac27 | Microsoft Data Access Components 2.7 sp1 (Microsoft, 2006) | Y | Y
+mdac28 | Microsoft Data Access Components 2.8 sp1 (Microsoft, 2005) | Y | N
+mdx | Managed DirectX (Microsoft, 2006) | Y | Y
+mfc100 | Visual C++ 2010 mfc100 library; part of vcrun2010 (Microsoft, 2010) | Y | Y
+mfc110 | Visual C++ 2012 mfc110 library; part of vcrun2012 (Microsoft, 2012) | Y | Y
+mfc120 | Visual C++ 2013 mfc120 library; part of vcrun2013 (Microsoft, 2013) | Y | Y
+mfc140 | Visual C++ 2015 mfc140 library; part of vcrun2015 (Microsoft, 2015) | Y | Y
+mfc40 | MS mfc40 (Microsoft Foundation Classes from win7sp1) (Microsoft, 1999) | Y | Y
+mfc42 | Visual C++ 6 SP4 mfc42 library; part of vcrun6 (Microsoft, 2000) | Y | Y
+mfc70 | Visual Studio (.NET) 2002 mfc70 library (Microsoft, 2006) | Y | Y
+mfc71 | Visual C++ 2003 mfc71 library; part of vcrun2003 (Microsoft, 2003) | Y | Y
+mfc80 | Visual C++ 2005 mfc80 library; part of vcrun2005 (Microsoft, 2011) | Y | Y
+mfc90 | Visual C++ 2008 mfc90 library; part of vcrun2008 (Microsoft, 2011) | Y | Y
+mf | MS Media Foundation (Microsoft, 2011) | Y | Y
+msacm32 | MS ACM32 (Microsoft, 2003) | Y | Y
+msasn1 | MS ASN1 (Microsoft, 2003) | Y | Y
+msctf | MS Text Service Module (Microsoft, 2003) | Y | Y
+msdelta | MSDelta differential compression library (Microsoft, 2011) | Y | Y
+msdxmocx | MS Windows Media Player 2 ActiveX control for VB6 (Microsoft, 1999) | Y | Y
+msflxgrd | MS FlexGrid Control (msflxgrd.ocx) (Microsoft, 2012) | Y | Y
+msftedit | Microsoft RichEdit Control (Microsoft, 2011) | Y | Y
+mshflxgd | MS Hierarchical FlexGrid Control (mshflxgd.ocx) (Microsoft, 2012) | Y | Y
+msls31 | MS Line Services (Microsoft, 2001) | Y | Y
+msmask | MS Masked Edit Control (Microsoft, 2009) | Y | Y
+mspatcha | MS mspatcha (Microsoft, 2004) | Y | Y
+msscript | MS Windows Script Control (Microsoft, 2004) | Y | Y
+msvcirt | Visual C++ 6 SP4 msvcirt library; part of vcrun6 (Microsoft, 2000) | Y | Y
+msvcrt40 | fixme (Microsoft, 2011) | Y | Y
+msxml3 | MS XML Core Services 3.0 (Microsoft, 2005) | Y | Y
+msxml4 | MS XML Core Services 4.0 (Microsoft, 2009) | Y | Y
+msxml6 | MS XML Core Services 6.0 sp2 (Microsoft, 2009) | Y | Y
+nuget | NuGet Package manager (Outercurve Foundation, 2013) | Y | Y
+ogg | OpenCodecs 0.85: FLAC, Speex, Theora, Vorbis, WebM (Xiph.Org Foundation, 2011) | Y | Y
+ole32 | MS ole32 Module (ole32.dll) (Microsoft, 2004) | Y | Y
+oleaut32 | MS oleaut32.dll (Microsoft, 2011) | Y | Y
+pdh | MS pdh.dll (Performance Data Helper) (Microsoft, 2011) | Y | Y
+peverify | MS peverify (from .NET 2.0 SDK) (Microsoft, 2006) | Y | Y
+physx | PhysX (Nvidia, 2014) | Y | Y
+pngfilt | pngfilt.dll (from winxp) (Microsoft, 2004) | Y | Y
+prntvpt | prntvpt.dll (Microsoft, 2011) | Y | Y
+python26 | Python interpreter 2.6.2 (Python Software Foundaton, 2009) | Y | Y
+python27 | Python interpreter 2.7.16 (Python Software Foundaton, 2019) | Y | Y
+qasf | qasf.dll (Microsoft, 2011) | Y | Y
+qcap | qcap.dll (Microsoft, 2011) | Y | Y
+qdvd | qdvd.dll (Microsoft, 2011) | Y | Y
+qedit | qedit.dll (Microsoft, 2011) | Y | Y
+quartz_feb2010 | quartz.dll (February 2010) (Microsoft, 2010) | Y | Y
+quartz | quartz.dll (Microsoft, 2011) | Y | Y
+quicktime72 | Apple QuickTime 7.2 (Apple, 2010) | Y | Y
+quicktime76 | Apple QuickTime 7.6 (Apple, 2010) | Y | Y
+riched20 | MS RichEdit Control 2.0 (Microsoft, 2004) | Y | Y
+riched30 | MS RichEdit Control 3.0 (Microsoft, 2001) | Y | Y
+richtx32 | MS Rich TextBox Control 6.0 (Microsoft, 2012) | Y | Y
+sapi | MS Speech API (Microsoft, 2011) | Y | Y
+sdl | Simple DirectMedia Layer (Sam Lantinga, 2012) | Y | Y
+secur32 | MS Security Support Provider Interface (Microsoft, 2011) | Y | Y
+setupapi | MS Setup API (Microsoft, 2004) | Y | Y
+shockwave | Shockwave (Adobe, 2018) | Y | Y
+speechsdk | MS Speech SDK 5.1 (Microsoft, 2009) | Y | Y
+tabctl32 | Microsoft Tabbed Dialog Control 6.0 (tabctl32.ocx) (Microsoft, 2012) | Y | Y
+updspapi | Windows Update Service API (Microsoft, 2004) | Y | Y
+urlmon | MS urlmon (Microsoft, 2011) | Y | Y
+usp10 | Uniscribe (Microsoft, 2011) | Y | Y
+vb2run | MS Visual Basic 2 runtime (Microsoft, 1993) | Y | Y
+vb3run | MS Visual Basic 3 runtime (Microsoft, 1998) | Y | Y
+vb4run | MS Visual Basic 4 runtime (Microsoft, 1998) | Y | Y
+vb5run | MS Visual Basic 5 runtime (Microsoft, 2001) | Y | Y
+vb6run | MS Visual Basic 6 runtime sp6 (Microsoft, 2004) | Y | Y
+vcrun2003 | Visual C++ 2003 libraries (Microsoft, 2003) | Y | Y
+vcrun2005 | Visual C++ 2005 libraries (Microsoft, 2011) | Y | Y
+vcrun2008 | Visual C++ 2008 libraries (Microsoft, 2011) | Y | Y
+vcrun2010 | Visual C++ 2010 libraries (Microsoft, 2010) | Y | Y
+vcrun2012 | Visual C++ 2012 libraries (Microsoft, 2012) | Y | Y
+vcrun2013 | Visual C++ 2013 libraries (Microsoft, 2013) | Y | Y
+vcrun2015 | Visual C++ 2015 libraries (Microsoft, 2015) | Y | Y
+vcrun2017 | Visual C++ 2017 libraries (Microsoft, 2017) | Y | Y
+vcrun2019 | Visual C++ 2015-2019 libraries (Microsoft, 2019) | Y | Y
+vcrun6sp6 | Visual C++ 6 SP6 libraries (Microsoft, 2004) | Y | Y
+vcrun6 | Visual C++ 6 SP4 libraries (Microsoft, 2000) | Y | Y
+vjrun20 | MS Visual J# 2.0 SE libraries (requires dotnet20) (Microsoft, 2007) | Y | Y
+vulkanrt121412 | Vulkan Runtime 1.2.141.2 (LunarG, 2020) | Y | Y
+vulkanrt | Vulkan Runtime (latest) (LunarG, 2020) | Y | Y
+webio | MS Windows Web I/O (Microsoft, 2011) | Y | Y
+windowscodecs | MS Windows Imaging Component (Microsoft, 2006) | Y | Y
+winhttp | MS Windows HTTP Services (Microsoft, 2005) | Y | Y
+wininet | MS Windows Internet API (Microsoft, 2011) | Y | Y
+wininet_win2k | MS Windows Internet API (Microsoft, 2008) | Y | Y
+wmi | Windows Management Instrumentation (aka WBEM) Core 1.5 (Microsoft, 2000) | Y | N
+wmp10 | Windows Media Player 10 (Microsoft, 2006) | Y | Y
+wmp11 | Windows Media Player 11 (Microsoft, 2007) | Y | Y
+wmp9 | Windows Media Player 9 (Microsoft, 2003) | Y | Y
+wmv9vcm | MS Windows Media Video 9 Video Compression Manager (Microsoft, 2013) | Y | Y
+wsh57 | MS Windows Script Host 5.7 (Microsoft, 2007) | Y | Y
+xact | MS XACT Engine (32-bit only) (Microsoft, 2010) | Y | Y
+xact_x64 | MS XACT Engine (64-bit only) (Microsoft, 2010) | Y | Y
+xinput | Microsoft XInput (Xbox controller support) (Microsoft, 2010) | Y | Y
+xmllite | MS xmllite dll (Microsoft, 2011) | Y | Y
+xna31 | MS XNA Framework Redistributable 3.1 (Microsoft, 2009) | Y | Y
+xna40 | MS XNA Framework Redistributable 4.0 (Microsoft, 2010) | Y | Y
+xvid | Xvid Video Codec (xvid.org, 2009) | Y | Y
 
 
 # The End
