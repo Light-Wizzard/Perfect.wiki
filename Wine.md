@@ -935,7 +935,7 @@ bfbc2 | Battlefield Bad Company 2 (EA, 2010) | Y | Y
 bioshock2_steam | Bioshock 2 (Steam) (2k, 2010) [downloadable] | Y | Y
 bioshock2 | Bioshock 2 (2K Games, 2010) | Y | Y 
 bioshock_demo | Bioshock Demo (2K Games, 2007) [downloadable] | Y | Y
-blobby_volley | Blobby Volley (Daniel Skoraszewsky, 2000) 
+blobby_volley | Blobby Volley (Daniel Skoraszewsky, 2000) | Y | Y 
 borderlands_steam | Borderlands (Steam, non-free) (2K Games, 2009) [downloadable] | Y | Y
 bttf101 | Back to the Future Episode 1 (Telltale, 2011) | Y | Y 
 cim_demo | Cities In Motion Demo (Paradox Interactive, 2010) | Y | Y 
@@ -991,7 +991,7 @@ rct3deluxe | RollerCoaster Tycoon 3 Deluxe (DRM broken on Wine) (Atari, 2004) | 
 riseofnations_demo | Rise of Nations Trial (Microsoft, 2003) | Y | Y 
 ruse_demo_steam | Ruse Demo (Steam) (Ubisoft, 2010) [downloadable] | Y | Y
 sammax301_demo | Sam & Max 301: The Penal Zone (Telltale Games, 2010) | Y | Y 
-sammax304_demo | Sam & Max 304: Beyond the Alley of the Dolls (Telltale Games, 2010) 
+sammax304_demo | Sam & Max 304: Beyond the Alley of the Dolls (Telltale Games, 2010) | Y | Y 
 secondlife | Second Life Viewer (Linden Labs, 2003-2011) [downloadable] | Y | Y
 sims3_gen | The Sims 3: Generations (DRM broken on Wine) (EA, 2011) | Y | Y 
 sims3 | The Sims 3 (DRM broken on Wine) (EA, 2009) | Y | Y 
