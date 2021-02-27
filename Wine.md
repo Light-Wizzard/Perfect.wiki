@@ -308,16 +308,17 @@ win32
 
 * faudio does not work on a 32-bit
 ```bash
-WINEARCH=win32 WINEPREFIX=~/win32 winetricks vd=1920x1080 -q win10 gdiplus corefonts allfonts riched20 msxml6 python26 python27 native_oleaut32 vcrun2010 vcrun6 galliumnine dbghelp shockwave ffdshow icodecs quartz dirac amstream qasf qcap qdvd qedit directshow dotnet40 mdac28 wmi
+WINEARCH=win32 WINEPREFIX=~/win32 winetricks vd=1920x1080 -q win10 dotnet40 gdiplus corefonts allfonts riched20 msxml6 python26 python27 native_oleaut32 vcrun2010 vcrun6 galliumnine dbghelp shockwave ffdshow icodecs quartz dirac amstream qasf qcap qdvd qedit directshow mdac28 wmi
+WINEARCH=win32 WINEPREFIX=~/win32 winetricks vd=1920x1080 -q win10 allfonts
 ```
 
 win64
 
 * mdac28 does not work on a 64-bit installation
-* wmi  does not work on a 64-bit installation
+* wmi    does not work on a 64-bit installation
 
 ```bash
-WINEARCH=win64 WINEPREFIX=~/win64 winetricks vd=1920x1080 -q win10 dotnet40 vcrun2010 gdiplus corefonts riched20 msxml6 python26 python27 native_oleaut32 vcrun6 galliumnine dbghelp shockwave ffdshow icodecs quartz dirac amstream qasf qcap qdvd qedit directshow faudio
+WINEARCH=win64 WINEPREFIX=~/win64 winetricks vd=1920x1080 -q win10 dotnet40 gdiplus corefonts riched20 msxml6 python26 python27 native_oleaut32 vcrun6 vcrun2010 galliumnine dbghelp shockwave ffdshow icodecs quartz dirac amstream qasf qcap qdvd qedit directshow faudio
 
 WINEARCH=win64 WINEPREFIX=~/win64 winetricks vd=1920x1080 -q allfonts
 ```
@@ -920,5 +921,98 @@ xna31 | MS XNA Framework Redistributable 3.1 (Microsoft, 2009) | Y | Y
 xna40 | MS XNA Framework Redistributable 4.0 (Microsoft, 2010) | Y | Y
 xvid | Xvid Video Codec (xvid.org, 2009) | Y | Y
 
+* Library
+
+Game name   | Description of game and details | win32 | win64
+----------- | ------------------------------- | ----- | -----
+acreedbro | Assassin's Creed Brotherhood (Ubisoft, 2011) | Y | Y
+algodoo_demo | Algodoo Demo (Algoryx, 2009) [downloadable] | Y | Y
+alienswarm_steam | Alien Swarm (Steam) (Valve, 2010) [downloadable] | Y | Y
+amnesia_tdd_demo | Amnesia: The Dark Descent Demo (Frictional Games, 2010) | Y | Y
+aoe3_demo | Age of Empires III Trial (Microsoft, 2005) [downloadable] | Y | Y
+avatar_demo | James Camerons Avatar: The Game Demo (Ubisoft, 2009) | Y | Y 
+bfbc2 | Battlefield Bad Company 2 (EA, 2010) | Y | Y 
+bioshock2_steam | Bioshock 2 (Steam) (2k, 2010) [downloadable] | Y | Y
+bioshock2 | Bioshock 2 (2K Games, 2010) | Y | Y 
+bioshock_demo | Bioshock Demo (2K Games, 2007) [downloadable] | Y | Y
+blobby_volley | Blobby Volley (Daniel Skoraszewsky, 2000) 
+borderlands_steam | Borderlands (Steam, non-free) (2K Games, 2009) [downloadable] | Y | Y
+bttf101 | Back to the Future Episode 1 (Telltale, 2011) | Y | Y 
+cim_demo | Cities In Motion Demo (Paradox Interactive, 2010) | Y | Y 
+civ4_demo | Civilization IV Demo (Firaxis Games, 2005) | Y | Y 
+civ5_demo_steam | Civilization V Demo (Steam) (2K Games, 2010) [downloadable] | Y | Y
+cnc3_demo | Command & Conquer 3 Demo (EA, 2007) [downloadable] | Y | Y
+cnc_redalert3_demo | Command & Conquer Red Alert 3 Demo (EA, 2008) | Y | Y 
+cod1 | Call of Duty (Activision, 2003) | Y | Y 
+cod4mw_demo | Call of Duty 4: Modern Warfare (Activision, 2007) | Y | Y 
+cod5_waw | Call of Duty 5: World at War (Activision, 2008) | Y | Y 
+cod_demo | Call of Duty demo (Activision, 2003) | Y | Y 
+crayonphysics_demo | Crayon Physics Deluxe demo (Kloonigames, 2011) [downloadable] | Y | Y
+crysis2 | Crysis 2 (EA, 2011) | Y | Y 
+csi6_demo | CSI: Fatal Conspiracy Demo (Ubisoft, 2010) | Y | Y 
+darknesswithin2_demo | Darkness Within 2 Demo (Zoetrope Interactive, 2010) | Y | Y 
+darkspore | Darkspore (EA, 2011) | Y | Y 
+dcuo | DC Universe Online (EA, 2011) | Y | Y 
+deadspace2 | Dead Space 2 (EA, 2011) | Y | Y 
+deadspace | Dead Space (EA, 2008) | Y | Y 
+demolition_company_demo  Demolition Company demo (Giants Software, 2010) | Y | Y 
+deusex2_demo | Deus Ex 2 / Deus Ex: Invisible War Demo (Eidos, 2003) | Y | Y 
+diablo2 | Diablo II (Blizzard, 2000) | Y | Y 
+digitanks_demo | Digitanks Demo (Lunar Workshop, 2011) [downloadable] | Y | Y
+dirt2_demo | Dirt 2 Demo (Codemasters, 2009) | Y | Y 
+dragonage2_demo | Dragon Age II demo (EA/Bioware, 2011) [downloadable] | Y | Y
+dragonage_ue | Dragon Age: Origins - Ultimate Edition (Bioware / EA, 2010) | Y | Y 
+dragonage | Dragon Age: Origins (Bioware / EA, 2009) | Y | Y 
+eve | EVE Online Tyrannis (CCP Games, 2017) [downloadable] | Y | Y
+fable_tlc | Fable: The Lost Chapters (Microsoft, 2005) | Y | Y 
+fifa11_demo | FIFA 11 Demo (EA Sports, 2010) [downloadable] | Y | Y
+gta_vc | Grand Theft Auto: Vice City (Rockstar, 2003) | Y | Y 
+hon | Heroes of Newerth (S2 Games, 2018) [downloadable] | Y | Y
+hordesoforcs2_demo | Hordes of Orcs 2 Demo (Freeverse, 2010) | Y | Y 
+kotor1 | Star Wars: Knights of the Old Republic (LucasArts, 2003) | Y | Y 
+lemonysnicket | Lemony Snicket: A Series of Unfortunate Events (Activision, 2004) | Y | Y 
+lhp_demo | LEGO Harry Potter Demo [Years 1-4] (Travellers Tales / WB, 2010) | Y | Y 
+losthorizon_demo | Lost Horizon Demo (Deep Silver, 2010) | Y | Y 
+lswcs | Lego Star Wars Complete Saga (Lucasarts, 2009) | Y | Y 
+luxor_ar | Luxor Amun Rising (MumboJumbo, 2006) | Y | Y 
+masseffect2_demo | Mass Effect 2 (BioWare, 2010) [downloadable] | Y | Y
+masseffect2 | Mass Effect 2 (DRM broken on Wine) (BioWare, 2010) | Y | Y 
+maxmagicmarker_demo | Max & the Magic Marker Demo (Press Play, 2010) [downloadable] | Y | Y
+mdk | MDK (3dfx) (Playmates International, 1997) | Y | Y 
+menofwar | Men of War (Aspyr Media, 2009) | Y | Y 
+mfsx_demo | Microsoft Flight Simulator X Demo (Microsoft, 2006) [downloadable] | Y | Y
+mfsxde | Microsoft Flight Simulator X: Deluxe Edition (Microsoft, 2006) | Y | Y 
+myth2_demo | Myth II demo 1.8.0 (Project Magma, 2011) [downloadable] | Y | Y
+nfsshift_demo | Need for Speed: SHIFT Demo (EA, 2009) [downloadable] | Y | Y
+oblivion | Elder Scrolls: Oblivion (Bethesda Game Studios, 2006) | Y | Y 
+penpenxmas | Pen-Pen Xmas Olympics (Army of Trolls / Black Cat, 2007) [downloadable] | Y | Y
+popfs | Prince of Persia: The Forgotten Sands (Ubisoft, 2010) | Y | Y 
+rct3deluxe | RollerCoaster Tycoon 3 Deluxe (DRM broken on Wine) (Atari, 2004) | Y | Y 
+riseofnations_demo | Rise of Nations Trial (Microsoft, 2003) | Y | Y 
+ruse_demo_steam | Ruse Demo (Steam) (Ubisoft, 2010) [downloadable] | Y | Y
+sammax301_demo | Sam & Max 301: The Penal Zone (Telltale Games, 2010) | Y | Y 
+sammax304_demo | Sam & Max 304: Beyond the Alley of the Dolls (Telltale Games, 2010) 
+secondlife | Second Life Viewer (Linden Labs, 2003-2011) [downloadable] | Y | Y
+sims3_gen | The Sims 3: Generations (DRM broken on Wine) (EA, 2011) | Y | Y 
+sims3 | The Sims 3 (DRM broken on Wine) (EA, 2009) | Y | Y 
+simsmed | The Sims Medieval (DRM broken on Wine) (EA, 2011) | Y | Y 
+singularity | Singularity (Activision, 2010) | Y | Y 
+splitsecond | Split Second (Disney, 2010) | Y | Y 
+spore_cc_demo | Spore Creature Creator trial (EA, 2008) [downloadable] | Y | Y
+spore | Spore (EA, 2008) | Y | Y 
+starcraft2_demo | Starcraft II Demo (Blizzard, 2010) | Y | Y 
+supermeatboy_steam | Super Meat Boy (Steam, non-free) (Independent, 2010) [downloadable] | Y | Y
+theundergarden_demo | The UnderGarden Demo (Atari, 2010) | Y | Y 
+tmnationsforever | TrackMania Nations Forever (Nadeo, 2009) [downloadable] | Y | Y
+torchlight | Torchlight - boxed version (Runic Games, 2009) | Y | Y 
+trainztcc_2004 | Trainz: The Complete Collection: TRS2004 (Paradox Interactive, 2008) | Y | Y 
+trine_demo_steam | Trine Demo (Steam) (Frozenbyte, 2009) [downloadable] | Y | Y
+trine_steam | Trine (Steam) (Frozenbyte, 2009) [downloadable] | Y | Y
+tropico3_demo | Tropico 3 Demo (Kalypso Media GmbH, 2009) | Y | Y 
+twfc | Transformers: War for Cybertron (Activision, 2010) | Y | Y 
+typingofthedead_demo | Typing of the Dead Demo (Sega, 1999) | Y | Y
+ut3 | Unreal Tournament 3 (Midway Games, 2007) | Y | Y 
+wog | World of Goo Demo (2D Boy, 2008) [downloadable] | Y | Y
+wormsreloaded_demo_steam Worms Reloaded Demo (Steam) (Team17, 2010) [downloadable] | Y | Y
 
 # The End
