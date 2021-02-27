@@ -284,7 +284,7 @@ export WINEARCH=win64; export WINEPREFIX=~/win64;
 WINEARCH=win64 WINEPREFIX=~/win64 winecfg && WINEARCH=win64 WINEPREFIX=~/win64 wineboot --init && WINEARCH=win64 WINEPREFIX=~/win64 winetricks -q;
 ```
 
-# Step 3 Installation of Windows 10 components, dlls, and applications 
+# Step 3 Installation of Windows 10 Libraries and applications 
 * do not install win64 this will install win10
 
 ```bash
@@ -541,6 +541,8 @@ env WINEPREFIX=~/win64 /usr/bin/wine C:\\windows\\command\\start.exe /Unix ~/win
 ```bash
 cd ~/Downloads
 ```
+cd /mnt/qnap-light-wizzard/Windows 
+
   
 ```bash
 WINEARCH="${WINEARCH:-win64}" WINEPREFIX=${WINEPREFIX:-~/.wine} wine ~/Downloads/CircuitMakerSetup.exe
@@ -603,14 +605,14 @@ steam | Steam (Valve, 2010)  | y | y
 uplay | Uplay (Ubisoft, 2013)  | y | y
 utorrent3 | µTorrent 3.4 (BitTorrent, 2011)  | y | y
 utorrent | µTorrent 2.2.1 (BitTorrent, 2011) 
-vc2005expresssp1         MS Visual C++ 2005 Express SP1 (Microsoft, 2007)  | y | y
+vc2005expresssp1 | MS Visual C++ 2005 Express SP1 (Microsoft, 2007)  | y | y
 vc2005express | MS Visual C++ 2005 Express (Microsoft, 2005)  | y | y
 vc2005trial | MS Visual C++ 2005 Trial (Microsoft, 2005)  | y | y
 vc2008express | MS Visual C++ 2008 Express (Microsoft, 2008)  | y | y
 vc2010express | MS Visual C++ 2010 Express (Microsoft, 2010)  | y | y
 vlc | VLC media player 2.2.1 (VideoLAN, 2015)  | y | y
 vstools2019 | MS Visual Studio Build Tools 2019 (Microsoft, 2019)  | y | y
-vulkansdk121412          Vulkan SDK 1.2.141.2 (developers only) (LunarG, 2020)  | y | y
+vulkansdk121412 |  Vulkan SDK 1.2.141.2 (developers only) (LunarG, 2020)  | y | y
 vulkansdk | Vulkan SDK (latest) (developers only) (LunarG, 2018)  | y | y
 winamp | Winamp (Radionomy (AOL (Nullsoft)), 2013)  | y | y
 wme9 | MS Windows Media Encoder 9 (broken in Wine) (Microsoft, 2002)  | y | y
