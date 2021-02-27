@@ -5,8 +5,6 @@ WINE - Windows Intergration Not Emulation
 * [Wine Users Guild https://wiki.winehq.org/Wine_User%27s_Guide](https://wiki.winehq.org/Wine_User%27s_Guide)
 * [Mono https://wiki.winehq.org/Mono](https://wiki.winehq.org/Mono)
 * [Arch Linux Manjaro https://wiki.archlinux.org/index.php/Wine](https://wiki.archlinux.org/index.php/Wine)
-* []()
-* []()
 * wine start 'C:\Games\Tron\tron.exe' or wine start /unix "$HOME/installers/TronSetup.exe"
 * wine msiexec /i whatever.msi or wine start whatever.msi
 * wine uninstaller
