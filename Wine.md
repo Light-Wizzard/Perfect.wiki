@@ -6,7 +6,6 @@
 * wine start 'C:\Games\Tron\tron.exe' or wine start /unix ~/installers/TronSetup.exe
 * wine msiexec /i whatever.msi or wine start whatever.msi
 * wine uninstaller
-* WINEDEBUG=warn+heap wine program_name or WINEDEBUG=heap wine program_name or WINEDEBUG=+all,-relay wine program_name
 * WINEARCH win32 or win64
 * WINEPREFIX default ~/.wine
 
@@ -69,6 +68,10 @@ the tilde or ~ character is replaced but /home/user-name/.wine,
 and if it does not know the WINEARCH it will first look for what is passed in, 
 then what the Environment Variables are set to,
 it will use the OS default mode which will be win64 on an x64 machine, if running this script on a 32-bit machine you will need to change the default to win32.
+
+When debugging you can use many commands to make it easier:
+
+WINEDEBUG=warn+heap wine program_name or WINEDEBUG=heap wine program_name or WINEDEBUG=+all,-relay wine program_name
 
 # Step 1 - OS Specific Installation of Wine and Mono
 ## Arch Linux Manjaro
@@ -1014,5 +1017,14 @@ typingofthedead_demo | Typing of the Dead Demo (Sega, 1999) | Y | Y
 ut3 | Unreal Tournament 3 (Midway Games, 2007) | Y | Y 
 wog | World of Goo Demo (2D Boy, 2008) [downloadable] | Y | Y
 wormsreloaded_demo_steam | Worms Reloaded Demo (Steam) (Team17, 2010) [downloadable] | Y | Y
+
+# Scripts x64
+```bash
+mkdir -p ~/.wine; mkdir -p ~/win32; mkdir -p ~/win64; mkdir -p ~/.wine-bak; mkdir -p ~/win32-bak; mkdir -p ~/win64-bak; rm -Rf ~/.wine-bak; rm -Rf ~/win32-bak; rm -Rf ~/win64-bak; mv ~/.wine ~/.wine-bak; mv ~/win32 ~/win32-bak; mv ~/win64 ~/win64-bak;
+WINEARCH=win64 WINEPREFIX=~/win64 winecfg && WINEARCH=win64 WINEPREFIX=~/win64 wineboot --init && WINEARCH=win64 WINEPREFIX=~/win64 winetricks -q;
+WINEARCH=win64 WINEPREFIX=~/win64 winetricks vd=1920x1080 -q win10 dotnet40 gdiplus corefonts riched20 msxml6 dbghelp python26 python27 native_oleaut32 vcrun6 vcrun2010 galliumnine shockwave ffdshow icodecs quartz dirac amstream qasf qcap qdvd qedit directshow faudio
+WINEARCH=win64 WINEPREFIX=~/win64 winetricks vd=1920x1080 -q allfonts
+
+```
 
 # The End
