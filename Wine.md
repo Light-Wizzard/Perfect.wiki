@@ -1,6 +1,4 @@
-#!/bin/bash
-
-WINE - Windows Intergration Not Emulation
+# WINE - Windows Intergration Not Emulation
 * [Wine HQ https://www.winehq.org/](https://www.winehq.org/)
 * [Wine Users Guild https://wiki.winehq.org/Wine_User%27s_Guide](https://wiki.winehq.org/Wine_User%27s_Guide)
 * [Mono https://wiki.winehq.org/Mono](https://wiki.winehq.org/Mono)
