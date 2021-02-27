@@ -1,5 +1,3 @@
-#!/bin/bash
-
 # WINE - Windows Intergration Not Emulation
 * [Wine HQ https://www.winehq.org/](https://www.winehq.org/)
 * [Wine Users Guild https://wiki.winehq.org/Wine_User%27s_Guide](https://wiki.winehq.org/Wine_User%27s_Guide)
@@ -532,8 +530,6 @@ env WINEPREFIX=~/win64 /usr/bin/wine C:\\windows\\command\\start.exe /Unix ~/win
 ```bash
 cd ~/Downloads
 ```
-cd /mnt/qnap-light-wizzard/Windows 
-
   
 ```bash
 WINEARCH="${WINEARCH:-win64}" WINEPREFIX=${WINEPREFIX:-~/.wine} wine ~/Downloads/CircuitMakerSetup.exe
