@@ -77,7 +77,7 @@ WINE - Windows Intergration Not Emulation
 
     sudo pacman -S --noconfirm --needed "$(pactree -l wine-staging)"
 ```    
-### ########### Linux Mint Ubuntu
+### Linux Mint Ubuntu
 ```bash
     sudo dpkg  --add-architecture i386
     wget -qO- https://dl.winehq.org/wine-builds/Release.key | sudo apt-key add -
@@ -448,7 +448,7 @@ Kindle installs to
 * To download the latest version of Circuit Maker to Downloads folder [https://circuitmaker.com/installer-download](https://circuitmaker.com/installer-download)
   
     cd ~/Downloads
-  
+
 ```bash
     WINEARCH="${WINEARCH}" WINEPREFIX="${WINEPREFIX:-~/.wine}" wine ~/Downloads/CircuitMakerSetup.exe
 
