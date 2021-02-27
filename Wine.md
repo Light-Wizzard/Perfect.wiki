@@ -955,7 +955,7 @@ darkspore | Darkspore (EA, 2011) | Y | Y
 dcuo | DC Universe Online (EA, 2011) | Y | Y 
 deadspace2 | Dead Space 2 (EA, 2011) | Y | Y 
 deadspace | Dead Space (EA, 2008) | Y | Y 
-demolition_company_demo  Demolition Company demo (Giants Software, 2010) | Y | Y 
+demolition_company_demo | Demolition Company demo (Giants Software, 2010) | Y | Y 
 deusex2_demo | Deus Ex 2 / Deus Ex: Invisible War Demo (Eidos, 2003) | Y | Y 
 diablo2 | Diablo II (Blizzard, 2000) | Y | Y 
 digitanks_demo | Digitanks Demo (Lunar Workshop, 2011) [downloadable] | Y | Y
@@ -1013,6 +1013,6 @@ twfc | Transformers: War for Cybertron (Activision, 2010) | Y | Y
 typingofthedead_demo | Typing of the Dead Demo (Sega, 1999) | Y | Y
 ut3 | Unreal Tournament 3 (Midway Games, 2007) | Y | Y 
 wog | World of Goo Demo (2D Boy, 2008) [downloadable] | Y | Y
-wormsreloaded_demo_steam Worms Reloaded Demo (Steam) (Team17, 2010) [downloadable] | Y | Y
+wormsreloaded_demo_steam | Worms Reloaded Demo (Steam) (Team17, 2010) [downloadable] | Y | Y
 
 # The End
