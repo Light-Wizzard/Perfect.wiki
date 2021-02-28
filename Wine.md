@@ -1256,20 +1256,12 @@ win81 | Set Windows version to Windows 8.1
 win8 | Set Windows version to Windows 8 
 win95 | Set Windows version to Windows 95 
 win98 | Set Windows version to Windows 98 
-windowmanagerdecorated=n Prevent the window manager from decorating windows 
-windowmanagerdecorated=y Allow the window manager to decorate windows (default) 
+windowmanagerdecorated=n | Prevent the window manager from decorating windows 
+windowmanagerdecorated=y | Allow the window manager to decorate windows (default) 
 windowmanagermanaged=n | Prevent the window manager from controlling windows 
 windowmanagermanaged=y | Allow the window manager to control windows (default) 
 winme | Set Windows version to Windows ME 
 winver= | Set Windows version to default (win7) 
 winxp | Set Windows version to Windows XP 
-
-# Scripts x64
-```bash
-mkdir -p ~/.wine; mkdir -p ~/win32; mkdir -p ~/win64; mkdir -p ~/.wine-bak; mkdir -p ~/win32-bak; mkdir -p ~/win64-bak; rm -Rf ~/.wine-bak; rm -Rf ~/win32-bak; rm -Rf ~/win64-bak; mv ~/.wine ~/.wine-bak; mv ~/win32 ~/win32-bak; mv ~/win64 ~/win64-bak;
-WINEARCH=win64 WINEPREFIX=~/win64 wineboot --init 
-WINEARCH=win64 WINEPREFIX=~/win64 winetricks vd=1920x1080 -q vcrun2008 vcrun2010 vcrun2019 gdiplus gdiplus_winxp corefonts dotnet40 dbghelp vcrun6 riched20 msxml6 python26 python27 native_oleaut32 galliumnine shockwave ffdshow icodecs quartz dirac amstream qasf qcap qdvd qedit directshow faudio
-WINEARCH=win64 WINEPREFIX=~/win64 winetricks vd=1920x1080 -q allfonts fontfix
-```
 
 # The End
