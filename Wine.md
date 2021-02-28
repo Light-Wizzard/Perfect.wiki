@@ -1,7 +1,8 @@
-# WINE - Windows Intergration Not Emulation
+# WINE - Windows Integration Not Emulation
 * [Wine HQ https://www.winehq.org/](https://www.winehq.org/)
 * [Wine Users Guild https://wiki.winehq.org/Wine_User%27s_Guide](https://wiki.winehq.org/Wine_User%27s_Guide)
 * [Mono https://wiki.winehq.org/Mono](https://wiki.winehq.org/Mono)
+* [Winetricks https://wiki.winehq.org/Winetricks](https://wiki.winehq.org/Winetricks)
 * [Arch Linux Manjaro https://wiki.archlinux.org/index.php/Wine](https://wiki.archlinux.org/index.php/Wine)
 * wine start 'C:\Games\Tron\tron.exe' or wine start /unix ~/installers/TronSetup.exe
 * wine msiexec /i whatever.msi or wine start whatever.msi
@@ -9,34 +10,107 @@
 * WINEARCH win32 or win64
 * WINEPREFIX default ~/.wine
 
-I will try to fully explain how to use Wine and Mono on any Linux Distribution so you can run Windows 10 applications.
+I will try to fully explain how to use Wine and Mono on any Linux Distribution so you can run Windows applications.
+
+To understand Wine you need to stop thinking in terms of a Windows System, or Windows Version, since Wine only knows one version of Windows,
+you can configure it to say whatever version you want, but it does not change anything internally, only what it reports itself as,
+as such instead of saying run a Window program in Linux, you say run a Wine program, since it is not being ran as a Windows Application,
+but as a Wine Application, so you cannot do Microsoft Updates, since Wine is not Microsoft Code, Wine Libraries run in Linux mode and not Windows mode.
+
+Window Intergration is achieved by writting all Windows DLL into code for Linux to run, so you do not want the Windows DLLs,
+you want the Source code, but normally cannot get it, so Wine writes its own version of all Windows DLLs, 
+so when you install a Windows application in Wine, it links all Windows Dlls to Wine Dlls, so only its own static libraries DLLs are left to link at run-time.
+
+Wine deals with Applications on a per App basis at [Wine HQ App DB https://appdb.winehq.org/](https://appdb.winehq.org/),
+you will want to search there before attempting to install any Windows Application, just to find out all you can first.
+
+Wine can only run one version of Window yet report any version you configure it to say, so if you have some old Microsoft Programs from back in the 1 to 3.11 days,
+or Windows 10, Wine runs them all the same way, if your software stops and states it will not run on this version of Windows, then run winecfg and change it to one it likes.
+
+I tend to load everything and hope it works knowing that is the best I can ask for since it is Windows on Linux making it Winux,
+but the Windows crowd Whined about it and how Wine was born, figuring out what library calls you need to handle is what Wine does, 
+and I have installed [Saturn PCB Design Toolkit https://saturnpcb.com/pcb_toolkit/](https://saturnpcb.com/pcb_toolkit/) with no problems, it just works,
+see instructuctions below, I am writing these instructions to install Electrionic Software,
+it does not mean you need to, so edit anything you want.
 
 Note that any text you see with a line through it or strike out characters,
-this is due to Markdown converting the tilde key ~ into a strick out character, 
+this is due to Markdown converting the tilde key ~ into a strick out character,
+in the context I am using it, it means the home folder path like /home/user-name, 
 it should only do this if you have two tilde keys in a row,
-in this case, it sees one at the beginning and one in another part of the same line and treats it incorrectly.
+in this case, it sees one at the beginning and one in another part of the same line and treats it incorrectly due to an older API, 
+if you hight and copy it will work fine.
 
-To install a Wine or Windows 10 system in Linux you need to set two things, the Wine Architech called WINEARCH to win32 or win64,
+To install a Wine or Windows System in Linux you need to set two things, the Wine Architech called WINEARCH to win32 or win64,
 and you need a Wine Prefix pointing to the folder where Wine is installed for that WINEARCH,
 to keep it simple I will make 2 system folders called WINEPREFIX=~/win32 and WINEPREFIX=~/win64 and update the default ~/.wine.
 
 There are Environment variables you can set, and others that must be set before running the session, so do not confuse them, the following is an Environment variable used by Wine:
 
+* It makes it easier to use Environment Variables, Wine uses a few, and you need to understand them
+* export tells the shell or terminal you run commands from to store a variable name in this case WINEARCH and set it = to a value like win32
+
+```bash
 export WINEARCH=win32; # could be win64
 
 export WINEPREFIX=~/.wine; # could be win32 or win64 instead of .wine which is the default
+```
+
+You will see some code that looks like this: ${WINEARCH:-win32} the Environment variable is WINEARCH and if it does not = -,
+where a dash - in this case means if it exists, the colon: is a test to see if it is set, in the above example it would be set to win32,
+but in either case it would have, but if I wanted win64 I would do this ${WINEARCH:-win64},
+but if ran the above example it would still equal win32, but if I did not set it, it would equal win64.
+
+```bash
+WINEARCH="${WINEARCH:-win32}" WINEPREFIX=${WINEPREFIX:-~/.wine} wine --version
+
+WINEARCH="${WINEARCH:-win64}" WINEPREFIX=${WINEPREFIX:-~/.wine} wine --version
+```
 
 You need to pass them in on one line so they are in the same session (a session is a terminal command space in which the command was launched) like the following examples:
 
-WINEARCH=win32 WINEPREFIX=~/.wine winecfg
+* Run wineboot --init only once to create the file system (it only adds and does not delete from what I have seen, so delete the folder if you want to start over) 
+* Run winecfg to change which Windows Version is reported
 
+```bash
 WINEARCH=win32 WINEPREFIX=~/.wine wineboot --init
 
+WINEARCH=win32 WINEPREFIX=~/.wine winecfg
+```
+
+In line Environment variables are ones on the same line WINEARCH=win32 WINEPREFIX=~/.wine winecfg, 
+this overrides the Environment variables setting them to an absolote value,
+a much better way of doing it.
+
+You can make a Wine folder by runing where .wine is the default name,
+you can use win32 and win64, or make one for just one application.
+
+```bash
+WINEARCH=win64 WINEPREFIX=~/.wine wineboot --init
+```
+
+For example I can create if I wanted to install Saturn PCB to its own Wine Folder:
+
+```bash
+WINEARCH=win64 WINEPREFIX=~/win64-saturn-pcb wineboot --init
+```
+
+The purpose of creating Wine folder is to ensure other apps do not cause this one to fail,
+while at the same time adding overhead and disk space since you need to install all the software it needs,
+so you need to figure out what solution works better for your needs,
+in the case of Saturn PCB just reinstall it,
+if that does not help, then the above solution of making its own folder is a better solution.
+
+winetricks has two modes: -q or quiet, or the default which is not quiet.
+You need to understand quiet, it means it will make all the decissions,
+if you want to make those decissions you do not use the -q
+
+```bash
 WINEARCH=win32 WINEPREFIX=~/.wine winetricks -q;
 
-or one line like this
+# or one line like this
 
 WINEARCH=win32 WINEPREFIX=~/.wine winecfg && WINEARCH=win32 WINEPREFIX=~/.wine wineboot --init && WINEARCH=win32 WINEPREFIX=~/.wine winetricks -q;
+```
 
 There are a few commands you need to know like "wine", it can be used to call a function, it looks to see what type of verb is passed to it, 
 for example, wineboot is a function that runs when called, and winetricks is a separate wine app that helps you deal with wine easier, 
@@ -50,14 +124,8 @@ so give it time and do not rush it, it takes a long time to load Windows and Lin
 Normally you just click on an exe file in the File Explorer and Lanch it automatically with Wine, and it will create Desktop Icons and Menu items under Wine submenu.
 You can delete Icons from the Desktop or edit them, same with Menu items, and you want to use "wine uninstaller" or "wine control" to manage Windows.
 
-You have the option of using many different Windows Versions, but must have the right apps installed, for example, in this document I use Windows 10 since it is the latest,
-so I only want to install "win10", whereas I would want to use "winxp" if I am working with XP, I will try to list the options in the Matrix at the end.
+You have the option of using many different Windows Versions, but they are all the same version and only what it reports changes, so I will stick with Windows 7 the default.
 
-You will see some code that looks like this:
-
-WINEARCH="${WINEARCH:-win32}" WINEPREFIX=${WINEPREFIX:-~/.wine} wine --version
-
-WINEARCH="${WINEARCH:-win64}" WINEPREFIX=${WINEPREFIX:-~/.wine} wine --version
 
 WINEARCH can be set to win32 or win64, if it is not set it will be set to win64,
 and the same with WINEPREFIX, it can be ~/.wine, ~/win32, or ~/win64, but if not set will default to ~/.wine which is the default for Linux.
@@ -71,7 +139,66 @@ it will use the OS default mode which will be win64 on an x64 machine, if runnin
 
 When debugging you can use many commands to make it easier:
 
+```bash
 WINEDEBUG=warn+heap wine program_name or WINEDEBUG=heap wine program_name or WINEDEBUG=+all,-relay wine program_name
+```
+
+You can also specify what wine to run:
+
+    env WINE=~/wine-git/wine sh winetricks mfc40 
+
+The easiest way to run a Windows application is to create its own folder and only install apps it needs in that fold,
+the Wine-Installer.sh is my version of a base Wine Installer for any application you can think of,
+just modifiy the concepts to your needs. 
+
+For example, if I wanted to install Kindle, you can see the instructions for Kindle in this Document,
+but to make it easier for you to make a different version of it for a project, a simple bash file will work.
+
+```bash
+#!/bin/sh
+thisArch;  thisArch=0; # 1=win32 or 0=win64
+if [ "${thisArch}" -eq 1 ]; then
+    WINEARCH=win32;
+    WINEPREFIX=~/win32-kindle;
+else
+    WINEARCH=win64;
+    WINEPREFIX=~/win64-kindle;
+fi
+WINEARCH="${WINEARCH:-win32}" WINEPREFIX=${WINEPREFIX:-~/.wine} wineboot --init;
+WINEARCH="${WINEARCH:-win32}" WINEPREFIX=${WINEPREFIX:-~/.wine} winetricks -q kindle;
+```
+
+If you have any errors, the below might help to solve them, in time someone will fix this and you can ignore it,
+Kindle installs to a differnt folder, you need to soft link them
+
+* kindle install completed, but installed file ${WINEPREFIX:-~/win64-kindle}/dosdevices/c:/Program Files/Amazon/Kindle/Kindle.exe not found
+This is where it installed it: 
+
+    Exec=env WINEPREFIX=~/win64-kindle /usr/bin/wine "C:\\\\Program\\ Files\\ \\(x86\\)\\\\Amazon\\\\Kindle\\\\Kindle.exe" 
+
+    Path=~/"win64-kindle/dosdevices/c:/Program Files (x86)/Amazon/Kindle/content"
+
+* Note that content is located inside this folder.
+
+Always make sure you do not delete your files, 
+go into options in the menu and change your content location to be in your home folder or somewhere other than in a path that can be deleted.
+
+In this example I install it without the -q option
+
+```bash
+#!/bin/sh
+thisArch;  thisArch=0; # 1=win32 or 0=win64
+if [ "${thisArch}" -eq 1 ]; then
+    WINEARCH=win32;
+    WINEPREFIX=~/win32-kindle;
+else
+    WINEARCH=win64;
+    WINEPREFIX=~/win64-kindle;
+fi
+WINEARCH="${WINEARCH:-win32}" WINEPREFIX=${WINEPREFIX:-~/.wine} wineboot --init;
+WINEARCH="${WINEARCH:-win32}" WINEPREFIX=${WINEPREFIX:-~/.wine} winetricks kindle;
+```
+
 
 # Step 1 - OS Specific Installation of Wine and Mono
 ## Arch Linux Manjaro
@@ -260,36 +387,34 @@ wine --version
 mkdir -p ~/.wine; mkdir -p ~/win32; mkdir -p ~/win64; mkdir -p ~/.wine-bak; mkdir -p ~/win32-bak; mkdir -p ~/win64-bak; rm -Rf ~/.wine-bak; rm -Rf ~/win32-bak; rm -Rf ~/win64-bak; mv ~/.wine ~/.wine-bak; mv ~/win32 ~/win32-bak; mv ~/win64 ~/win64-bak;
 ```
 
-Select your Windows version these instructions only use Windows 10 so make sure you set it after running the below commands
+Select your Windows version these instructions only use Windows 7 or the Default so make sure you set it after running the below commands
 1. First run winetricks and pick default which should be "Select the default wineprefix"
 2. The first time or before installing apps you will see a blue blank screen, this is normal, it will fill with desktop icons after they are installed.
-3. Pick "Run winecfg" and make sure you pick the same Windows version, in this example Windows 10 in both dialog boxes, then cancel out twice to get back to the command line.
+3. Pick "Run winecfg" and make sure you pick the same Windows version, in this example Windows 7 (Default) in both dialog boxes, then cancel out twice to get back to the command line.
 
 * Default can be set win32 or
 ```bash
 export WINEARCH=win32; export WINEPREFIX=~/.wine;
-WINEARCH=win32 WINEPREFIX=~/.wine winecfg && WINEARCH=win32 WINEPREFIX=~/.wine wineboot --init && WINEARCH=win32 WINEPREFIX=~/.wine winetricks -q;
+WINEARCH=win32 WINEPREFIX=~/.wine wineboot --init
 ```
 * or Default can be set win64
 ```bash
 export WINEARCH=win64; export WINEPREFIX=~/.wine;
-WINEARCH=win64 WINEPREFIX=~/.wine winecfg && WINEARCH=win64 WINEPREFIX=~/.wine wineboot --init && WINEARCH=win64 WINEPREFIX=~/.wine winetricks -q;
+WINEARCH=win64 WINEPREFIX=~/.wine wineboot --init
 ```
  
 * win32
 ```bash
 export WINEARCH=win32; export WINEPREFIX=~/win32;
-WINEARCH=win32 WINEPREFIX=~/win32 winecfg && WINEARCH=win32 WINEPREFIX=~/win32 wineboot --init && WINEARCH=win32 WINEPREFIX=~/win32 winetricks -q;
+WINEARCH=win32 WINEPREFIX=~/win32 wineboot --init
 ```
 * win64
 ```bash
 export WINEARCH=win64; export WINEPREFIX=~/win64;
-WINEARCH=win64 WINEPREFIX=~/win64 winecfg && WINEARCH=win64 WINEPREFIX=~/win64 wineboot --init && WINEARCH=win64 WINEPREFIX=~/win64 winetricks -q;
+WINEARCH=win64 WINEPREFIX=~/win64 wineboot --init
 ```
 
-# Step 3 Installation of Windows 10 Libraries and applications 
-* do not install win64 this will install win10
-
+# Step 3 Installation of Windows Libraries and applications 
 ```bash
 echo "WINEARCH=${WINEARCH} and WINEPREFIX=${WINEPREFIX}"
 
@@ -311,8 +436,8 @@ win32
 
 * faudio does not work on a 32-bit
 ```bash
-WINEARCH=win32 WINEPREFIX=~/win32 winetricks vd=1920x1080 -q win10 dotnet40 gdiplus corefonts allfonts riched20 msxml6 python26 python27 native_oleaut32 vcrun2010 vcrun6 galliumnine dbghelp shockwave ffdshow icodecs quartz dirac amstream qasf qcap qdvd qedit directshow mdac28 wmi
-WINEARCH=win32 WINEPREFIX=~/win32 winetricks vd=1920x1080 -q win10 allfonts
+WINEARCH=win32 WINEPREFIX=~/win32 winetricks vd=1920x1080 -q vcrun2008 vcrun2010 vcrun2019 gdiplus gdiplus_winxp corefonts dotnet40 dbghelp vcrun6 riched20 msxml6 python26 python27 native_oleaut32 galliumnine shockwave ffdshow icodecs quartz dirac amstream qasf qcap qdvd qedit directshow mdac28 wmi
+WINEARCH=win32 WINEPREFIX=~/win32 winetricks vd=1920x1080 -q allfonts fontfix
 ```
 
 win64
@@ -321,9 +446,8 @@ win64
 * wmi    does not work on a 64-bit installation
 
 ```bash
-WINEARCH=win64 WINEPREFIX=~/win64 winetricks vd=1920x1080 -q win10 dotnet40 gdiplus corefonts riched20 msxml6 python26 python27 native_oleaut32 vcrun6 vcrun2010 galliumnine dbghelp shockwave ffdshow icodecs quartz dirac amstream qasf qcap qdvd qedit directshow faudio
-
-WINEARCH=win64 WINEPREFIX=~/win64 winetricks vd=1920x1080 -q allfonts
+WINEARCH=win64 WINEPREFIX=~/win64 winetricks vd=1920x1080 -q vcrun2008 vcrun2010 vcrun2019 gdiplus gdiplus_winxp corefonts dotnet40 dbghelp vcrun6 riched20 msxml6 python26 python27 native_oleaut32 galliumnine shockwave ffdshow icodecs quartz dirac amstream qasf qcap qdvd qedit directshow faudio
+WINEARCH=win64 WINEPREFIX=~/win64 winetricks vd=1920x1080 -q allfonts fontfix
 ```
 
 ## Fonts creates soft links to existing fonts in usr/share/fonts
@@ -393,6 +517,8 @@ WINEARCH=win64 WINEPREFIX=~/win64 regedit
 ## uninstaller / installer
 * Environment
 
+Example of how you uninstall an app using its Windows designation ID
+
 WINEPREFIX=~/.wine/prefix wine uninstaller --remove '{E45D8920-A758-4088-B6C6-31DBB276992E}'
 
 ```bash
@@ -456,7 +582,7 @@ WINEARCH=win64 WINEPREFIX=~/win64 winetricks -q
 WINEARCH=win64 WINEPREFIX=~/win64 winetricks
 ```
 
-# Installation of all things needed in Windows 10
+# Installation of all things needed in Windows
 Quiet with -q automatically installs and will flicker blue screens that may or may not have icons on them, 
 so, do not try to interact with the screens they run in Autofill Mode in time running a script and this takes time.
 
@@ -488,9 +614,8 @@ WINEARCH=win64 WINEPREFIX=~/.wine winetricks vd=1920x1080
 * win32
 ```bash
 WINEARCH=win32 WINEPREFIX=~/win32 winetricks vd=1920x1080 -q cabinet cmd mf mfc40 mfc42 msasn1 msctf msvcrt40 msdelta msdxmocx msflxgrd msftedit mshflxgd msls31 msmask mspatcha msscript msvcirt msxml6 riched20 riched30 richtx32 vb2run vb3run vb4run vb5run amstream atmlib avifil32 binkw32 iertutil
-WINEARCH=win32 WINEPREFIX=~/win32 winetricks vd=1920x1080 -q vcrun2008 cnc_ddraw comctl32ocx comctl32 comdlg32ocx crypt32 d3dcompiler_47 d3drm d3dxof d3dcompiler_43 d3dx9 d9vk devenum dinput8 dinput dmband dmcompos dmime dmloader dmscript dmstyle dmsynth dmusic dmusic32 dsound dswave directmusic 3m_library 7zip urlmon usp10
-WINEARCH=win32 WINEPREFIX=~/win32 winetricks vd=1920x1080 -q cinepak cmake colorprofile wsh57 controlpad controlspy emu8086 mozillabuild firefox fontxplorer itircl itss hhw iceweasel irfanview kindle mpc mspaint nook npp ollydbg201 openwatcom protectionid dxvk esent ffdshow filever directplay sapi sdl secur32 setupapi tabctl32 updspapi
-WINEARCH=win32 WINEPREFIX=~/win32 winetricks vd=1920x1080 -q win10
+WINEARCH=win32 WINEPREFIX=~/win32 winetricks vd=1920x1080 -q cnc_ddraw comctl32ocx comctl32 comdlg32ocx crypt32 d3dcompiler_47 d3drm d3dxof d3dcompiler_43 d3dx9 d9vk devenum dinput8 dinput dmband dmcompos dmime dmloader dmscript dmstyle dmsynth dmusic dmusic32 dsound dswave directmusic 3m_library 7zip urlmon usp10
+WINEARCH=win32 WINEPREFIX=~/win32 winetricks vd=1920x1080 -q cinepak cmake colorprofile wsh57 controlpad controlspy emu8086 mozillabuild firefox fontxplorer itircl itss hhw iceweasel irfanview mpc mspaint nook npp ollydbg201 openwatcom protectionid dxvk esent ffdshow filever directplay sapi sdl secur32 setupapi tabctl32 updspapi
 
 WINEARCH=win32 WINEPREFIX=~/win32 winetricks vd=1920x1080 -q adobe_diged4
 ```
@@ -498,9 +623,9 @@ WINEARCH=win32 WINEPREFIX=~/win32 winetricks vd=1920x1080 -q adobe_diged4
 * win64
 ```bash
 WINEARCH=win64 WINEPREFIX=~/win64 winetricks vd=1920x1080 -q ole32 oleaut32 comctl32ocx comctl32 comdlg32ocx crypt32 cabinet cmd mf mfc40 mfc42 mfc70 mfc71 mfc80 mfc90 mfc100 mfc110 mfc120 mfc140 msls31 msvcrt40 msasn1 msflxgrd msftedit mshflxgd msmask mspatcha msscript msacm32 msvcirt msctf msdelta msdxmocx vb2run vb3run vb4run vb5run vb6run vcrun2003 riched20 riched30 richtx32 sapi sdl secur32 setupapi cnc_ddraw
-WINEARCH=win64 WINEPREFIX=~/win64 winetricks vd=1920x1080 -q vcrun2008 pngfilt prntvpt tabctl32 updspapi urlmon usp10 webio mdx ogg ogg pdh fontfix dxtrans dmband dmcompos dmime dmloader dmscript dmstyle dmsynth dmusic dmusic32 directmusic directplay dxvk esent filever colorprofile directx9 glidewrapper glut vulkanrt gmdls hid iertutil fontxplorer itircl itss hhw controlpad controlspy fontfix
-WINEARCH=win64 WINEPREFIX=~/win64 winetricks vd=1920x1080 -q cinepak amstream atmlib avifil32 binkw32 d3dcompiler_47 d3drm d3dx11_43 d3dx9 d3dxof d3dcompiler_43 d9vk dotnet_verifier dpvoice dsdmo dsound dswave dx8vb devenum dinput8 dinput 3m_library 7zip adobe_diged4 autohotkey cmake wsh57 emu8086 mozillabuild firefox iceweasel irfanview kindle mpc nook npp ollydbg201 openwatcom protectionid mspaint
-WINEARCH=win64 WINEPREFIX=~/win64 winetricks vd=1920x1080 -q win10
+WINEARCH=win64 WINEPREFIX=~/win64 winetricks vd=1920x1080 -q pngfilt prntvpt tabctl32 updspapi urlmon usp10 webio mdx ogg ogg pdh dxtrans dmband dmcompos dmime dmloader dmscript dmstyle dmsynth dmusic dmusic32 directmusic directplay dxvk esent filever colorprofile directx9 glidewrapper glut vulkanrt gmdls hid iertutil fontxplorer itircl itss hhw controlpad controlspy
+WINEARCH=win64 WINEPREFIX=~/win64 winetricks vd=1920x1080 -q cinepak amstream atmlib avifil32 binkw32 d3dcompiler_47 d3drm d3dx11_43 d3dx9 d3dxof d3dcompiler_43 d9vk dotnet_verifier dpvoice dsdmo dsound dswave dx8vb devenum dinput8 dinput 3m_library 7zip adobe_diged4 autohotkey cmake wsh57 emu8086 mozillabuild firefox iceweasel irfanview mpc nook npp ollydbg201 openwatcom protectionid mspaint
+WINEARCH=win64 WINEPREFIX=~/win64 winetricks vd=1920x1080 -q fontfix
 ```
 
 * Make sure the permissions are set correcly
@@ -518,42 +643,49 @@ WINEARCH=win64 WINEPREFIX=~/win64 winetricks --force dxdiagn
 WINEARCH=win64 WINEPREFIX=~/win64 winetricks --force dxdiagn_feb2010
 ```
 
-# Kindle
-Kindle installs to 
+# Saturn PCB Design Toolkit
+This software is something incredable for Electronic Designers working on a PCB.
 
-* kindle install completed, but installed file ~/.wine/dosdevices/c:/Program Files/Amazon/Kindle/Kindle.exe not found
-* ~/.wine/drive_c/Program Files (x86)/Amazon/Kindle
+This just works, download it, double click in your File Explorier and install it, the links work after that.
+
+* Download to ~/Downloads [Saturn PCB Design Toolkit https://saturnpcb.com/pcb_toolkit/](https://saturnpcb.com/pcb_toolkit/)
+```bash
+cd ~/Downloads
+```
+ 
+```bash
+WINEARCH="${WINEARCH:-win64}" WINEPREFIX=${WINEPREFIX:-~/win64-saturn-pcb} wine ~/Downloads/Saturn_PCB_Toolkit_V8.02_Setup.exe
+```
+
 
 # Circuit Maker
+Circuit Maker is a community driven project based on Windows with the very intent to try to get it to work in Wine,
+so far I have got it to install, and the errors I got I know I can fix, but still working on a good script to install it.
+
+You will need to make a legimate email verified account in order to download it,
+the reason is due to it being a Community Driven Project meaning you need to be a Member of that Community.
+
+The software is free to use, and from everything I have heard great, so I will try to make this work.
+
 * Environment
 ```bash
 echo "WINEARCH=${WINEARCH} and WINEPREFIX=${WINEPREFIX}"
 ```
 * Default
 ```bash
-env WINEPREFIX=~/.wine /usr/bin/wine C:\\windows\\command\\start.exe /Unix ~/.wine/dosdevices/c:/ProgramData/Microsoft/Windows/Start\ Menu/CircuitMaker.lnk
+env WINEPREFIX=~/win64-circuitmaker /usr/bin/wine C:\\windows\\command\\start.exe /Unix ~/win64-circuitmaker/dosdevices/c:/ProgramData/Microsoft/Windows/Start\ Menu/CircuitMaker.lnk
 ```
-* win32
-```bash
-env WINEPREFIX=~/win32 /usr/bin/wine C:\\windows\\command\\start.exe /Unix ~/win32/dosdevices/c:/ProgramData/Microsoft/Windows/Start\ Menu/CircuitMaker.lnk
-```
-* win64
-```bash
-env WINEPREFIX=~/win64 /usr/bin/wine C:\\windows\\command\\start.exe /Unix ~/win64/dosdevices/c:/ProgramData/Microsoft/Windows/Start\ Menu/CircuitMaker.lnk
-```
-* To download the latest version of Circuit Maker to Downloads folder [https://circuitmaker.com/installer-download](https://circuitmaker.com/installer-download)
+
+* To download the latest version of Circuit Maker to Downloads folder [Download https://circuitmaker.com/installer-download](https://circuitmaker.com/installer-download)
+
 ```bash
 cd ~/Downloads
 ```
-cd /mnt/qnap-light-wizzard/Windows 
-
  
 ```bash
-WINEARCH="${WINEARCH:-win64}" WINEPREFIX=${WINEPREFIX:-~/.wine} wine ~/Downloads/CircuitMakerSetup.exe
-
-WINEARCH="${WINEARCH:-win64}" WINEPREFIX=${WINEPREFIX:-~/.wine} wine /mnt/qnap-light-wizzard/Windows/CircuitMakerSetup.exe
-
-WINEARCH="${WINEARCH:-win64}" WINEPREFIX=${WINEPREFIX:-~/.wine} wine msiexec /i ~/.wine/drive_c/Program Files/Altium/CM/System/Installation/TeighaX_Setup_3.9.0.msi
+WINEARCH="${WINEARCH:-win64}" WINEPREFIX=${WINEPREFIX:-~/win64-circuitmaker} wine ~/Downloads/CircuitMakerSetup.exe
+# Not sure if this gets called during install, if you have issues run it again
+WINEARCH="${WINEARCH:-win64}" WINEPREFIX=${WINEPREFIX:-~/win64-circuitmaker} wine msiexec /i ~/win64-circuitmaker/drive_c/Program Files/Altium/CM/System/Installation/TeighaX_Setup_3.9.0.msi
 ```
 
 # Wine Matrix
@@ -1018,13 +1150,126 @@ ut3 | Unreal Tournament 3 (Midway Games, 2007) | Y | Y
 wog | World of Goo Demo (2D Boy, 2008) [downloadable] | Y | Y
 wormsreloaded_demo_steam | Worms Reloaded Demo (Steam) (Team17, 2010) [downloadable] | Y | Y
 
+* Settings
+
+Settings details | Settings Description
+---------------- | -------------------------------
+alldlls=builtin | Override most common DLLs to builtin 
+alldlls=default | Remove all DLL overrides 
+autostart_winedbg=disabled Prevent winedbg from launching when an unhandled exception occurs 
+autostart_winedbg=enabled Automatically launch winedbg when an unhandled exception occurs (default) 
+bad | Fake verb that always returns false 
+cfc=disabled | Disable CheckFloatConstants (default) 
+cfc=enabled | Enable CheckFloatConstants 
+csmt=force | Enable and force serialisation of OpenGL or Vulkan commands between multiple command streams in the same application 
+csmt=off | Disable Command Stream Multithreading 
+csmt=on | Enable Command Stream Multithreading (default) 
+fontfix | Check for broken fonts 
+fontsmooth=bgr | Enable subpixel font smoothing for BGR LCDs 
+fontsmooth=disable | Disable font smoothing 
+fontsmooth=gray | Enable subpixel font smoothing 
+fontsmooth=rgb | Enable subpixel font smoothing for RGB LCDs 
+forcemono | Force using Mono instead of .NET (for debugging) 
+good | Fake verb that always returns true 
+grabfullscreen=n | Disable cursor clipping for full-screen windows (default) 
+grabfullscreen=y | Force cursor clipping for full-screen windows (needed by some games) 
+gsm=0 | Set MaxShaderModelGS to 0 
+gsm=1 | Set MaxShaderModelGS to 1 
+gsm=2 | Set MaxShaderModelGS to 2 
+gsm=3 | Set MaxShaderModelGS to 3 
+heapcheck | Enable heap checking with GlobalFlag 
+hidewineexports=disable | Disable hiding Wine exports from applications (wine-staging) 
+hidewineexports=enable | Enable hiding Wine exports from applications (wine-staging) 
+hosts | Add empty C:\windows\system32\drivers\etc\{hosts,services} files 
+isolate_home | Remove wineprefix links to /home/jflesher 
+macdriver=mac | Enable the Mac native Quartz driver (default) 
+macdriver=x11 | Disable the Mac native Quartz driver, use X11 instead 
+mackeyremap=both | Enable mapping opt->alt and cmd->ctrl keys for the Mac native driver 
+mackeyremap=left | Enable mapping of left opt->alt and cmd->ctrl keys for the Mac native driver 
+mackeyremap=none | Do not remap keys for the Mac native driver (default) 
+mimeassoc=off | Disable exporting MIME-type file associations to the native desktop 
+mimeassoc=on | Enable exporting MIME-type file associations to the native desktop (default) 
+mwo=disable | Set DirectInput MouseWarpOverride to disable 
+mwo=enabled | Set DirectInput MouseWarpOverride to enabled (default) 
+mwo=force | Set DirectInput MouseWarpOverride to force (needed by some games) 
+native_mdac | Override odbc32, odbccp32 and oledb32 
+native_oleaut32 | Override oleaut32 
+nocrashdialog | Disable crash dialog 
+npm=repack | Set NonPower2Mode to repack 
+nt351 | Set Windows version to Windows NT 3.51 
+nt40 | Set Windows version to Windows NT 4.0 
+orm=backbuffer | Set OffscreenRenderingMode=backbuffer 
+orm=fbo | Set OffscreenRenderingMode=fbo (default) 
+psm=0 | Set MaxShaderModelPS to 0 
+psm=1 | Set MaxShaderModelPS to 1 
+psm=2 | Set MaxShaderModelPS to 2 
+psm=3 | Set MaxShaderModelPS to 3 
+remove_mono | Remove builtin wine-mono 
+renderer=gdi | Set renderer to gdi 
+renderer=gl | Set renderer to gl 
+renderer=no3d | Set renderer to no3d 
+renderer=vulkan | Set renderer to vulkan 
+rtlm=auto | Set RenderTargetLockMode to auto (default) 
+rtlm=disabled | Set RenderTargetLockMode to disabled 
+rtlm=readdraw | Set RenderTargetLockMode to readdraw 
+rtlm=readtex | Set RenderTargetLockMode to readtex 
+rtlm=texdraw | Set RenderTargetLockMode to texdraw 
+rtlm=textex | Set RenderTargetLockMode to textex 
+sandbox | Sandbox the wineprefix - remove links to /home/jflesher 
+shader_backend=arb | Set shader_backend to arb 
+shader_backend=glsl | Set shader_backend to glsl 
+shader_backend=none | Set shader_backend to none 
+sound=alsa | Set sound driver to ALSA 
+sound=coreaudio | Set sound driver to Mac CoreAudio 
+sound=disabled | Set sound driver to disabled 
+sound=oss | Set sound driver to OSS 
+sound=pulse | Set sound driver to PulseAudio 
+ssm=disabled | Disable Struct Shader Math (default) 
+ssm=enabled | Enable Struct Shader Math 
+usetakefocus=n | Disable UseTakeFocus (default) 
+usetakefocus=y | Enable UseTakeFocus 
+vd=1024x768 | Enable virtual desktop, set size to 1024x768 
+vd=1280x1024 | Enable virtual desktop, set size to 1280x1024 
+vd=1440x900 | Enable virtual desktop, set size to 1440x900 
+vd=640x480 | Enable virtual desktop, set size to 640x480 
+vd=800x600 | Enable virtual desktop, set size to 800x600 
+vd=off | Disable virtual desktop 
+videomemorysize=1024 | Tell Wine your video card has 1024MB RAM 
+videomemorysize=2048 | Tell Wine your video card has 2048MB RAM 
+videomemorysize=512 | Tell Wine your video card has 512MB RAM 
+videomemorysize=default | Let Wine detect amount of video card memory 
+vista | Set Windows version to Windows Vista 
+vsm=0 | Set MaxShaderModelVS to 0 
+vsm=1 | Set MaxShaderModelVS to 1 
+vsm=2 | Set MaxShaderModelVS to 2 
+vsm=3 | Set MaxShaderModelVS to 3 
+win10 | Set Windows version to Windows 10 
+win20 | Set Windows version to Windows 2.0 
+win2k3 | Set Windows version to Windows 2003 
+win2k8r2 | Set Windows version to Windows 2008 R2 
+win2k8 | Set Windows version to Windows 2008 
+win2k | Set Windows version to Windows 2000 
+win30 | Set Windows version to Windows 3.0 
+win31 | Set Windows version to Windows 3.1 
+win7 | Set Windows version to Windows 7 
+win81 | Set Windows version to Windows 8.1 
+win8 | Set Windows version to Windows 8 
+win95 | Set Windows version to Windows 95 
+win98 | Set Windows version to Windows 98 
+windowmanagerdecorated=n Prevent the window manager from decorating windows 
+windowmanagerdecorated=y Allow the window manager to decorate windows (default) 
+windowmanagermanaged=n | Prevent the window manager from controlling windows 
+windowmanagermanaged=y | Allow the window manager to control windows (default) 
+winme | Set Windows version to Windows ME 
+winver= | Set Windows version to default (win7) 
+winxp | Set Windows version to Windows XP 
+
 # Scripts x64
 ```bash
 mkdir -p ~/.wine; mkdir -p ~/win32; mkdir -p ~/win64; mkdir -p ~/.wine-bak; mkdir -p ~/win32-bak; mkdir -p ~/win64-bak; rm -Rf ~/.wine-bak; rm -Rf ~/win32-bak; rm -Rf ~/win64-bak; mv ~/.wine ~/.wine-bak; mv ~/win32 ~/win32-bak; mv ~/win64 ~/win64-bak;
-WINEARCH=win64 WINEPREFIX=~/win64 winecfg && WINEARCH=win64 WINEPREFIX=~/win64 wineboot --init && WINEARCH=win64 WINEPREFIX=~/win64 winetricks -q;
-WINEARCH=win64 WINEPREFIX=~/win64 winetricks vd=1920x1080 -q win10 dotnet40 gdiplus corefonts riched20 msxml6 dbghelp python26 python27 native_oleaut32 vcrun6 vcrun2010 galliumnine shockwave ffdshow icodecs quartz dirac amstream qasf qcap qdvd qedit directshow faudio
-WINEARCH=win64 WINEPREFIX=~/win64 winetricks vd=1920x1080 -q allfonts
-
+WINEARCH=win64 WINEPREFIX=~/win64 wineboot --init 
+WINEARCH=win64 WINEPREFIX=~/win64 winetricks vd=1920x1080 -q vcrun2008 vcrun2010 vcrun2019 gdiplus gdiplus_winxp corefonts dotnet40 dbghelp vcrun6 riched20 msxml6 python26 python27 native_oleaut32 galliumnine shockwave ffdshow icodecs quartz dirac amstream qasf qcap qdvd qedit directshow faudio
+WINEARCH=win64 WINEPREFIX=~/win64 winetricks vd=1920x1080 -q allfonts fontfix
 ```
 
 # The End
